@@ -1,0 +1,168 @@
+[
+  {
+    "id": "stress-cancel",
+    "family": "cancellation-notice",
+    "documents": [
+      {"filename": "original.pdf", "lines": ["Synthetic journey directions", "Visit C-21. Attend the Clover Clinic appointment on December 9, 2026.", "Print the intake voucher."]},
+      {"filename": "change.txt", "lines": ["Synthetic scheduling update", "Visit C-21 has been canceled."]}
+    ],
+    "tasks": [
+      ["clover", "attend", "Clover Clinic appointment", "cancelled", "2026-12-09", null, null, [[0, 2]]],
+      ["voucher", "print", "intake voucher", "ready_for_review", null, null, null, [[0, 3]]]
+    ],
+    "findings": [["cancellation", "cancellation", ["clover"], [[1, 2]]]]
+  },
+  {
+    "id": "stress-split-date",
+    "family": "fragmented-field-layout",
+    "documents": [
+      {"filename": "appointment.pdf", "lines": ["Synthetic departure note", "Visit D-22. Attend the Ivy Clinic follow-up.", "Date: December 11,", "2026", "Location: East Hall"]}
+    ],
+    "tasks": [["ivy", "attend", "Ivy Clinic follow-up", "ready_for_review", "2026-12-11", null, "East Hall", [[0, 2], [0, 3], [0, 4], [0, 5]]]],
+    "findings": []
+  },
+  {
+    "id": "stress-issue-date",
+    "family": "dated-but-uncorrected",
+    "documents": [
+      {"filename": "sheet.txt", "lines": ["Printed: December 1, 2026", "Visit F-23. Attend the Spruce Clinic follow-up on December 10, 2026."]},
+      {"filename": "later.txt", "lines": ["Printed: December 3, 2026", "Visit F-23. Attend the Spruce Clinic follow-up on December 13, 2026."]}
+    ],
+    "tasks": [
+      ["early", "attend", "Spruce Clinic follow-up", "needs_clarification", "2026-12-10", null, null, [[0, 2]]],
+      ["late", "attend", "Spruce Clinic follow-up", "needs_clarification", "2026-12-13", null, null, [[1, 2]]]
+    ],
+    "findings": [["contradiction", "date", ["early", "late"], []]]
+  },
+  {
+    "id": "stress-locations",
+    "family": "inline-alternating-rooms",
+    "documents": [
+      {"filename": "check-in.txt", "lines": ["Visit L-24. Attend the Aspen Clinic appointment at Room A on December 10, 2026.", "Visit L-24. Attend the Aspen Clinic appointment at Room B on December 10, 2026."]}
+    ],
+    "tasks": [
+      ["room-a", "attend", "Aspen Clinic appointment", "needs_clarification", "2026-12-10", null, "Room A", [[0, 1]]],
+      ["room-b", "attend", "Aspen Clinic appointment", "needs_clarification", "2026-12-10", null, "Room B", [[0, 2]]]
+    ],
+    "findings": [["contradiction", "location", ["room-a", "room-b"], []]]
+  },
+  {
+    "id": "stress-prerequisites",
+    "family": "prefix-and-suffix-conditions",
+    "documents": [
+      {"filename": "conditional.txt", "lines": ["Only if the desk confirms the pickup, bring the loan form.", "Collect the wheelchair unless the desk calls to cancel pickup.", "Print the delivery voucher."]}
+    ],
+    "tasks": [
+      ["form", "bring", "loan form", "needs_clarification", null, null, null, [[0, 1]]],
+      ["wheelchair", "pick_up", "wheelchair", "needs_clarification", null, null, null, [[0, 2]]],
+      ["voucher", "print", "delivery voucher", "ready_for_review", null, null, null, [[0, 3]]]
+    ],
+    "findings": [["ambiguity", "condition", ["form"], []], ["ambiguity", "condition", ["wheelchair"], []]]
+  },
+  {
+    "id": "stress-paraphrase",
+    "family": "unseen-logistics-verbs",
+    "documents": [
+      {"filename": "directions.txt", "lines": ["Visit P-25. Go to the Iris Clinic appointment on December 12, 2026.", "Take along the parking voucher to Reception.", "Please email the travel authorization form to the office."]}
+    ],
+    "tasks": [
+      ["iris", "attend", "Iris Clinic appointment", "ready_for_review", "2026-12-12", null, null, [[0, 1]]],
+      ["parking", "bring", "parking voucher", "ready_for_review", null, null, "Reception", [[0, 2]]],
+      ["email", "submit", "travel authorization form", "ready_for_review", null, null, "the office", [[0, 3]]]
+    ],
+    "findings": []
+  },
+  {
+    "id": "stress-bullets",
+    "family": "numbered-paperwork-pdf",
+    "documents": [
+      {"filename": "numbered.pdf", "lines": ["Synthetic discharge checklist", "1. Print out the transit permit.", "2. Bring the visitor voucher to Gate C.", "3. Submit the transport form to Reception."]}
+    ],
+    "tasks": [
+      ["print", "print", "transit permit", "ready_for_review", null, null, null, [[0, 2]]],
+      ["bring", "bring", "visitor voucher", "ready_for_review", null, null, "Gate C", [[0, 3]]],
+      ["submit", "submit", "transport form", "ready_for_review", null, null, "Reception", [[0, 4]]]
+    ],
+    "findings": []
+  },
+  {
+    "id": "stress-history",
+    "family": "archived-section-followed-by-current",
+    "documents": [
+      {"filename": "instructions.txt", "lines": ["Previous visits:", "Attend the Hill Clinic follow-up on November 19, 2026.", "Current logistics:", "Print the transport permit."]}
+    ],
+    "tasks": [["permit", "print", "transport permit", "ready_for_review", null, null, null, [[0, 4]]]],
+    "excluded": [["historical", "Instruction appears under previous visits", [[0, 2]]]],
+    "findings": []
+  },
+  {
+    "id": "stress-replacement",
+    "family": "explicit-replaces-statement",
+    "documents": [
+      {"filename": "first.txt", "lines": ["Visit R-29. Attend the Prairie Clinic appointment on December 12, 2026."]},
+      {"filename": "correction.txt", "lines": ["Correction for visit R-29: December 14, 2026 replaces December 12, 2026.", "Visit R-29. Attend the Prairie Clinic appointment on December 14, 2026."]}
+    ],
+    "tasks": [
+      ["old", "attend", "Prairie Clinic appointment", "superseded", "2026-12-12", null, null, [[0, 1]]],
+      ["new", "attend", "Prairie Clinic appointment", "ready_for_review", "2026-12-14", null, null, [[1, 2]]]
+    ],
+    "findings": [["supersession", "supersession", ["old"], [[1, 1]]]]
+  },
+  {
+    "id": "stress-contact-owner",
+    "family": "department-contact-mismatch",
+    "documents": [
+      {"filename": "action.txt", "lines": ["Call the mobility equipment desk using the number in the contact box to arrange delivery."]},
+      {"filename": "contact-sheet.txt", "lines": ["Contact box:", "Transportation desk phone: 202-555-0155"]}
+    ],
+    "tasks": [["desk", "call_equipment", "mobility equipment desk", "needs_clarification", null, null, null, [[0, 1]]]],
+    "findings": [["missing_detail", "phone", ["desk"], []]]
+  },
+  {
+    "id": "stress-named-links",
+    "family": "separate-detail-sheet",
+    "documents": [
+      {"filename": "action.txt", "lines": ["Visit D-31. Attend the Vale Clinic appointment.", "Call the loaner desk to confirm pickup."]},
+      {"filename": "details.txt", "lines": ["Visit D-31 date: December 16, 2026", "Loaner desk phone: (202) 555-0182"]}
+    ],
+    "tasks": [
+      ["visit", "attend", "Vale Clinic appointment", "ready_for_review", "2026-12-16", null, null, [[0, 1], [1, 1]]],
+      ["desk", "call_equipment", "loaner desk", "ready_for_review", null, "2025550182", null, [[0, 2], [1, 2]]]
+    ],
+    "findings": []
+  },
+  {
+    "id": "stress-wrapped-verb",
+    "family": "multiline-action-without-field-labels",
+    "documents": [
+      {"filename": "wrapped.pdf", "lines": ["Synthetic pickup sheet", "Bring the signed", "transport form to the front desk.", "Print the loan receipt."]}
+    ],
+    "tasks": [
+      ["bring", "bring", "signed transport form", "ready_for_review", null, null, "the front desk", [[0, 2], [0, 3]]],
+      ["print", "print", "loan receipt", "ready_for_review", null, null, null, [[0, 4]]]
+    ],
+    "findings": []
+  },
+  {
+    "id": "stress-colloquial-cancel",
+    "family": "unstructured-cancellation-phrase",
+    "documents": [
+      {"filename": "opening.txt", "lines": ["Visit C-33. Attend the Mesa Clinic appointment on December 19, 2026."]},
+      {"filename": "front-desk-note.txt", "lines": ["Your appointment for visit C-33 is off."]}
+    ],
+    "tasks": [["mesa", "attend", "Mesa Clinic appointment", "cancelled", "2026-12-19", null, null, [[0, 1]]]],
+    "findings": [["cancellation", "cancellation", ["mesa"], [[1, 1]]]]
+  },
+  {
+    "id": "stress-separated-visits",
+    "family": "two-bookings-same-clinic",
+    "documents": [
+      {"filename": "upcoming.txt", "lines": ["Visit B-34. Attend the Coast Clinic follow-up on December 17, 2026.", "Visit B-35. Attend the Coast Clinic follow-up on December 21, 2026."]}
+    ],
+    "tasks": [
+      ["one", "attend", "Coast Clinic follow-up", "ready_for_review", "2026-12-17", null, null, [[0, 1]]],
+      ["two", "attend", "Coast Clinic follow-up", "ready_for_review", "2026-12-21", null, null, [[0, 2]]]
+    ],
+    "findings": []
+  }
+]

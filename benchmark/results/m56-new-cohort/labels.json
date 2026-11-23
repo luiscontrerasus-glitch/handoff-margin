@@ -1,0 +1,1690 @@
+[
+  {
+    "version": 1,
+    "packetId": "v3n-01",
+    "split": "held_out",
+    "scenarioFamily": "packed-calendar-with-separate-report-time",
+    "templateFamily": "pocket-calendar-card-ledger",
+    "sourceTemplateFamilies": [
+      "pocket-calendar-card-ledger",
+      "separate-clock-confirmation-inbox"
+    ],
+    "review": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "tasks": [
+      {
+        "id": "caspian",
+        "kind": "attend",
+        "entity": "Caspian Atrium follow-up",
+        "visitId": "LD-87",
+        "expectedState": "ready_for_review",
+        "date": "2027-10-08",
+        "phone": null,
+        "location": "Arcade Three",
+        "time": "07:35",
+        "evidence": [
+          {
+            "filename": "ward-calendar.pdf",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 68,
+            "quote": "Visit LD-87. Attend the Caspian Atrium follow-up on October 8, 2027."
+          },
+          {
+            "filename": "ward-calendar.pdf",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 19,
+            "quote": "Site: Arcade Three."
+          },
+          {
+            "filename": "dispatch-dial.txt",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 37,
+            "quote": "Visit LD-87. Reporting time: 7:35 AM."
+          }
+        ]
+      },
+      {
+        "id": "parking",
+        "kind": "bring",
+        "entity": "stamped parking certificate",
+        "expectedState": "ready_for_review",
+        "date": null,
+        "phone": null,
+        "location": null,
+        "time": null,
+        "evidence": [
+          {
+            "filename": "ward-calendar.pdf",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 38,
+            "quote": "Bring the stamped parking certificate."
+          }
+        ]
+      }
+    ],
+    "findings": [],
+    "excluded": [
+      {
+        "id": "driver-change",
+        "reason": "The text reports an unrelated change for the driver.",
+        "evidence": [
+          {
+            "filename": "dispatch-dial.txt",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 44,
+            "quote": "Dispatch records an unrelated driver change."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": 1,
+    "packetId": "v3n-02",
+    "split": "held_out",
+    "scenarioFamily": "cancellation-heading-shared-department",
+    "templateFamily": "caseload-ribbon-text",
+    "sourceTemplateFamilies": [
+      "caseload-ribbon-text",
+      "telephone-bulletin-slip"
+    ],
+    "review": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "tasks": [
+      {
+        "id": "low-water-32",
+        "kind": "attend",
+        "entity": "Low Water Office follow-up",
+        "visitId": "LW-32",
+        "expectedState": "needs_clarification",
+        "date": "2027-10-10",
+        "phone": null,
+        "location": "Brown Arcade",
+        "time": null,
+        "evidence": [
+          {
+            "filename": "double-window.txt",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 71,
+            "quote": "Visit LW-32. Attend the Low Water Office follow-up on October 10, 2027."
+          },
+          {
+            "filename": "double-window.txt",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 23,
+            "quote": "Location: Brown Arcade."
+          }
+        ]
+      },
+      {
+        "id": "low-water-33",
+        "kind": "attend",
+        "entity": "Low Water Office follow-up",
+        "visitId": "LW-33",
+        "expectedState": "needs_clarification",
+        "date": "2027-10-17",
+        "phone": null,
+        "location": "Reed Arcade",
+        "time": null,
+        "evidence": [
+          {
+            "filename": "double-window.txt",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 71,
+            "quote": "Visit LW-33. Attend the Low Water Office follow-up on October 17, 2027."
+          },
+          {
+            "filename": "double-window.txt",
+            "page": 1,
+            "line": 5,
+            "start": 0,
+            "end": 22,
+            "quote": "Location: Reed Arcade."
+          }
+        ]
+      },
+      {
+        "id": "reconcile-slip",
+        "kind": "print",
+        "entity": "ride reconciliation slip",
+        "expectedState": "ready_for_review",
+        "date": null,
+        "phone": null,
+        "location": null,
+        "time": null,
+        "evidence": [
+          {
+            "filename": "double-window.txt",
+            "page": 1,
+            "line": 6,
+            "start": 0,
+            "end": 35,
+            "quote": "Print the ride reconciliation slip."
+          }
+        ]
+      }
+    ],
+    "findings": [
+      {
+        "type": "ambiguity",
+        "field": "authority",
+        "taskIds": [
+          "low-water-32",
+          "low-water-33"
+        ],
+        "searchedScope": null,
+        "evidence": [
+          {
+            "filename": "double-window.txt",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 71,
+            "quote": "Visit LW-32. Attend the Low Water Office follow-up on October 10, 2027."
+          },
+          {
+            "filename": "double-window.txt",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 71,
+            "quote": "Visit LW-33. Attend the Low Water Office follow-up on October 17, 2027."
+          },
+          {
+            "filename": "cancellation-signal.pdf",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 50,
+            "quote": "The Low Water Office follow-up has been cancelled."
+          }
+        ]
+      }
+    ],
+    "excluded": []
+  },
+  {
+    "version": 1,
+    "packetId": "v3n-03",
+    "split": "held_out",
+    "scenarioFamily": "appointment-cancelled-by-name-and-date",
+    "templateFamily": "fixed-width-check-in-table",
+    "sourceTemplateFamilies": [
+      "fixed-width-check-in-table",
+      "date-specific-dispatch-message"
+    ],
+    "review": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "tasks": [
+      {
+        "id": "kt-81",
+        "kind": "attend",
+        "entity": "Kestrel Theater appointment",
+        "visitId": "KT-81",
+        "expectedState": "cancelled",
+        "date": "2027-10-12",
+        "phone": null,
+        "location": "Willows Lobby",
+        "time": "14:10",
+        "evidence": [
+          {
+            "filename": "timed-calendar.txt",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 83,
+            "quote": "Visit KT-81. Attend the Kestrel Theater appointment on October 12, 2027 at 2:10 PM."
+          },
+          {
+            "filename": "timed-calendar.txt",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 24,
+            "quote": "Location: Willows Lobby."
+          }
+        ]
+      },
+      {
+        "id": "kt-82",
+        "kind": "attend",
+        "entity": "Kestrel Theater appointment",
+        "visitId": "KT-82",
+        "expectedState": "ready_for_review",
+        "date": "2027-10-13",
+        "phone": null,
+        "location": "Upper Hall",
+        "time": "10:10",
+        "evidence": [
+          {
+            "filename": "timed-calendar.txt",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 84,
+            "quote": "Visit KT-82. Attend the Kestrel Theater appointment on October 13, 2027 at 10:10 AM."
+          },
+          {
+            "filename": "timed-calendar.txt",
+            "page": 1,
+            "line": 5,
+            "start": 0,
+            "end": 21,
+            "quote": "Location: Upper Hall."
+          }
+        ]
+      }
+    ],
+    "findings": [
+      {
+        "type": "cancellation",
+        "field": "cancellation",
+        "taskIds": [
+          "kt-81"
+        ],
+        "searchedScope": null,
+        "evidence": [
+          {
+            "filename": "date-named-message.txt",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 96,
+            "quote": "A scheduling note states that the Kestrel Theater appointment on October 12, 2027 was cancelled."
+          }
+        ]
+      }
+    ],
+    "excluded": []
+  },
+  {
+    "version": 1,
+    "packetId": "v3n-04",
+    "split": "held_out",
+    "scenarioFamily": "amended-delivery-on-single-consignment",
+    "templateFamily": "numbered-document-consignment-bill",
+    "sourceTemplateFamilies": [
+      "numbered-document-consignment-bill",
+      "correction-wrapped-receiving-label"
+    ],
+    "review": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "tasks": [
+      {
+        "id": "old-authority",
+        "kind": "submit",
+        "entity": "vehicle authorization",
+        "expectedState": "superseded",
+        "date": null,
+        "phone": null,
+        "location": "Brick Cage",
+        "time": null,
+        "evidence": [
+          {
+            "filename": "original-handoff.txt",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 48,
+            "quote": "Deliver the vehicle authorization to Brick Cage."
+          }
+        ]
+      },
+      {
+        "id": "revised-authority",
+        "kind": "submit",
+        "entity": "vehicle authorization",
+        "expectedState": "ready_for_review",
+        "date": null,
+        "phone": null,
+        "location": "White Gallery",
+        "time": null,
+        "evidence": [
+          {
+            "filename": "amendment-bill.pdf",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 80,
+            "quote": "Request CN-47. Correction: Destination changes from Brick Cage to White Gallery."
+          },
+          {
+            "filename": "original-handoff.txt",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 48,
+            "quote": "Deliver the vehicle authorization to Brick Cage."
+          },
+          {
+            "filename": "original-handoff.txt",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 14,
+            "quote": "Request CN-47."
+          }
+        ],
+        "actionEvidence": [
+          {
+            "filename": "amendment-bill.pdf",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 80,
+            "quote": "Request CN-47. Correction: Destination changes from Brick Cage to White Gallery."
+          }
+        ]
+      }
+    ],
+    "findings": [
+      {
+        "type": "supersession",
+        "field": "supersession",
+        "taskIds": [
+          "old-authority"
+        ],
+        "searchedScope": null,
+        "evidence": [
+          {
+            "filename": "amendment-bill.pdf",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 80,
+            "quote": "Request CN-47. Correction: Destination changes from Brick Cage to White Gallery."
+          }
+        ]
+      }
+    ],
+    "excluded": []
+  },
+  {
+    "version": 1,
+    "packetId": "v3n-05",
+    "split": "held_out",
+    "scenarioFamily": "duplicate-form-names-independent-submissions",
+    "templateFamily": "paired-routing-token-panel",
+    "sourceTemplateFamilies": [
+      "paired-routing-token-panel"
+    ],
+    "review": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "tasks": [
+      {
+        "id": "pearl",
+        "kind": "submit",
+        "entity": "household transit document",
+        "visitId": "TL-42",
+        "expectedState": "ready_for_review",
+        "date": null,
+        "phone": null,
+        "location": "Pearl Ramp",
+        "time": null,
+        "evidence": [
+          {
+            "filename": "dual-consignment.pdf",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 69,
+            "quote": "Reference TL-42. Submit the household transit document to Pearl Ramp."
+          }
+        ]
+      },
+      {
+        "id": "lake",
+        "kind": "submit",
+        "entity": "household transit document",
+        "visitId": "TL-47",
+        "expectedState": "ready_for_review",
+        "date": null,
+        "phone": null,
+        "location": "Lake Counter",
+        "time": null,
+        "evidence": [
+          {
+            "filename": "dual-consignment.pdf",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 71,
+            "quote": "Reference TL-47. Submit the household transit document to Lake Counter."
+          }
+        ]
+      }
+    ],
+    "findings": [],
+    "excluded": []
+  },
+  {
+    "version": 1,
+    "packetId": "v3n-06",
+    "split": "held_out",
+    "scenarioFamily": "phone-change-without-printed-authority",
+    "templateFamily": "rental-shelf-callback-order",
+    "sourceTemplateFamilies": [
+      "rental-shelf-callback-order",
+      "one-key-current-contact-snapshot"
+    ],
+    "review": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "tasks": [
+      {
+        "id": "return-counter",
+        "kind": "call_equipment",
+        "entity": "return equipment counter",
+        "expectedState": "needs_clarification",
+        "date": null,
+        "phone": null,
+        "location": null,
+        "time": null,
+        "evidence": [
+          {
+            "filename": "equipment-ring.txt",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 35,
+            "quote": "Phone the return equipment counter."
+          }
+        ]
+      }
+    ],
+    "findings": [
+      {
+        "type": "contradiction",
+        "field": "phone",
+        "taskIds": [
+          "return-counter"
+        ],
+        "searchedScope": null,
+        "evidence": [
+          {
+            "filename": "equipment-ring.txt",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 35,
+            "quote": "Phone the return equipment counter."
+          },
+          {
+            "filename": "equipment-ring.txt",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 16,
+            "quote": "Reference RC-51."
+          },
+          {
+            "filename": "equipment-ring.txt",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 29,
+            "quote": "Contact number: 202-555-0106."
+          },
+          {
+            "filename": "desk-directory-sheets.txt",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 47,
+            "quote": "Reference RC-51. Callback number: 202-555-0107."
+          }
+        ]
+      }
+    ],
+    "excluded": []
+  },
+  {
+    "version": 1,
+    "packetId": "v3n-07",
+    "split": "held_out",
+    "scenarioFamily": "remote-assignment-posting-after-collection-order",
+    "templateFamily": "handover-progress-log",
+    "sourceTemplateFamilies": [
+      "handover-progress-log",
+      "window-allocation-status-footer"
+    ],
+    "review": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "tasks": [
+      {
+        "id": "stand",
+        "kind": "pick_up",
+        "entity": "small transfer stand",
+        "expectedState": "needs_clarification",
+        "date": null,
+        "phone": null,
+        "location": null,
+        "time": null,
+        "evidence": [
+          {
+            "filename": "reservation-register.txt",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 33,
+            "quote": "Collect the small transfer stand."
+          },
+          {
+            "filename": "reservation-register.txt",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 50,
+            "quote": "Request EV-95 applies to the following collection."
+          }
+        ],
+        "actionEvidence": [
+          {
+            "filename": "reservation-register.txt",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 33,
+            "quote": "Collect the small transfer stand."
+          }
+        ]
+      },
+      {
+        "id": "movement-stub",
+        "kind": "print",
+        "entity": "household movement stub",
+        "expectedState": "ready_for_review",
+        "date": null,
+        "phone": null,
+        "location": null,
+        "time": null,
+        "evidence": [
+          {
+            "filename": "reservation-register.txt",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 34,
+            "quote": "Print the household movement stub."
+          }
+        ]
+      }
+    ],
+    "findings": [
+      {
+        "type": "missing_detail",
+        "field": "location",
+        "taskIds": [
+          "stand"
+        ],
+        "searchedScope": "All documents in this fictional packet.",
+        "evidence": [
+          {
+            "filename": "reservation-register.txt",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 33,
+            "quote": "Collect the small transfer stand."
+          },
+          {
+            "filename": "reservation-register.txt",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 50,
+            "quote": "Request EV-95 applies to the following collection."
+          },
+          {
+            "filename": "later-allocation.txt",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 48,
+            "quote": "Request EV-95. Collection point: will be posted."
+          }
+        ]
+      }
+    ],
+    "excluded": []
+  },
+  {
+    "version": 1,
+    "packetId": "v3n-08",
+    "split": "held_out",
+    "scenarioFamily": "parallel-authorization-states-one-packet",
+    "templateFamily": "double-board-collection-key-strip",
+    "sourceTemplateFamilies": [
+      "double-board-collection-key-strip",
+      "paired-authorization-status-export"
+    ],
+    "review": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "tasks": [
+      {
+        "id": "sling",
+        "kind": "pick_up",
+        "entity": "padded transfer sling",
+        "visitId": "BG-19",
+        "expectedState": "ready_for_review",
+        "date": null,
+        "phone": null,
+        "location": "Copper Window",
+        "time": null,
+        "evidence": [
+          {
+            "filename": "two-release-dockets.pdf",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 103,
+            "quote": "Reference BG-19. Pick up the padded transfer sling from Copper Window only if authorization is granted."
+          },
+          {
+            "filename": "release-sidecar.txt",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 13,
+            "quote": "Record BG-19."
+          },
+          {
+            "filename": "release-sidecar.txt",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 30,
+            "quote": "Authorization status: granted."
+          }
+        ]
+      },
+      {
+        "id": "reacher",
+        "kind": "pick_up",
+        "entity": "reacher",
+        "visitId": "BG-21",
+        "expectedState": "needs_clarification",
+        "date": null,
+        "phone": null,
+        "location": "Onyx Cage",
+        "time": null,
+        "evidence": [
+          {
+            "filename": "two-release-dockets.pdf",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 86,
+            "quote": "Reference BG-21. Retrieve the reacher from Onyx Cage only if authorization is granted."
+          }
+        ]
+      }
+    ],
+    "findings": [
+      {
+        "type": "ambiguity",
+        "field": "condition",
+        "taskIds": [
+          "reacher"
+        ],
+        "searchedScope": null,
+        "evidence": [
+          {
+            "filename": "two-release-dockets.pdf",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 86,
+            "quote": "Reference BG-21. Retrieve the reacher from Onyx Cage only if authorization is granted."
+          },
+          {
+            "filename": "release-sidecar.txt",
+            "page": 1,
+            "line": 5,
+            "start": 0,
+            "end": 13,
+            "quote": "Record BG-21."
+          },
+          {
+            "filename": "release-sidecar.txt",
+            "page": 1,
+            "line": 6,
+            "start": 0,
+            "end": 30,
+            "quote": "Authorization status: pending."
+          }
+        ]
+      }
+    ],
+    "excluded": []
+  },
+  {
+    "version": 1,
+    "packetId": "v3n-09",
+    "split": "held_out",
+    "scenarioFamily": "paired-prerequisites-only-one-confirmed",
+    "templateFamily": "join-condition-paper-route",
+    "sourceTemplateFamilies": [
+      "join-condition-paper-route",
+      "two-step-clearance-status-certificate"
+    ],
+    "review": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "tasks": [
+      {
+        "id": "community-pass",
+        "kind": "bring",
+        "entity": "community pass",
+        "visitId": "YR-60",
+        "expectedState": "needs_clarification",
+        "date": null,
+        "phone": null,
+        "location": null,
+        "time": null,
+        "evidence": [
+          {
+            "filename": "dispatch-note.txt",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 96,
+            "quote": "Reference YR-60. Bring the community pass only if clearance is signed and approval is confirmed."
+          }
+        ]
+      },
+      {
+        "id": "travel-label",
+        "kind": "print",
+        "entity": "outer travel label",
+        "expectedState": "ready_for_review",
+        "date": null,
+        "phone": null,
+        "location": null,
+        "time": null,
+        "evidence": [
+          {
+            "filename": "dispatch-note.txt",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 29,
+            "quote": "Print the outer travel label."
+          }
+        ]
+      }
+    ],
+    "findings": [
+      {
+        "type": "ambiguity",
+        "field": "condition",
+        "taskIds": [
+          "community-pass"
+        ],
+        "searchedScope": null,
+        "evidence": [
+          {
+            "filename": "dispatch-note.txt",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 96,
+            "quote": "Reference YR-60. Bring the community pass only if clearance is signed and approval is confirmed."
+          },
+          {
+            "filename": "desk-check.pdf",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 13,
+            "quote": "Record YR-60."
+          },
+          {
+            "filename": "desk-check.pdf",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 25,
+            "quote": "Clearance status: signed."
+          },
+          {
+            "filename": "desk-check.pdf",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 30,
+            "quote": "Approval is still outstanding."
+          }
+        ]
+      }
+    ],
+    "excluded": []
+  },
+  {
+    "version": 1,
+    "packetId": "v3n-10",
+    "split": "held_out",
+    "scenarioFamily": "confirmed-prerequisite-for-returned-document",
+    "templateFamily": "return-letter-with-clearance-clause",
+    "sourceTemplateFamilies": [
+      "return-letter-with-clearance-clause",
+      "signed-release-receipt-status-note"
+    ],
+    "review": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "tasks": [
+      {
+        "id": "affidavit",
+        "kind": "submit",
+        "entity": "signed transport affidavit",
+        "visitId": "DT-88",
+        "expectedState": "ready_for_review",
+        "date": null,
+        "phone": null,
+        "location": "Alder Intake",
+        "time": null,
+        "evidence": [
+          {
+            "filename": "porter-drop.txt",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 101,
+            "quote": "Reference DT-88. Return the signed transport affidavit to Alder Intake after the release is received."
+          },
+          {
+            "filename": "office-confirm.txt",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 39,
+            "quote": "Record DT-88. Release status: received."
+          }
+        ]
+      }
+    ],
+    "findings": [],
+    "excluded": []
+  },
+  {
+    "version": 1,
+    "packetId": "v3n-11",
+    "split": "held_out",
+    "scenarioFamily": "cross-sheet-dispute-on-one-clock",
+    "templateFamily": "escort-routing-half-sheet",
+    "sourceTemplateFamilies": [
+      "escort-routing-half-sheet",
+      "explicit-visit-clock-record"
+    ],
+    "review": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "tasks": [
+      {
+        "id": "mariner",
+        "kind": "attend",
+        "entity": "Mariner Hall appointment",
+        "visitId": "CJ-59",
+        "expectedState": "needs_clarification",
+        "date": "2027-11-04",
+        "phone": null,
+        "location": "Silver Turnstile",
+        "time": null,
+        "evidence": [
+          {
+            "filename": "meeting-brief.pdf",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 69,
+            "quote": "Visit CJ-59. Attend the Mariner Hall appointment on November 4, 2027."
+          },
+          {
+            "filename": "meeting-brief.pdf",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 27,
+            "quote": "Location: Silver Turnstile."
+          }
+        ]
+      },
+      {
+        "id": "paper-permit",
+        "kind": "print",
+        "entity": "paper transit permit",
+        "expectedState": "ready_for_review",
+        "date": null,
+        "phone": null,
+        "location": null,
+        "time": null,
+        "evidence": [
+          {
+            "filename": "meeting-brief.pdf",
+            "page": 1,
+            "line": 5,
+            "start": 0,
+            "end": 31,
+            "quote": "Print the paper transit permit."
+          }
+        ]
+      }
+    ],
+    "findings": [
+      {
+        "type": "contradiction",
+        "field": "time",
+        "taskIds": [
+          "mariner"
+        ],
+        "searchedScope": null,
+        "evidence": [
+          {
+            "filename": "meeting-brief.pdf",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 69,
+            "quote": "Visit CJ-59. Attend the Mariner Hall appointment on November 4, 2027."
+          },
+          {
+            "filename": "meeting-brief.pdf",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 17,
+            "quote": "Slot time: 10:15."
+          },
+          {
+            "filename": "second-clock-slip.txt",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 35,
+            "quote": "Visit CJ-59. Reporting time: 10:45."
+          }
+        ]
+      }
+    ],
+    "excluded": []
+  },
+  {
+    "version": 1,
+    "packetId": "v3n-12",
+    "split": "held_out",
+    "scenarioFamily": "separate-calendar-assertions-one-id",
+    "templateFamily": "fingerprint-free-appointment-insert",
+    "sourceTemplateFamilies": [
+      "fingerprint-free-appointment-insert",
+      "booking-date-owner-export"
+    ],
+    "review": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "tasks": [
+      {
+        "id": "alder",
+        "kind": "attend",
+        "entity": "Alder Court follow-up",
+        "visitId": "EA-52",
+        "expectedState": "needs_clarification",
+        "date": null,
+        "phone": null,
+        "location": "Row D",
+        "time": "08:25",
+        "evidence": [
+          {
+            "filename": "contact-sheet.txt",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 46,
+            "quote": "Visit EA-52. Attend the Alder Court follow-up."
+          },
+          {
+            "filename": "contact-sheet.txt",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 22,
+            "quote": "Arrival time: 8:25 AM."
+          },
+          {
+            "filename": "contact-sheet.txt",
+            "page": 1,
+            "line": 5,
+            "start": 0,
+            "end": 13,
+            "quote": "Venue: Row D."
+          }
+        ]
+      }
+    ],
+    "findings": [
+      {
+        "type": "contradiction",
+        "field": "date",
+        "taskIds": [
+          "alder"
+        ],
+        "searchedScope": null,
+        "evidence": [
+          {
+            "filename": "contact-sheet.txt",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 46,
+            "quote": "Visit EA-52. Attend the Alder Court follow-up."
+          },
+          {
+            "filename": "contact-sheet.txt",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 23,
+            "quote": "Date: November 6, 2027."
+          },
+          {
+            "filename": "scheduler-ledger.txt",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 42,
+            "quote": "Visit EA-52. Visit date: November 8, 2027."
+          }
+        ]
+      }
+    ],
+    "excluded": []
+  },
+  {
+    "version": 1,
+    "packetId": "v3n-13",
+    "split": "held_out",
+    "scenarioFamily": "recipient-fields-conflict-without-duplicate-actions",
+    "templateFamily": "paper-route-reference-ticket",
+    "sourceTemplateFamilies": [
+      "paper-route-reference-ticket",
+      "typed-recipient-register"
+    ],
+    "review": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "tasks": [
+      {
+        "id": "support-letter",
+        "kind": "submit",
+        "entity": "signed support letter",
+        "expectedState": "needs_clarification",
+        "date": null,
+        "phone": null,
+        "location": null,
+        "time": null,
+        "evidence": [
+          {
+            "filename": "signer-route.txt",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 34,
+            "quote": "Deliver the signed support letter."
+          },
+          {
+            "filename": "signer-route.txt",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 16,
+            "quote": "Reference TS-24."
+          }
+        ],
+        "actionEvidence": [
+          {
+            "filename": "signer-route.txt",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 34,
+            "quote": "Deliver the signed support letter."
+          }
+        ]
+      },
+      {
+        "id": "marked-copy",
+        "kind": "bring",
+        "entity": "marked copy",
+        "expectedState": "ready_for_review",
+        "date": null,
+        "phone": null,
+        "location": null,
+        "time": null,
+        "evidence": [
+          {
+            "filename": "signer-route.txt",
+            "page": 1,
+            "line": 5,
+            "start": 0,
+            "end": 22,
+            "quote": "Bring the marked copy."
+          }
+        ]
+      }
+    ],
+    "findings": [
+      {
+        "type": "contradiction",
+        "field": "location",
+        "taskIds": [
+          "support-letter"
+        ],
+        "searchedScope": null,
+        "evidence": [
+          {
+            "filename": "signer-route.txt",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 34,
+            "quote": "Deliver the signed support letter."
+          },
+          {
+            "filename": "signer-route.txt",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 16,
+            "quote": "Reference TS-24."
+          },
+          {
+            "filename": "signer-route.txt",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 23,
+            "quote": "Recipient: Oak Passage."
+          },
+          {
+            "filename": "receiver-ledger.pdf",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 51,
+            "quote": "Reference TS-24. Delivery destination: Copper Hall."
+          }
+        ]
+      }
+    ],
+    "excluded": []
+  },
+  {
+    "version": 1,
+    "packetId": "v3n-14",
+    "split": "held_out",
+    "scenarioFamily": "oblique-carry-instruction-with-clear-call",
+    "templateFamily": "colloquial-handoff-copy",
+    "sourceTemplateFamilies": [
+      "colloquial-handoff-copy"
+    ],
+    "review": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "tasks": [
+      {
+        "id": "ridge",
+        "kind": "bring",
+        "entity": "signed Ridge access authorization",
+        "expectedState": "ready_for_review",
+        "date": null,
+        "phone": null,
+        "location": null,
+        "time": null,
+        "evidence": [
+          {
+            "filename": "household-taking-list.txt",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 70,
+            "quote": "Please make sure the signed Ridge access authorization is in your bag."
+          }
+        ]
+      },
+      {
+        "id": "storage",
+        "kind": "call_equipment",
+        "entity": "loaner storage desk",
+        "expectedState": "ready_for_review",
+        "date": null,
+        "phone": "202-555-0191",
+        "location": null,
+        "time": null,
+        "evidence": [
+          {
+            "filename": "household-taking-list.txt",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 45,
+            "quote": "Ring the loaner storage desk on 202-555-0191."
+          }
+        ]
+      }
+    ],
+    "findings": [],
+    "excluded": [
+      {
+        "id": "driver-slips",
+        "reason": "The text describes a different actor who already has access slips.",
+        "evidence": [
+          {
+            "filename": "household-taking-list.txt",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 45,
+            "quote": "Drivers already carry their own access slips."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": 1,
+    "packetId": "v3n-15",
+    "split": "held_out",
+    "scenarioFamily": "different-actors-on-current-dispatch",
+    "templateFamily": "two-role-staff-and-family-folio",
+    "sourceTemplateFamilies": [
+      "two-role-staff-and-family-folio"
+    ],
+    "review": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "tasks": [
+      {
+        "id": "crossing",
+        "kind": "print",
+        "entity": "crossing voucher",
+        "expectedState": "ready_for_review",
+        "date": null,
+        "phone": null,
+        "location": null,
+        "time": null,
+        "evidence": [
+          {
+            "filename": "dual-role-dispatch.pdf",
+            "page": 1,
+            "line": 6,
+            "start": 0,
+            "end": 31,
+            "quote": "Print out the crossing voucher."
+          }
+        ]
+      },
+      {
+        "id": "ferry",
+        "kind": "submit",
+        "entity": "ferry support document",
+        "expectedState": "ready_for_review",
+        "date": null,
+        "phone": null,
+        "location": "the Blue Counter",
+        "time": null,
+        "evidence": [
+          {
+            "filename": "dual-role-dispatch.pdf",
+            "page": 1,
+            "line": 7,
+            "start": 0,
+            "end": 55,
+            "quote": "Hand in the ferry support document to the Blue Counter."
+          }
+        ]
+      }
+    ],
+    "findings": [],
+    "excluded": [
+      {
+        "id": "staff-sheet",
+        "reason": "This is explicitly a facility staff action.",
+        "evidence": [
+          {
+            "filename": "dual-role-dispatch.pdf",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 40,
+            "quote": "Print the operator identification sheet."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": 1,
+    "packetId": "v3n-16",
+    "split": "held_out",
+    "scenarioFamily": "approximate-arrival-instead-of-fixed-slot",
+    "templateFamily": "timing-constraint-imperative-folio",
+    "sourceTemplateFamilies": [
+      "timing-constraint-imperative-folio"
+    ],
+    "review": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "tasks": [
+      {
+        "id": "sand-garden",
+        "kind": "attend",
+        "entity": "Sand Garden appointment",
+        "visitId": "LP-21",
+        "expectedState": "needs_clarification",
+        "date": "2027-11-20",
+        "phone": null,
+        "location": "Cedar Gate",
+        "time": null,
+        "evidence": [
+          {
+            "filename": "approximate-clock-card.pdf",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 83,
+            "quote": "Visit LP-21. Attend the Sand Garden appointment on November 20, 2027 at about 3 PM."
+          },
+          {
+            "filename": "approximate-clock-card.pdf",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 17,
+            "quote": "Site: Cedar Gate."
+          }
+        ]
+      },
+      {
+        "id": "escort",
+        "kind": "bring",
+        "entity": "interim escort packet",
+        "expectedState": "ready_for_review",
+        "date": null,
+        "phone": null,
+        "location": null,
+        "time": null,
+        "evidence": [
+          {
+            "filename": "approximate-clock-card.pdf",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 32,
+            "quote": "Bring the interim escort packet."
+          }
+        ]
+      }
+    ],
+    "findings": [
+      {
+        "type": "ambiguity",
+        "field": "time",
+        "taskIds": [
+          "sand-garden"
+        ],
+        "searchedScope": null,
+        "evidence": [
+          {
+            "filename": "approximate-clock-card.pdf",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 83,
+            "quote": "Visit LP-21. Attend the Sand Garden appointment on November 20, 2027 at about 3 PM."
+          }
+        ]
+      }
+    ],
+    "excluded": []
+  },
+  {
+    "version": 1,
+    "packetId": "v3n-17",
+    "split": "held_out",
+    "scenarioFamily": "rival-amendments-from-equal-authority",
+    "templateFamily": "single-appointment-site-card",
+    "sourceTemplateFamilies": [
+      "single-appointment-site-card",
+      "parallel-signed-updates-in-one-folio"
+    ],
+    "review": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "tasks": [
+      {
+        "id": "anchor-loft",
+        "kind": "attend",
+        "entity": "Anchor Loft follow-up",
+        "visitId": "HB-55",
+        "expectedState": "needs_clarification",
+        "date": "2027-11-24",
+        "phone": null,
+        "location": "Glass Desk",
+        "time": "09:50",
+        "evidence": [
+          {
+            "filename": "site-stub.txt",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 67,
+            "quote": "Visit HB-55. Attend the Anchor Loft follow-up on November 24, 2027."
+          },
+          {
+            "filename": "site-stub.txt",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 17,
+            "quote": "Site: Glass Desk."
+          },
+          {
+            "filename": "site-stub.txt",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 12,
+            "quote": "Time: 09:50."
+          }
+        ]
+      },
+      {
+        "id": "access-form",
+        "kind": "print",
+        "entity": "portable access form",
+        "expectedState": "ready_for_review",
+        "date": null,
+        "phone": null,
+        "location": null,
+        "time": null,
+        "evidence": [
+          {
+            "filename": "equal-corrections.pdf",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 31,
+            "quote": "Print the portable access form."
+          }
+        ]
+      }
+    ],
+    "findings": [
+      {
+        "type": "ambiguity",
+        "field": "authority",
+        "taskIds": [
+          "anchor-loft"
+        ],
+        "searchedScope": null,
+        "evidence": [
+          {
+            "filename": "site-stub.txt",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 67,
+            "quote": "Visit HB-55. Attend the Anchor Loft follow-up on November 24, 2027."
+          },
+          {
+            "filename": "equal-corrections.pdf",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 67,
+            "quote": "Visit HB-55. Correction: Site changes from Glass Desk to Brass Bay."
+          },
+          {
+            "filename": "equal-corrections.pdf",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 66,
+            "quote": "Visit HB-55. Amendment: Site changes from Glass Desk to Wood Gate."
+          }
+        ]
+      }
+    ],
+    "excluded": []
+  },
+  {
+    "version": 1,
+    "packetId": "v3n-18",
+    "split": "held_out",
+    "scenarioFamily": "reference-directory-with-no-actions",
+    "templateFamily": "poster-styled-directory-export",
+    "sourceTemplateFamilies": [
+      "poster-styled-directory-export"
+    ],
+    "review": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "tasks": [],
+    "findings": [],
+    "excluded": [
+      {
+        "id": "directory",
+        "reason": "Static reference data, with neither a call instruction nor an assignment.",
+        "evidence": [
+          {
+            "filename": "contact-address-poster.txt",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 39,
+            "quote": "Community transport hours: 08:30–14:30."
+          },
+          {
+            "filename": "contact-address-poster.txt",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 47,
+            "quote": "Parking records office telephone: 202-555-0162."
+          }
+        ]
+      },
+      {
+        "id": "retired-example",
+        "reason": "The return site is explicitly part of an old example.",
+        "evidence": [
+          {
+            "filename": "contact-address-poster.txt",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 57,
+            "quote": "An old example names the west passage as the return site."
+          }
+        ]
+      }
+    ]
+  }
+]

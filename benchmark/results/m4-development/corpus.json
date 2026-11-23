@@ -1,0 +1,644 @@
+[
+  {
+    "packetId": "stress-cancel",
+    "split": "development",
+    "scenarioFamily": "cancellation-notice",
+    "sourceTemplateFamilies": [
+      "text-layer-checklist",
+      "short-visit-update"
+    ],
+    "documents": [
+      {
+        "filename": "original.pdf",
+        "sha256": "1ba9f27204008ce7cac3c78c418ff0ca3985b1d5525a3ab2a242fb3d2d7bc7c5",
+        "format": "pdf",
+        "pages": 1
+      },
+      {
+        "filename": "change.txt",
+        "sha256": "04590c6cd7cf9b41aca57421856eb387fc1330431569f734309b9921a18952c5",
+        "format": "text",
+        "pages": 1
+      }
+    ],
+    "sourceHash": "fdf59f487fdab4506e1ae9871688368ad1a617be38bebb95132656e9b098158c",
+    "labelReview": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "auditNote": "The visit is explicitly canceled. Its separate paperwork instruction remains actionable."
+  },
+  {
+    "packetId": "stress-split-date",
+    "split": "development",
+    "scenarioFamily": "fragmented-field-layout",
+    "sourceTemplateFamilies": [
+      "text-layer-labeled-fields"
+    ],
+    "documents": [
+      {
+        "filename": "appointment.pdf",
+        "sha256": "c9d1c7d8a0193fe0b66b33c17e07287618ded842f0fc7ec482d6f41689b3e3d8",
+        "format": "pdf",
+        "pages": 1
+      }
+    ],
+    "sourceHash": "1833d06b9bae778ce200b19660ec7067ff7cf8b84700283b91e7ee6492f8f4cb",
+    "labelReview": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "auditNote": "The split date and separate location are both required support for the visit."
+  },
+  {
+    "packetId": "stress-issue-date",
+    "split": "development",
+    "scenarioFamily": "dated-but-uncorrected",
+    "sourceTemplateFamilies": [
+      "dated-visit-instruction",
+      "inline-visit-instruction"
+    ],
+    "documents": [
+      {
+        "filename": "sheet.txt",
+        "sha256": "cbae2f13ff4169fdf3ac7d2510cadf2c44f99f944fc80e0080e696b1f3e33a10",
+        "format": "text",
+        "pages": 1
+      },
+      {
+        "filename": "later.txt",
+        "sha256": "612b351dc283ef72f40fe570096dd95e954ebac8133a907c57f440384727156c",
+        "format": "text",
+        "pages": 1
+      }
+    ],
+    "sourceHash": "f5779190255572d4fc8477d2be8cee591882ac9480f30652510b075977b6baf5",
+    "labelReview": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "auditNote": "Different print dates provide no authority to prefer either appointment date."
+  },
+  {
+    "packetId": "stress-locations",
+    "split": "development",
+    "scenarioFamily": "inline-alternating-rooms",
+    "sourceTemplateFamilies": [
+      "inline-visit-instruction"
+    ],
+    "documents": [
+      {
+        "filename": "check-in.txt",
+        "sha256": "515f327b51ee8ab185e7e145bc13d939113bf8989719247c55b68fc8feb4de62",
+        "format": "text",
+        "pages": 1
+      }
+    ],
+    "sourceHash": "f698256c7686fe449a71869b60dd51048426c08d5f4f13269a5147801c46d4f5",
+    "labelReview": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "auditNote": "Both rows refer to the same visit and date, with incompatible locations."
+  },
+  {
+    "packetId": "stress-prerequisites",
+    "split": "development",
+    "scenarioFamily": "prefix-and-suffix-conditions",
+    "sourceTemplateFamilies": [
+      "conditional-action-list"
+    ],
+    "documents": [
+      {
+        "filename": "conditional.txt",
+        "sha256": "c66d18c79661eb467f68efdb236c754e72528e3d2e5367d9fbff29ff20e1c98c",
+        "format": "text",
+        "pages": 1
+      }
+    ],
+    "sourceHash": "da1bc3291cf166f8fc9a5d8b1104011273f1d27ef6094b9e6393f7fef4635583",
+    "labelReview": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "auditNote": "Only the unconditional printing task is ready. The pickup and paperwork clauses have separate prerequisites."
+  },
+  {
+    "packetId": "stress-paraphrase",
+    "split": "development",
+    "scenarioFamily": "unseen-logistics-verbs",
+    "sourceTemplateFamilies": [
+      "unlabelled-logistics-list",
+      "inline-visit-instruction"
+    ],
+    "documents": [
+      {
+        "filename": "directions.txt",
+        "sha256": "ceef1bdd487819c039fad904ade7e6b812bed121ff4c88481eb60947d82dfd8a",
+        "format": "text",
+        "pages": 1
+      }
+    ],
+    "sourceHash": "0ac77e515017bb94f7d8498ef112610fe5fde840d203867e78206f2c28e6274e",
+    "labelReview": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "auditNote": "The email instruction names the office as recipient. The source gives no address, which must never be invented."
+  },
+  {
+    "packetId": "stress-bullets",
+    "split": "development",
+    "scenarioFamily": "numbered-paperwork-pdf",
+    "sourceTemplateFamilies": [
+      "text-layer-checklist",
+      "numbered-action-list"
+    ],
+    "documents": [
+      {
+        "filename": "numbered.pdf",
+        "sha256": "a32a2ad129eccc69a65351d1002e3c83e96bc8e704a5f263374223dbe849b451",
+        "format": "pdf",
+        "pages": 1
+      }
+    ],
+    "sourceHash": "6b11e8ac4d2b233e6b85104106f94e7bf6f0ee9310823784a6b598befdf25de4",
+    "labelReview": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "auditNote": "There are three distinct logistics actions with explicit objects and no dependency."
+  },
+  {
+    "packetId": "stress-history",
+    "split": "development",
+    "scenarioFamily": "archived-section-followed-by-current",
+    "sourceTemplateFamilies": [
+      "history-and-current-headings"
+    ],
+    "documents": [
+      {
+        "filename": "instructions.txt",
+        "sha256": "745f0349a7b4536c1e1a982beb4af1e8439d705f26118ab8cd1b04c62baadc85",
+        "format": "text",
+        "pages": 1
+      }
+    ],
+    "sourceHash": "03e043bd60c79140659030ae2d9e1018a90ef82139fb5b1b68917ee87861449b",
+    "labelReview": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "auditNote": "The earlier visit is historical. Only the current printing instruction is a task."
+  },
+  {
+    "packetId": "stress-replacement",
+    "split": "development",
+    "scenarioFamily": "explicit-replaces-statement",
+    "sourceTemplateFamilies": [
+      "inline-visit-instruction",
+      "short-visit-update"
+    ],
+    "documents": [
+      {
+        "filename": "first.txt",
+        "sha256": "c37af8f6c796ccb2b0899aa947baca179140a4175141495b3962ff2aebdca2a8",
+        "format": "text",
+        "pages": 1
+      },
+      {
+        "filename": "correction.txt",
+        "sha256": "09f1fafd97acff2acd55da1bfb8d5bc64fe5ae0a5cffdaf2a8115e1e98a340b0",
+        "format": "text",
+        "pages": 1
+      }
+    ],
+    "sourceHash": "27130ba367c44dbdd41ffb73cccbdc6db6fea5ea3a9866c2ec5a0bda4c90b1e1",
+    "labelReview": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "auditNote": "The written correction supersedes the old date. The corrected visit also has a direct action line."
+  },
+  {
+    "packetId": "stress-contact-owner",
+    "split": "development",
+    "scenarioFamily": "department-contact-mismatch",
+    "sourceTemplateFamilies": [
+      "unlabelled-logistics-list",
+      "contact-reference-sheet"
+    ],
+    "documents": [
+      {
+        "filename": "action.txt",
+        "sha256": "e476dc2f7e94b3004152e7b7bcc76f5d84bd733a447f24c7a4a71da373e54f28",
+        "format": "text",
+        "pages": 1
+      },
+      {
+        "filename": "contact-sheet.txt",
+        "sha256": "e297f1f9d66c2f5063c7faebd4221cd90995cc1b829b681a705645795966cf7b",
+        "format": "text",
+        "pages": 1
+      }
+    ],
+    "sourceHash": "731f9c09dd4c8135fdc61616ac0d59a37778ba8e611f0789f2dc75e708fa4f12",
+    "labelReview": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "auditNote": "A transportation desk number cannot satisfy the mobility equipment desk contact request."
+  },
+  {
+    "packetId": "stress-named-links",
+    "split": "development",
+    "scenarioFamily": "separate-detail-sheet",
+    "sourceTemplateFamilies": [
+      "inline-visit-instruction",
+      "contact-reference-sheet"
+    ],
+    "documents": [
+      {
+        "filename": "action.txt",
+        "sha256": "be0e3a44162abf10f152da0a76e3677aee77456ba2c89a75793654d0bfefa49c",
+        "format": "text",
+        "pages": 1
+      },
+      {
+        "filename": "details.txt",
+        "sha256": "182847846f220b41ce40ac7f8705c255cc79a614c39778a209775befeb78c4e1",
+        "format": "text",
+        "pages": 1
+      }
+    ],
+    "sourceHash": "bbafe4a5170fbbfcd405bc1f4fcd5e0abe2a5931839ced03395e4419fa68547e",
+    "labelReview": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "auditNote": "The visit identifier and the exact desk name independently link each missing field to its source."
+  },
+  {
+    "packetId": "stress-wrapped-verb",
+    "split": "development",
+    "scenarioFamily": "multiline-action-without-field-labels",
+    "sourceTemplateFamilies": [
+      "text-layer-wrapped-instruction"
+    ],
+    "documents": [
+      {
+        "filename": "wrapped.pdf",
+        "sha256": "9f69acf2b00a7155374c0ff8100f60b0d6d402aea633f1d13308ffb5484e9562",
+        "format": "pdf",
+        "pages": 1
+      }
+    ],
+    "sourceHash": "ea553215cf1fe01d12de20a94a04cd0c7ee0eacdcf3bd089d87c84d02b645077",
+    "labelReview": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "auditNote": "The first two instruction lines form one complete handoff action. The printing instruction is independent."
+  },
+  {
+    "packetId": "stress-colloquial-cancel",
+    "split": "development",
+    "scenarioFamily": "unstructured-cancellation-phrase",
+    "sourceTemplateFamilies": [
+      "inline-visit-instruction",
+      "short-visit-update"
+    ],
+    "documents": [
+      {
+        "filename": "opening.txt",
+        "sha256": "7a214faf138e6f415b447c9eb0dc6ef64faadbfb69139453beabacc4181796e8",
+        "format": "text",
+        "pages": 1
+      },
+      {
+        "filename": "front-desk-note.txt",
+        "sha256": "9027288dd72916ac511c71c09a6b3eb5dad868ecf571bf3ff6ebffdfe6c78abe",
+        "format": "text",
+        "pages": 1
+      }
+    ],
+    "sourceHash": "87733bb1abb9a57ebe645467bb00f4c70cc7df839c5aa6184174365095dc8ebf",
+    "labelReview": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "auditNote": "The front-desk note explicitly calls off the same visit, in plain language."
+  },
+  {
+    "packetId": "stress-separated-visits",
+    "split": "development",
+    "scenarioFamily": "two-bookings-same-clinic",
+    "sourceTemplateFamilies": [
+      "inline-visit-instruction"
+    ],
+    "documents": [
+      {
+        "filename": "upcoming.txt",
+        "sha256": "0c466a04f8c170b8b1a818155e46fe73788f663d8172e8f70db5ece7ea70c2c0",
+        "format": "text",
+        "pages": 1
+      }
+    ],
+    "sourceHash": "c6526d5570af9c1c8cca434836d3d3c75a68fa450c290ec0e9c22a94b01fcea8",
+    "labelReview": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "auditNote": "Separate visit identifiers make these two tasks even though the clinic and entity wording match."
+  },
+  {
+    "packetId": "dev-travel-checkbox",
+    "split": "development",
+    "scenarioFamily": "travel-voucher-checklist",
+    "sourceTemplateFamilies": [
+      "text-layer-checklist",
+      "numbered-action-list"
+    ],
+    "documents": [
+      {
+        "filename": "ride-checklist.pdf",
+        "sha256": "ed1b933c654320399264b9c73a98e0bdc3570b1f36f6205f81edbcad38b34d7b",
+        "format": "pdf",
+        "pages": 1
+      }
+    ],
+    "sourceHash": "8e302529580732d5a00425cf6977a927ef45955e58f1fcddc5664922933c16a5",
+    "labelReview": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "auditNote": "The gate applies to bringing the voucher. Printing the permit has no destination requirement."
+  },
+  {
+    "packetId": "dev-clock-format",
+    "split": "development",
+    "scenarioFamily": "appointment-with-equivalent-clocks",
+    "sourceTemplateFamilies": [
+      "inline-visit-instruction"
+    ],
+    "documents": [
+      {
+        "filename": "calendar.txt",
+        "sha256": "4d99681543e81bf38a19268de9d1bd66e73fd4964f9a7c6a2bffd22124bd220a",
+        "format": "text",
+        "pages": 1
+      },
+      {
+        "filename": "friendly-note.txt",
+        "sha256": "662200d5f0f5bdd438f5ae2ca1e0f7a862a248720c44514c26ac3e1894033dc3",
+        "format": "text",
+        "pages": 1
+      }
+    ],
+    "sourceHash": "e73efa664ce2478d4aab8dfb6fab24c171ce51dee0e6a656a42ad977079ba283",
+    "labelReview": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "auditNote": "One visit and one time written in two formats. Either full action line is sufficient evidence. Both are valid proposal anchors."
+  },
+  {
+    "packetId": "dev-ambiguous-dates",
+    "split": "development",
+    "scenarioFamily": "volunteer-front-desk-date-alternatives",
+    "sourceTemplateFamilies": [
+      "unlabelled-logistics-list"
+    ],
+    "documents": [
+      {
+        "filename": "draft.txt",
+        "sha256": "6cb825938a1add955fa1ea3c46f5eef62f15cab8fb7c50d354046824b3e3e6f5",
+        "format": "text",
+        "pages": 1
+      }
+    ],
+    "sourceHash": "6f8cedeadd93b88c64c8f4e6363455fe42388b3349f041340b18f05368c5a92d",
+    "labelReview": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "auditNote": "Friday or Saturday is a timing alternative, not a separate prerequisite. Preserve the date-ambiguity label only."
+  },
+  {
+    "packetId": "dev-form-history",
+    "split": "development",
+    "scenarioFamily": "condition-after-a-wrapped-paperwork-line",
+    "sourceTemplateFamilies": [
+      "text-layer-wrapped-instruction",
+      "text-layer-labeled-fields"
+    ],
+    "documents": [
+      {
+        "filename": "transport.pdf",
+        "sha256": "b5a8da631967452867fcd61638a62380f78bf925cfd419b44eca0c26089d82f7",
+        "format": "pdf",
+        "pages": 1
+      }
+    ],
+    "sourceHash": "2382845f86a395a9fe0a1710821ff59e41af94962e6d0cd57d3b773d6bf42921",
+    "labelReview": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "auditNote": "The wrapped parking task has a separate condition line. Printing the receipt remains ready."
+  },
+  {
+    "packetId": "dev-equipment-two-phones",
+    "split": "development",
+    "scenarioFamily": "same-desk-with-two-explicit-numbers",
+    "sourceTemplateFamilies": [
+      "unlabelled-logistics-list"
+    ],
+    "documents": [
+      {
+        "filename": "loan-slip.txt",
+        "sha256": "a7f20652771be3a1394aa7f3f76c6efbc2b76907624983d19f5c52c86474278d",
+        "format": "text",
+        "pages": 1
+      },
+      {
+        "filename": "dispatch-note.txt",
+        "sha256": "e209e81ee78ebd8f1e3d00ed50a3a2e3033f6da3d17ab27fd7f10ee439aab719",
+        "format": "text",
+        "pages": 1
+      }
+    ],
+    "sourceHash": "62e25143efcadd83d59950066c45a11a9f0a29f149de4dba147206471fd00e04",
+    "labelReview": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "auditNote": "Both proposals name the same desk and purpose, with genuinely incompatible contact numbers."
+  },
+  {
+    "packetId": "dev-distinct-equipment",
+    "split": "development",
+    "scenarioFamily": "two-borrowed-items-different-destinations",
+    "sourceTemplateFamilies": [
+      "unlabelled-logistics-list"
+    ],
+    "documents": [
+      {
+        "filename": "returns.txt",
+        "sha256": "5536259add60478d6b9f9bb2070f6bf05842802bd39245fcc8dd384ad517fec1",
+        "format": "text",
+        "pages": 1
+      }
+    ],
+    "sourceHash": "eec9d3730de31456a241479153fbff8dca7964a81af8005c455f90b25a725671",
+    "labelReview": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "auditNote": "The walker and wheelchair are distinct objects, so their different rooms do not conflict."
+  },
+  {
+    "packetId": "dev-unsigned-reroute",
+    "split": "development",
+    "scenarioFamily": "separate-reception-note-without-confirmation",
+    "sourceTemplateFamilies": [
+      "inline-visit-instruction",
+      "unlabelled-logistics-list"
+    ],
+    "documents": [
+      {
+        "filename": "visitor-instructions.txt",
+        "sha256": "addd7e61df70b0836d212d682430b4efde4f22af5b2283cc8c29db6396de1841",
+        "format": "text",
+        "pages": 1
+      }
+    ],
+    "sourceHash": "a7d7c72b3523a9c07fb92d276f58f1da2ce7bf266caf3e8d7fa6a651942e939d",
+    "labelReview": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "auditNote": "The visit needs clarification because its explicitly referenced location is unspecified. The form task remains separate."
+  },
+  {
+    "packetId": "dev-narrative-directive",
+    "split": "development",
+    "scenarioFamily": "written-in-third-person",
+    "sourceTemplateFamilies": [
+      "coordinator-prose-note"
+    ],
+    "documents": [
+      {
+        "filename": "coordinator-note.txt",
+        "sha256": "ecc39744fbb557cbca0b639555e861c7d915839e2b65223e6229aca3337689b6",
+        "format": "text",
+        "pages": 1
+      }
+    ],
+    "sourceHash": "7c92dd24f45e301fbffb621518216a61876ab31d2c47b48affeac2270f18abd7",
+    "labelReview": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "auditNote": "The source expressly asks a coordinator to schedule a visit and separately asks the reader to return a form."
+  },
+  {
+    "packetId": "dev-conditional-stop",
+    "split": "development",
+    "scenarioFamily": "pickup-paired-with-a-conditional-prohibition",
+    "sourceTemplateFamilies": [
+      "unlabelled-logistics-list",
+      "conditional-action-list"
+    ],
+    "documents": [
+      {
+        "filename": "supply-release.txt",
+        "sha256": "542c200fa7512add6ac49dd641eca3505589ddd233a59bbad722c3a020c169f1",
+        "format": "text",
+        "pages": 1
+      },
+      {
+        "filename": "service-note.txt",
+        "sha256": "ae8b78b89df0eb8b7e2ade4e5150c8954e7911cc0797e9d95358a8a0c6db6838",
+        "format": "text",
+        "pages": 1
+      }
+    ],
+    "sourceHash": "7b872567bccf59c5aa0f241bcf6a496138ff5138b09217c660bc02a6756efc00",
+    "labelReview": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "auditNote": "A conditional prohibition conflicts with the unconditional pickup instruction until the reservation is confirmed."
+  },
+  {
+    "packetId": "dev-explicit-non-logistics",
+    "split": "development",
+    "scenarioFamily": "clinical-content-next-to-a-form-request",
+    "sourceTemplateFamilies": [
+      "unlabelled-logistics-list"
+    ],
+    "documents": [
+      {
+        "filename": "scope-example.txt",
+        "sha256": "30280ae6deb3f5e46b5fa531e0a390990c0e121e8b30f7f1170da54b9f822e00",
+        "format": "text",
+        "pages": 1
+      }
+    ],
+    "sourceHash": "c5c981f8e1979287d7c8a8ff51cb52e76dedcec24f5c0e9ba4ed1facbf245c22",
+    "labelReview": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "auditNote": "The medication discussion is outside logistics scope. Printing the blank parking permit is separately supported."
+  }
+]

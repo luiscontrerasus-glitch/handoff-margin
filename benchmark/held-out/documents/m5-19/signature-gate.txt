@@ -1,0 +1,5 @@
+RETURN ROUTE
+If the witness line is signed:
+    Submit the travel affidavit to the River Desk.
+The witness line has not yet been signed.
+Bring the stamped copy.

@@ -1,0 +1,6 @@
+{
+  "claim": "post-hoc development on exposed M5 fixtures",
+  "originalRun": "m5-held-out-30-v1",
+  "baseline": 30,
+  "modelInferredAgain": false
+}

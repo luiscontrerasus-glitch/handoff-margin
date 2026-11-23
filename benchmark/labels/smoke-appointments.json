@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "packetId": "smoke-appointments",
+  "split": "smoke",
+  "scenarioFamily": "repeated-visit-identifier",
+  "templateFamily": "logistics-sheet-and-clinic-note",
+  "review": { "status": "provisional", "annotators": [], "decisions": [] },
+  "tasks": [
+    {
+      "id": "visit-n17-date-a",
+      "kind": "attend",
+      "entity": "North Clinic follow-up",
+      "visitId": "N-17",
+      "expectedState": "needs_clarification",
+      "date": "2026-11-27",
+      "phone": null,
+      "evidence": [{ "filename": "discharge.pdf", "page": 1, "line": 2, "start": 0, "end": 68, "quote": "Visit N-17. Attend your North Clinic follow-up on November 27, 2026." }]
+    },
+    {
+      "id": "visit-n17-date-b",
+      "kind": "attend",
+      "entity": "North Clinic follow-up",
+      "visitId": "N-17",
+      "expectedState": "needs_clarification",
+      "date": "2026-11-29",
+      "phone": null,
+      "evidence": [{ "filename": "scheduling.txt", "page": 1, "line": 2, "start": 0, "end": 68, "quote": "Visit N-17. Attend your North Clinic follow-up on November 29, 2026." }]
+    },
+    {
+      "id": "print-summary",
+      "kind": "print",
+      "entity": "the visit summary",
+      "expectedState": "ready_for_review",
+      "date": null,
+      "phone": null,
+      "evidence": [{ "filename": "discharge.pdf", "page": 1, "line": 3, "start": 0, "end": 51, "quote": "Print a copy of the visit summary for your records." }]
+    }
+  ],
+  "findings": [
+    {
+      "type": "contradiction",
+      "field": "date",
+      "taskIds": ["visit-n17-date-a", "visit-n17-date-b"],
+      "searchedScope": null
+    }
+  ]
+}

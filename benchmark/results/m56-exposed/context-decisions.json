@@ -1,0 +1,3497 @@
+[
+  {
+    "id": "v2n-01",
+    "rules": [
+      {
+        "taskId": "8f0f7c8503347393f7fb",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "f4d347404e36be0011a7f98e22e20b8197a55513d24a7faba48ac578e5125f5f",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 63,
+            "quote": "Visit RH-42. Attend the Amber Pier appointment on July 6, 2027."
+          }
+        ],
+        "scope": [
+          "RH-42"
+        ],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "date",
+            "value": "2027-07-06",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "f4d347404e36be0011a7f98e22e20b8197a55513d24a7faba48ac578e5125f5f",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 63,
+                "quote": "Visit RH-42. Attend the Amber Pier appointment on July 6, 2027."
+              }
+            ]
+          },
+          {
+            "field": "location",
+            "value": "Parcel Hall",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "f4d347404e36be0011a7f98e22e20b8197a55513d24a7faba48ac578e5125f5f",
+                "page": 1,
+                "line": 5,
+                "start": 0,
+                "end": 22,
+                "quote": "Location: Parcel Hall."
+              }
+            ]
+          },
+          {
+            "field": "time",
+            "value": "15:05",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "f4d347404e36be0011a7f98e22e20b8197a55513d24a7faba48ac578e5125f5f",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 36,
+                "quote": "Visit RH-42. Arrival time: 3:05 p.m."
+              }
+            ]
+          }
+        ],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      },
+      {
+        "taskId": "f413c6acc8a590885314",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "f4d347404e36be0011a7f98e22e20b8197a55513d24a7faba48ac578e5125f5f",
+            "page": 1,
+            "line": 6,
+            "start": 0,
+            "end": 35,
+            "quote": "Bring the stamped gate certificate."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "hybrid": [
+      {
+        "taskId": "8f0f7c8503347393f7fb",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "f4d347404e36be0011a7f98e22e20b8197a55513d24a7faba48ac578e5125f5f",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 63,
+            "quote": "Visit RH-42. Attend the Amber Pier appointment on July 6, 2027."
+          }
+        ],
+        "scope": [
+          "RH-42"
+        ],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "date",
+            "value": "2027-07-06",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "f4d347404e36be0011a7f98e22e20b8197a55513d24a7faba48ac578e5125f5f",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 63,
+                "quote": "Visit RH-42. Attend the Amber Pier appointment on July 6, 2027."
+              }
+            ]
+          },
+          {
+            "field": "location",
+            "value": "Parcel Hall",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "f4d347404e36be0011a7f98e22e20b8197a55513d24a7faba48ac578e5125f5f",
+                "page": 1,
+                "line": 5,
+                "start": 0,
+                "end": 22,
+                "quote": "Location: Parcel Hall."
+              }
+            ]
+          },
+          {
+            "field": "time",
+            "value": "15:05",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "f4d347404e36be0011a7f98e22e20b8197a55513d24a7faba48ac578e5125f5f",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 36,
+                "quote": "Visit RH-42. Arrival time: 3:05 p.m."
+              }
+            ]
+          }
+        ],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      },
+      {
+        "taskId": "f413c6acc8a590885314",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "f4d347404e36be0011a7f98e22e20b8197a55513d24a7faba48ac578e5125f5f",
+            "page": 1,
+            "line": 6,
+            "start": 0,
+            "end": 35,
+            "quote": "Bring the stamped gate certificate."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "rejectedQwen": []
+  },
+  {
+    "id": "v2n-02",
+    "rules": [
+      {
+        "taskId": "a733d9096a037978999d",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "8d81074a3778e82b7e4c1d7046271c8d3ae982f2ea15a06c2cd9eb956ba800f8",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 40,
+            "quote": "Phone the Black Range equipment counter."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "phone",
+            "value": "202-555-0171",
+            "evidence": [
+              {
+                "documentId": "document-2",
+                "digest": "6f3e438c598b0b546d161f769fa2a1d419f5aa3c49c9d2a1de58a1ca5fb76464",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 56,
+                "quote": "Contact for Black Range equipment counter: 202-555-0171."
+              }
+            ]
+          }
+        ],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "hybrid": [
+      {
+        "taskId": "a733d9096a037978999d",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "8d81074a3778e82b7e4c1d7046271c8d3ae982f2ea15a06c2cd9eb956ba800f8",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 40,
+            "quote": "Phone the Black Range equipment counter."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "phone",
+            "value": "202-555-0171",
+            "evidence": [
+              {
+                "documentId": "document-2",
+                "digest": "6f3e438c598b0b546d161f769fa2a1d419f5aa3c49c9d2a1de58a1ca5fb76464",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 56,
+                "quote": "Contact for Black Range equipment counter: 202-555-0171."
+              }
+            ]
+          }
+        ],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "rejectedQwen": [
+      {
+        "candidateIndex": 1,
+        "code": "unsupported_action",
+        "evidence": [
+          {
+            "documentId": "document-2",
+            "digest": "6f3e438c598b0b546d161f769fa2a1d419f5aa3c49c9d2a1de58a1ca5fb76464",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 56,
+            "quote": "Contact for Black Range equipment counter: 202-555-0171."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v2n-03",
+    "rules": [
+      {
+        "taskId": "753a6df198cb1aeaef95",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 77,
+            "quote": "Visit QUAY-7. Attend the Tarragon Suite appointment on July 10, 2027 at 9 AM."
+          }
+        ],
+        "scope": [
+          "QUAY-7"
+        ],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "date",
+            "value": "2027-07-10",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 77,
+                "quote": "Visit QUAY-7. Attend the Tarragon Suite appointment on July 10, 2027 at 9 AM."
+              }
+            ]
+          },
+          {
+            "field": "time",
+            "value": "09:00",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 77,
+                "quote": "Visit QUAY-7. Attend the Tarragon Suite appointment on July 10, 2027 at 9 AM."
+              }
+            ]
+          },
+          {
+            "field": "location",
+            "value": "East Arcade",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 22,
+                "quote": "Location: East Arcade."
+              }
+            ]
+          }
+        ],
+        "status": "needs_clarification",
+        "reasons": [
+          {
+            "code": "contradictory_date_or_time",
+            "message": "Confirm which time applies to the instruction.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 77,
+                "quote": "Visit QUAY-7. Attend the Tarragon Suite appointment on July 10, 2027 at 9 AM."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 22,
+                "quote": "Location: East Arcade."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 78,
+                "quote": "Visit QUAY-7. Attend the Tarragon Suite appointment on July 10, 2027 at 11 AM."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+                "page": 1,
+                "line": 5,
+                "start": 0,
+                "end": 22,
+                "quote": "Location: East Arcade."
+              }
+            ]
+          },
+          {
+            "code": "contradictory_date_or_time",
+            "message": "Confirm which time applies. The linked sources disagree.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 77,
+                "quote": "Visit QUAY-7. Attend the Tarragon Suite appointment on July 10, 2027 at 9 AM."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 78,
+                "quote": "Visit QUAY-7. Attend the Tarragon Suite appointment on July 10, 2027 at 11 AM."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      },
+      {
+        "taskId": "9f0a252e63b5adefab2c",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 78,
+            "quote": "Visit QUAY-7. Attend the Tarragon Suite appointment on July 10, 2027 at 11 AM."
+          }
+        ],
+        "scope": [
+          "QUAY-7"
+        ],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "date",
+            "value": "2027-07-10",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 78,
+                "quote": "Visit QUAY-7. Attend the Tarragon Suite appointment on July 10, 2027 at 11 AM."
+              }
+            ]
+          },
+          {
+            "field": "time",
+            "value": "11:00",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 78,
+                "quote": "Visit QUAY-7. Attend the Tarragon Suite appointment on July 10, 2027 at 11 AM."
+              }
+            ]
+          },
+          {
+            "field": "location",
+            "value": "East Arcade",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+                "page": 1,
+                "line": 5,
+                "start": 0,
+                "end": 22,
+                "quote": "Location: East Arcade."
+              }
+            ]
+          }
+        ],
+        "status": "needs_clarification",
+        "reasons": [
+          {
+            "code": "contradictory_date_or_time",
+            "message": "Confirm which time applies to the instruction.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 77,
+                "quote": "Visit QUAY-7. Attend the Tarragon Suite appointment on July 10, 2027 at 9 AM."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 22,
+                "quote": "Location: East Arcade."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 78,
+                "quote": "Visit QUAY-7. Attend the Tarragon Suite appointment on July 10, 2027 at 11 AM."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+                "page": 1,
+                "line": 5,
+                "start": 0,
+                "end": 22,
+                "quote": "Location: East Arcade."
+              }
+            ]
+          },
+          {
+            "code": "contradictory_date_or_time",
+            "message": "Confirm which time applies. The linked sources disagree.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 77,
+                "quote": "Visit QUAY-7. Attend the Tarragon Suite appointment on July 10, 2027 at 9 AM."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 78,
+                "quote": "Visit QUAY-7. Attend the Tarragon Suite appointment on July 10, 2027 at 11 AM."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      },
+      {
+        "taskId": "eaa3c3f9b92df7db19e6",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+            "page": 1,
+            "line": 6,
+            "start": 0,
+            "end": 77,
+            "quote": "Visit QUAY-9. Attend the Tarragon Suite appointment on July 15, 2027 at 2 PM."
+          }
+        ],
+        "scope": [
+          "QUAY-9"
+        ],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "date",
+            "value": "2027-07-15",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+                "page": 1,
+                "line": 6,
+                "start": 0,
+                "end": 77,
+                "quote": "Visit QUAY-9. Attend the Tarragon Suite appointment on July 15, 2027 at 2 PM."
+              }
+            ]
+          },
+          {
+            "field": "time",
+            "value": "14:00",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+                "page": 1,
+                "line": 6,
+                "start": 0,
+                "end": 77,
+                "quote": "Visit QUAY-9. Attend the Tarragon Suite appointment on July 15, 2027 at 2 PM."
+              }
+            ]
+          },
+          {
+            "field": "location",
+            "value": "East Arcade",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+                "page": 1,
+                "line": 7,
+                "start": 0,
+                "end": 22,
+                "quote": "Location: East Arcade."
+              }
+            ]
+          }
+        ],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "hybrid": [
+      {
+        "taskId": "753a6df198cb1aeaef95",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 77,
+            "quote": "Visit QUAY-7. Attend the Tarragon Suite appointment on July 10, 2027 at 9 AM."
+          }
+        ],
+        "scope": [
+          "QUAY-7"
+        ],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "date",
+            "value": "2027-07-10",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 77,
+                "quote": "Visit QUAY-7. Attend the Tarragon Suite appointment on July 10, 2027 at 9 AM."
+              }
+            ]
+          },
+          {
+            "field": "time",
+            "value": "09:00",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 77,
+                "quote": "Visit QUAY-7. Attend the Tarragon Suite appointment on July 10, 2027 at 9 AM."
+              }
+            ]
+          },
+          {
+            "field": "location",
+            "value": "East Arcade",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 22,
+                "quote": "Location: East Arcade."
+              }
+            ]
+          }
+        ],
+        "status": "needs_clarification",
+        "reasons": [
+          {
+            "code": "contradictory_date_or_time",
+            "message": "Confirm which time applies to the instruction.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 77,
+                "quote": "Visit QUAY-7. Attend the Tarragon Suite appointment on July 10, 2027 at 9 AM."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 22,
+                "quote": "Location: East Arcade."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 78,
+                "quote": "Visit QUAY-7. Attend the Tarragon Suite appointment on July 10, 2027 at 11 AM."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+                "page": 1,
+                "line": 5,
+                "start": 0,
+                "end": 22,
+                "quote": "Location: East Arcade."
+              }
+            ]
+          },
+          {
+            "code": "contradictory_date_or_time",
+            "message": "Confirm which time applies. The linked sources disagree.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 77,
+                "quote": "Visit QUAY-7. Attend the Tarragon Suite appointment on July 10, 2027 at 9 AM."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 78,
+                "quote": "Visit QUAY-7. Attend the Tarragon Suite appointment on July 10, 2027 at 11 AM."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      },
+      {
+        "taskId": "9f0a252e63b5adefab2c",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 78,
+            "quote": "Visit QUAY-7. Attend the Tarragon Suite appointment on July 10, 2027 at 11 AM."
+          }
+        ],
+        "scope": [
+          "QUAY-7"
+        ],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "date",
+            "value": "2027-07-10",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 78,
+                "quote": "Visit QUAY-7. Attend the Tarragon Suite appointment on July 10, 2027 at 11 AM."
+              }
+            ]
+          },
+          {
+            "field": "time",
+            "value": "11:00",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 78,
+                "quote": "Visit QUAY-7. Attend the Tarragon Suite appointment on July 10, 2027 at 11 AM."
+              }
+            ]
+          },
+          {
+            "field": "location",
+            "value": "East Arcade",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+                "page": 1,
+                "line": 5,
+                "start": 0,
+                "end": 22,
+                "quote": "Location: East Arcade."
+              }
+            ]
+          }
+        ],
+        "status": "needs_clarification",
+        "reasons": [
+          {
+            "code": "contradictory_date_or_time",
+            "message": "Confirm which time applies to the instruction.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 77,
+                "quote": "Visit QUAY-7. Attend the Tarragon Suite appointment on July 10, 2027 at 9 AM."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 22,
+                "quote": "Location: East Arcade."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 78,
+                "quote": "Visit QUAY-7. Attend the Tarragon Suite appointment on July 10, 2027 at 11 AM."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+                "page": 1,
+                "line": 5,
+                "start": 0,
+                "end": 22,
+                "quote": "Location: East Arcade."
+              }
+            ]
+          },
+          {
+            "code": "contradictory_date_or_time",
+            "message": "Confirm which time applies. The linked sources disagree.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 77,
+                "quote": "Visit QUAY-7. Attend the Tarragon Suite appointment on July 10, 2027 at 9 AM."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 78,
+                "quote": "Visit QUAY-7. Attend the Tarragon Suite appointment on July 10, 2027 at 11 AM."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      },
+      {
+        "taskId": "eaa3c3f9b92df7db19e6",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+            "page": 1,
+            "line": 6,
+            "start": 0,
+            "end": 77,
+            "quote": "Visit QUAY-9. Attend the Tarragon Suite appointment on July 15, 2027 at 2 PM."
+          }
+        ],
+        "scope": [
+          "QUAY-9"
+        ],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "date",
+            "value": "2027-07-15",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+                "page": 1,
+                "line": 6,
+                "start": 0,
+                "end": 77,
+                "quote": "Visit QUAY-9. Attend the Tarragon Suite appointment on July 15, 2027 at 2 PM."
+              }
+            ]
+          },
+          {
+            "field": "time",
+            "value": "14:00",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+                "page": 1,
+                "line": 6,
+                "start": 0,
+                "end": 77,
+                "quote": "Visit QUAY-9. Attend the Tarragon Suite appointment on July 15, 2027 at 2 PM."
+              }
+            ]
+          },
+          {
+            "field": "location",
+            "value": "East Arcade",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+                "page": 1,
+                "line": 7,
+                "start": 0,
+                "end": 22,
+                "quote": "Location: East Arcade."
+              }
+            ]
+          }
+        ],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "rejectedQwen": []
+  },
+  {
+    "id": "v2n-04",
+    "rules": [
+      {
+        "taskId": "7def26c7122524e917eb",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "7dc77f52ab9f121991e4d17d93be88316fd4a3248f401c62ca4fb77ea7bb7861",
+            "page": 1,
+            "line": 5,
+            "start": 0,
+            "end": 32,
+            "quote": "Print the bicycle locker permit."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      },
+      {
+        "taskId": "e066096cce625ce9ff1f",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "7dc77f52ab9f121991e4d17d93be88316fd4a3248f401c62ca4fb77ea7bb7861",
+            "page": 1,
+            "line": 6,
+            "start": 0,
+            "end": 44,
+            "quote": "Return the locker record to Dockside Window."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "location",
+            "value": "Dockside Window",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "7dc77f52ab9f121991e4d17d93be88316fd4a3248f401c62ca4fb77ea7bb7861",
+                "page": 1,
+                "line": 6,
+                "start": 0,
+                "end": 44,
+                "quote": "Return the locker record to Dockside Window."
+              }
+            ]
+          }
+        ],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "hybrid": [
+      {
+        "taskId": "7def26c7122524e917eb",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "7dc77f52ab9f121991e4d17d93be88316fd4a3248f401c62ca4fb77ea7bb7861",
+            "page": 1,
+            "line": 5,
+            "start": 0,
+            "end": 32,
+            "quote": "Print the bicycle locker permit."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      },
+      {
+        "taskId": "e066096cce625ce9ff1f",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "7dc77f52ab9f121991e4d17d93be88316fd4a3248f401c62ca4fb77ea7bb7861",
+            "page": 1,
+            "line": 6,
+            "start": 0,
+            "end": 44,
+            "quote": "Return the locker record to Dockside Window."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "location",
+            "value": "Dockside Window",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "7dc77f52ab9f121991e4d17d93be88316fd4a3248f401c62ca4fb77ea7bb7861",
+                "page": 1,
+                "line": 6,
+                "start": 0,
+                "end": 44,
+                "quote": "Return the locker record to Dockside Window."
+              }
+            ]
+          }
+        ],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "rejectedQwen": [
+      {
+        "candidateIndex": 2,
+        "code": "unsupported_action",
+        "evidence": [
+          {
+            "documentId": "document-1",
+            "digest": "7dc77f52ab9f121991e4d17d93be88316fd4a3248f401c62ca4fb77ea7bb7861",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 45,
+            "quote": "Print the expired bicycle shed authorization."
+          }
+        ]
+      },
+      {
+        "candidateIndex": 3,
+        "code": "unsupported_action",
+        "evidence": [
+          {
+            "documentId": "document-1",
+            "digest": "7dc77f52ab9f121991e4d17d93be88316fd4a3248f401c62ca4fb77ea7bb7861",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 44,
+            "quote": "Pick up the portable ramp from the basement."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v2n-05",
+    "rules": [
+      {
+        "taskId": "4ec715b3ae0a6bade7b0",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "ef4293e45af0925a9fe2a6dc3216250de231bc37f26a525d7161632fc5b54823",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 100,
+            "quote": "Return the temporary entry certificate to the North Alcove provided that the courier has checked in."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "location",
+            "value": "the North Alcove",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "ef4293e45af0925a9fe2a6dc3216250de231bc37f26a525d7161632fc5b54823",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 100,
+                "quote": "Return the temporary entry certificate to the North Alcove provided that the courier has checked in."
+              }
+            ]
+          }
+        ],
+        "status": "needs_clarification",
+        "reasons": [
+          {
+            "code": "pending_prerequisite",
+            "message": "Confirm whether the source prerequisite applies.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "ef4293e45af0925a9fe2a6dc3216250de231bc37f26a525d7161632fc5b54823",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 100,
+                "quote": "Return the temporary entry certificate to the North Alcove provided that the courier has checked in."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      },
+      {
+        "taskId": "2cd19ea77900a19583e7",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "ef4293e45af0925a9fe2a6dc3216250de231bc37f26a525d7161632fc5b54823",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 29,
+            "quote": "Bring the backup access card."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "hybrid": [
+      {
+        "taskId": "4ec715b3ae0a6bade7b0",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "ef4293e45af0925a9fe2a6dc3216250de231bc37f26a525d7161632fc5b54823",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 100,
+            "quote": "Return the temporary entry certificate to the North Alcove provided that the courier has checked in."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "location",
+            "value": "the North Alcove",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "ef4293e45af0925a9fe2a6dc3216250de231bc37f26a525d7161632fc5b54823",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 100,
+                "quote": "Return the temporary entry certificate to the North Alcove provided that the courier has checked in."
+              }
+            ]
+          }
+        ],
+        "status": "needs_clarification",
+        "reasons": [
+          {
+            "code": "pending_prerequisite",
+            "message": "Confirm whether the source prerequisite applies.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "ef4293e45af0925a9fe2a6dc3216250de231bc37f26a525d7161632fc5b54823",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 100,
+                "quote": "Return the temporary entry certificate to the North Alcove provided that the courier has checked in."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      },
+      {
+        "taskId": "2cd19ea77900a19583e7",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "ef4293e45af0925a9fe2a6dc3216250de231bc37f26a525d7161632fc5b54823",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 29,
+            "quote": "Bring the backup access card."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "rejectedQwen": [
+      {
+        "candidateIndex": 2,
+        "code": "unsupported_action",
+        "evidence": [
+          {
+            "documentId": "document-1",
+            "digest": "ef4293e45af0925a9fe2a6dc3216250de231bc37f26a525d7161632fc5b54823",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 100,
+            "quote": "Return the temporary entry certificate to the North Alcove provided that the courier has checked in."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v2n-06",
+    "rules": [
+      {
+        "taskId": "a72781b7acefb454b3c2",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "3fa27e23a04b53563bb64435ff540d3ff0727cd5c46a21a6f2b2f32dee587c52",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 33,
+            "quote": "Bring the yellow shuttle voucher."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "hybrid": [
+      {
+        "taskId": "a72781b7acefb454b3c2",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "3fa27e23a04b53563bb64435ff540d3ff0727cd5c46a21a6f2b2f32dee587c52",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 33,
+            "quote": "Bring the yellow shuttle voucher."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "rejectedQwen": [
+      {
+        "candidateIndex": 1,
+        "code": "insufficient_source_grounding",
+        "evidence": [
+          {
+            "documentId": "document-1",
+            "digest": "3fa27e23a04b53563bb64435ff540d3ff0727cd5c46a21a6f2b2f32dee587c52",
+            "page": 1,
+            "line": 2,
+            "start": 4,
+            "end": 71,
+            "quote": "Print the exit manifest and submit the signature stub to the annex."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v2n-07",
+    "rules": [
+      {
+        "taskId": "2f0def7f26877047241e",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "d790a9014015e344a50edc8198c97c2814b7a43df6faff2a6bd7074e95ae6ab8",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 26,
+            "quote": "Carry the handover folder."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "hybrid": [
+      {
+        "taskId": "2f0def7f26877047241e",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "d790a9014015e344a50edc8198c97c2814b7a43df6faff2a6bd7074e95ae6ab8",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 26,
+            "quote": "Carry the handover folder."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "rejectedQwen": [
+      {
+        "candidateIndex": 1,
+        "code": "unsupported_action",
+        "evidence": [
+          {
+            "documentId": "document-1",
+            "digest": "d790a9014015e344a50edc8198c97c2814b7a43df6faff2a6bd7074e95ae6ab8",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 43,
+            "quote": "Hand in the access ledger to Quarry Office."
+          }
+        ]
+      },
+      {
+        "candidateIndex": 2,
+        "code": "unsupported_action",
+        "evidence": [
+          {
+            "documentId": "document-2",
+            "digest": "f37080fe91a7167ad070be3e4959893762f21d5b21124c5b558e1f80c7d73e32",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 50,
+            "quote": "Do not hand in the access ledger to Quarry Office."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v2n-08",
+    "rules": [
+      {
+        "taskId": "e6bd3b5cb686a1fd2bd9",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "99e0ce065d44f8f7327cf43d854cd26a2fec179d85e3d9f2a908f881e4e477a7",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 66,
+            "quote": "Visit PR-63. Attend the Nettle Annex follow-up on August 20, 2027."
+          }
+        ],
+        "scope": [
+          "PR-63"
+        ],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "date",
+            "value": "2027-08-20",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "99e0ce065d44f8f7327cf43d854cd26a2fec179d85e3d9f2a908f881e4e477a7",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 66,
+                "quote": "Visit PR-63. Attend the Nettle Annex follow-up on August 20, 2027."
+              }
+            ]
+          },
+          {
+            "field": "location",
+            "value": "Barn Doors",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "99e0ce065d44f8f7327cf43d854cd26a2fec179d85e3d9f2a908f881e4e477a7",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 17,
+                "quote": "Site: Barn Doors."
+              }
+            ]
+          },
+          {
+            "field": "time",
+            "value": "12:30",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "99e0ce065d44f8f7327cf43d854cd26a2fec179d85e3d9f2a908f881e4e477a7",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 12,
+                "quote": "Time: 12:30."
+              }
+            ]
+          }
+        ],
+        "status": "superseded",
+        "reasons": [
+          {
+            "code": "explicit_supersession",
+            "message": "The source explicitly replaces this visit’s time.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "99e0ce065d44f8f7327cf43d854cd26a2fec179d85e3d9f2a908f881e4e477a7",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 66,
+                "quote": "Visit PR-63. Attend the Nettle Annex follow-up on August 20, 2027."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "50251d72af15666e061b01c75651329cf9aa147f8253551ae18086fdb4bc8f72",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 36,
+                "quote": "Visit PR-63. Amendment: Time: 13:40."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      },
+      {
+        "taskId": "1985dc5fbd6b827c58da",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "99e0ce065d44f8f7327cf43d854cd26a2fec179d85e3d9f2a908f881e4e477a7",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 66,
+            "quote": "Visit PR-63. Attend the Nettle Annex follow-up on August 20, 2027."
+          }
+        ],
+        "scope": [
+          "PR-63"
+        ],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "date",
+            "value": "2027-08-20",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "99e0ce065d44f8f7327cf43d854cd26a2fec179d85e3d9f2a908f881e4e477a7",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 66,
+                "quote": "Visit PR-63. Attend the Nettle Annex follow-up on August 20, 2027."
+              }
+            ]
+          },
+          {
+            "field": "location",
+            "value": "Barn Doors",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "99e0ce065d44f8f7327cf43d854cd26a2fec179d85e3d9f2a908f881e4e477a7",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 17,
+                "quote": "Site: Barn Doors."
+              }
+            ]
+          },
+          {
+            "field": "time",
+            "value": "13:40",
+            "evidence": [
+              {
+                "documentId": "document-2",
+                "digest": "50251d72af15666e061b01c75651329cf9aa147f8253551ae18086fdb4bc8f72",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 36,
+                "quote": "Visit PR-63. Amendment: Time: 13:40."
+              }
+            ]
+          }
+        ],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "hybrid": [
+      {
+        "taskId": "e6bd3b5cb686a1fd2bd9",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "99e0ce065d44f8f7327cf43d854cd26a2fec179d85e3d9f2a908f881e4e477a7",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 66,
+            "quote": "Visit PR-63. Attend the Nettle Annex follow-up on August 20, 2027."
+          }
+        ],
+        "scope": [
+          "PR-63"
+        ],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "date",
+            "value": "2027-08-20",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "99e0ce065d44f8f7327cf43d854cd26a2fec179d85e3d9f2a908f881e4e477a7",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 66,
+                "quote": "Visit PR-63. Attend the Nettle Annex follow-up on August 20, 2027."
+              }
+            ]
+          },
+          {
+            "field": "location",
+            "value": "Barn Doors",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "99e0ce065d44f8f7327cf43d854cd26a2fec179d85e3d9f2a908f881e4e477a7",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 17,
+                "quote": "Site: Barn Doors."
+              }
+            ]
+          },
+          {
+            "field": "time",
+            "value": "12:30",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "99e0ce065d44f8f7327cf43d854cd26a2fec179d85e3d9f2a908f881e4e477a7",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 12,
+                "quote": "Time: 12:30."
+              }
+            ]
+          }
+        ],
+        "status": "superseded",
+        "reasons": [
+          {
+            "code": "explicit_supersession",
+            "message": "The source explicitly replaces this visit’s time.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "99e0ce065d44f8f7327cf43d854cd26a2fec179d85e3d9f2a908f881e4e477a7",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 66,
+                "quote": "Visit PR-63. Attend the Nettle Annex follow-up on August 20, 2027."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "50251d72af15666e061b01c75651329cf9aa147f8253551ae18086fdb4bc8f72",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 36,
+                "quote": "Visit PR-63. Amendment: Time: 13:40."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      },
+      {
+        "taskId": "1985dc5fbd6b827c58da",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "99e0ce065d44f8f7327cf43d854cd26a2fec179d85e3d9f2a908f881e4e477a7",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 66,
+            "quote": "Visit PR-63. Attend the Nettle Annex follow-up on August 20, 2027."
+          }
+        ],
+        "scope": [
+          "PR-63"
+        ],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "date",
+            "value": "2027-08-20",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "99e0ce065d44f8f7327cf43d854cd26a2fec179d85e3d9f2a908f881e4e477a7",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 66,
+                "quote": "Visit PR-63. Attend the Nettle Annex follow-up on August 20, 2027."
+              }
+            ]
+          },
+          {
+            "field": "location",
+            "value": "Barn Doors",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "99e0ce065d44f8f7327cf43d854cd26a2fec179d85e3d9f2a908f881e4e477a7",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 17,
+                "quote": "Site: Barn Doors."
+              }
+            ]
+          },
+          {
+            "field": "time",
+            "value": "13:40",
+            "evidence": [
+              {
+                "documentId": "document-2",
+                "digest": "50251d72af15666e061b01c75651329cf9aa147f8253551ae18086fdb4bc8f72",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 36,
+                "quote": "Visit PR-63. Amendment: Time: 13:40."
+              }
+            ]
+          }
+        ],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "rejectedQwen": [
+      {
+        "candidateIndex": 2,
+        "code": "unsupported_action",
+        "evidence": [
+          {
+            "documentId": "document-2",
+            "digest": "50251d72af15666e061b01c75651329cf9aa147f8253551ae18086fdb4bc8f72",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 36,
+            "quote": "Visit PR-63. Amendment: Time: 13:40."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v2n-09",
+    "rules": [
+      {
+        "taskId": "e70428fddce3f80162f7",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "5e5d5b035e48dbef7c51e9ccbac6809fed2b5e342e32b5bc9a4d5611365835d7",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 65,
+            "quote": "Visit RV-04. Attend the Saffron Link follow-up on August 4, 2027."
+          }
+        ],
+        "scope": [
+          "RV-04"
+        ],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "date",
+            "value": "2027-08-04",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "5e5d5b035e48dbef7c51e9ccbac6809fed2b5e342e32b5bc9a4d5611365835d7",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 65,
+                "quote": "Visit RV-04. Attend the Saffron Link follow-up on August 4, 2027."
+              }
+            ]
+          },
+          {
+            "field": "time",
+            "value": null,
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "5e5d5b035e48dbef7c51e9ccbac6809fed2b5e342e32b5bc9a4d5611365835d7",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 53,
+                "quote": "Arrival time = 10:20–11:10, appointment slot pending."
+              }
+            ]
+          },
+          {
+            "field": "location",
+            "value": "Kite Door",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "5e5d5b035e48dbef7c51e9ccbac6809fed2b5e342e32b5bc9a4d5611365835d7",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 20,
+                "quote": "Location: Kite Door."
+              }
+            ]
+          }
+        ],
+        "status": "needs_clarification",
+        "reasons": [
+          {
+            "code": "missing_required_field",
+            "message": "Confirm the time before approving this task.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "5e5d5b035e48dbef7c51e9ccbac6809fed2b5e342e32b5bc9a4d5611365835d7",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 65,
+                "quote": "Visit RV-04. Attend the Saffron Link follow-up on August 4, 2027."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "5e5d5b035e48dbef7c51e9ccbac6809fed2b5e342e32b5bc9a4d5611365835d7",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 53,
+                "quote": "Arrival time = 10:20–11:10, appointment slot pending."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      },
+      {
+        "taskId": "e6a26f2e884da720ddfb",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "5e5d5b035e48dbef7c51e9ccbac6809fed2b5e342e32b5bc9a4d5611365835d7",
+            "page": 1,
+            "line": 5,
+            "start": 0,
+            "end": 20,
+            "quote": "Print the toll pass."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "hybrid": [
+      {
+        "taskId": "e70428fddce3f80162f7",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "5e5d5b035e48dbef7c51e9ccbac6809fed2b5e342e32b5bc9a4d5611365835d7",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 65,
+            "quote": "Visit RV-04. Attend the Saffron Link follow-up on August 4, 2027."
+          }
+        ],
+        "scope": [
+          "RV-04"
+        ],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "date",
+            "value": "2027-08-04",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "5e5d5b035e48dbef7c51e9ccbac6809fed2b5e342e32b5bc9a4d5611365835d7",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 65,
+                "quote": "Visit RV-04. Attend the Saffron Link follow-up on August 4, 2027."
+              }
+            ]
+          },
+          {
+            "field": "time",
+            "value": null,
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "5e5d5b035e48dbef7c51e9ccbac6809fed2b5e342e32b5bc9a4d5611365835d7",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 53,
+                "quote": "Arrival time = 10:20–11:10, appointment slot pending."
+              }
+            ]
+          },
+          {
+            "field": "location",
+            "value": "Kite Door",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "5e5d5b035e48dbef7c51e9ccbac6809fed2b5e342e32b5bc9a4d5611365835d7",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 20,
+                "quote": "Location: Kite Door."
+              }
+            ]
+          }
+        ],
+        "status": "needs_clarification",
+        "reasons": [
+          {
+            "code": "missing_required_field",
+            "message": "Confirm the time before approving this task.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "5e5d5b035e48dbef7c51e9ccbac6809fed2b5e342e32b5bc9a4d5611365835d7",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 65,
+                "quote": "Visit RV-04. Attend the Saffron Link follow-up on August 4, 2027."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "5e5d5b035e48dbef7c51e9ccbac6809fed2b5e342e32b5bc9a4d5611365835d7",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 53,
+                "quote": "Arrival time = 10:20–11:10, appointment slot pending."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      },
+      {
+        "taskId": "e6a26f2e884da720ddfb",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "5e5d5b035e48dbef7c51e9ccbac6809fed2b5e342e32b5bc9a4d5611365835d7",
+            "page": 1,
+            "line": 5,
+            "start": 0,
+            "end": 20,
+            "quote": "Print the toll pass."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "rejectedQwen": [
+      {
+        "candidateIndex": 2,
+        "code": "insufficient_source_grounding",
+        "evidence": [
+          {
+            "documentId": "document-1",
+            "digest": "5e5d5b035e48dbef7c51e9ccbac6809fed2b5e342e32b5bc9a4d5611365835d7",
+            "page": 1,
+            "line": 2,
+            "start": 13,
+            "end": 65,
+            "quote": "Attend the Saffron Link follow-up on August 4, 2027."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v2n-10",
+    "rules": [
+      {
+        "taskId": "9caf46c2f36d3c1621df",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "a1c4efba6861468a7679e7199b8d968bf48f480dcb56c6d090f09a4a23b92a73",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 62,
+            "quote": "Booking ST-41. Pick up the mobility ramp from Receiving North."
+          }
+        ],
+        "scope": [
+          "ST-41"
+        ],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "location",
+            "value": "Receiving North",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "a1c4efba6861468a7679e7199b8d968bf48f480dcb56c6d090f09a4a23b92a73",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 62,
+                "quote": "Booking ST-41. Pick up the mobility ramp from Receiving North."
+              }
+            ]
+          }
+        ],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      },
+      {
+        "taskId": "f04777acbf717ec201f7",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "a1c4efba6861468a7679e7199b8d968bf48f480dcb56c6d090f09a4a23b92a73",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 62,
+            "quote": "Booking ST-42. Pick up the mobility ramp from Receiving South."
+          }
+        ],
+        "scope": [
+          "ST-42"
+        ],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "location",
+            "value": "Receiving South",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "a1c4efba6861468a7679e7199b8d968bf48f480dcb56c6d090f09a4a23b92a73",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 62,
+                "quote": "Booking ST-42. Pick up the mobility ramp from Receiving South."
+              }
+            ]
+          }
+        ],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "hybrid": [
+      {
+        "taskId": "9caf46c2f36d3c1621df",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "a1c4efba6861468a7679e7199b8d968bf48f480dcb56c6d090f09a4a23b92a73",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 62,
+            "quote": "Booking ST-41. Pick up the mobility ramp from Receiving North."
+          }
+        ],
+        "scope": [
+          "ST-41"
+        ],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "location",
+            "value": "Receiving North",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "a1c4efba6861468a7679e7199b8d968bf48f480dcb56c6d090f09a4a23b92a73",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 62,
+                "quote": "Booking ST-41. Pick up the mobility ramp from Receiving North."
+              }
+            ]
+          }
+        ],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      },
+      {
+        "taskId": "f04777acbf717ec201f7",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "a1c4efba6861468a7679e7199b8d968bf48f480dcb56c6d090f09a4a23b92a73",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 62,
+            "quote": "Booking ST-42. Pick up the mobility ramp from Receiving South."
+          }
+        ],
+        "scope": [
+          "ST-42"
+        ],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "location",
+            "value": "Receiving South",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "a1c4efba6861468a7679e7199b8d968bf48f480dcb56c6d090f09a4a23b92a73",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 62,
+                "quote": "Booking ST-42. Pick up the mobility ramp from Receiving South."
+              }
+            ]
+          }
+        ],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "rejectedQwen": [
+      {
+        "candidateIndex": 2,
+        "code": "unsupported_action",
+        "evidence": [
+          {
+            "documentId": "document-1",
+            "digest": "a1c4efba6861468a7679e7199b8d968bf48f480dcb56c6d090f09a4a23b92a73",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 62,
+            "quote": "Booking ST-41. Pick up the mobility ramp from Receiving North."
+          }
+        ]
+      },
+      {
+        "candidateIndex": 3,
+        "code": "unsupported_action",
+        "evidence": [
+          {
+            "documentId": "document-1",
+            "digest": "a1c4efba6861468a7679e7199b8d968bf48f480dcb56c6d090f09a4a23b92a73",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 62,
+            "quote": "Booking ST-42. Pick up the mobility ramp from Receiving South."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v2n-11",
+    "rules": [
+      {
+        "taskId": "ba4f4ca0ec731f745ed2",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "fc7164c4dfa62ac9581e6422282d6ce118173432a127a837d979f4e94d659464",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 26,
+            "quote": "Retrieve the folding ramp."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "location",
+            "value": null,
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "fc7164c4dfa62ac9581e6422282d6ce118173432a127a837d979f4e94d659464",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 34,
+                "quote": "Pickup point: awaiting assignment."
+              }
+            ]
+          }
+        ],
+        "status": "needs_clarification",
+        "reasons": [
+          {
+            "code": "missing_required_field",
+            "message": "Confirm the location before approving this task.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "fc7164c4dfa62ac9581e6422282d6ce118173432a127a837d979f4e94d659464",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 26,
+                "quote": "Retrieve the folding ramp."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "fc7164c4dfa62ac9581e6422282d6ce118173432a127a837d979f4e94d659464",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 34,
+                "quote": "Pickup point: awaiting assignment."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      },
+      {
+        "taskId": "4f04b1ccf29c861da22b",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "fc7164c4dfa62ac9581e6422282d6ce118173432a127a837d979f4e94d659464",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 46,
+            "quote": "Ring the small ramp stockroom on 202-555-0182."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "phone",
+            "value": "202-555-0182",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "fc7164c4dfa62ac9581e6422282d6ce118173432a127a837d979f4e94d659464",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 46,
+                "quote": "Ring the small ramp stockroom on 202-555-0182."
+              }
+            ]
+          }
+        ],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "hybrid": [
+      {
+        "taskId": "ba4f4ca0ec731f745ed2",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "fc7164c4dfa62ac9581e6422282d6ce118173432a127a837d979f4e94d659464",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 26,
+            "quote": "Retrieve the folding ramp."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "location",
+            "value": null,
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "fc7164c4dfa62ac9581e6422282d6ce118173432a127a837d979f4e94d659464",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 34,
+                "quote": "Pickup point: awaiting assignment."
+              }
+            ]
+          }
+        ],
+        "status": "needs_clarification",
+        "reasons": [
+          {
+            "code": "missing_required_field",
+            "message": "Confirm the location before approving this task.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "fc7164c4dfa62ac9581e6422282d6ce118173432a127a837d979f4e94d659464",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 26,
+                "quote": "Retrieve the folding ramp."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "fc7164c4dfa62ac9581e6422282d6ce118173432a127a837d979f4e94d659464",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 34,
+                "quote": "Pickup point: awaiting assignment."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      },
+      {
+        "taskId": "4f04b1ccf29c861da22b",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "fc7164c4dfa62ac9581e6422282d6ce118173432a127a837d979f4e94d659464",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 46,
+            "quote": "Ring the small ramp stockroom on 202-555-0182."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "phone",
+            "value": "202-555-0182",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "fc7164c4dfa62ac9581e6422282d6ce118173432a127a837d979f4e94d659464",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 46,
+                "quote": "Ring the small ramp stockroom on 202-555-0182."
+              }
+            ]
+          }
+        ],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "rejectedQwen": [
+      {
+        "candidateIndex": 2,
+        "code": "insufficient_source_grounding",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "id": "v2n-12",
+    "rules": [
+      {
+        "taskId": "a7f56fd25e5d693705a3",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "b444e21d3f1369cf8b82e4c6a3653092ec2b84bc53c6c18ee485fced4793ce3c",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 62,
+            "quote": "Attend the Moondial appointment on September 2, 2027 at 11:20."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "date",
+            "value": "2027-09-02",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "b444e21d3f1369cf8b82e4c6a3653092ec2b84bc53c6c18ee485fced4793ce3c",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 62,
+                "quote": "Attend the Moondial appointment on September 2, 2027 at 11:20."
+              }
+            ]
+          },
+          {
+            "field": "time",
+            "value": "11:20",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "b444e21d3f1369cf8b82e4c6a3653092ec2b84bc53c6c18ee485fced4793ce3c",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 62,
+                "quote": "Attend the Moondial appointment on September 2, 2027 at 11:20."
+              }
+            ]
+          },
+          {
+            "field": "location",
+            "value": "Tower F",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "b444e21d3f1369cf8b82e4c6a3653092ec2b84bc53c6c18ee485fced4793ce3c",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 14,
+                "quote": "Site: Tower F."
+              }
+            ]
+          }
+        ],
+        "status": "cancelled",
+        "reasons": [
+          {
+            "code": "explicit_cancellation",
+            "message": "The linked cancellation identifies this appointment occurrence.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "b444e21d3f1369cf8b82e4c6a3653092ec2b84bc53c6c18ee485fced4793ce3c",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 62,
+                "quote": "Attend the Moondial appointment on September 2, 2027 at 11:20."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "074d417e0e6eae71c61c769835b81a3a15d02f7393750113e06f92bebd503aff",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 68,
+                "quote": "The Moondial appointment is called off. No check-in will take place."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      },
+      {
+        "taskId": "da43268a82c0c6517768",
+        "action": [
+          {
+            "documentId": "document-2",
+            "digest": "074d417e0e6eae71c61c769835b81a3a15d02f7393750113e06f92bebd503aff",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 48,
+            "quote": "Print the cancellation voucher for your records."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "hybrid": [
+      {
+        "taskId": "a7f56fd25e5d693705a3",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "b444e21d3f1369cf8b82e4c6a3653092ec2b84bc53c6c18ee485fced4793ce3c",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 62,
+            "quote": "Attend the Moondial appointment on September 2, 2027 at 11:20."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "date",
+            "value": "2027-09-02",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "b444e21d3f1369cf8b82e4c6a3653092ec2b84bc53c6c18ee485fced4793ce3c",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 62,
+                "quote": "Attend the Moondial appointment on September 2, 2027 at 11:20."
+              }
+            ]
+          },
+          {
+            "field": "time",
+            "value": "11:20",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "b444e21d3f1369cf8b82e4c6a3653092ec2b84bc53c6c18ee485fced4793ce3c",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 62,
+                "quote": "Attend the Moondial appointment on September 2, 2027 at 11:20."
+              }
+            ]
+          },
+          {
+            "field": "location",
+            "value": "Tower F",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "b444e21d3f1369cf8b82e4c6a3653092ec2b84bc53c6c18ee485fced4793ce3c",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 14,
+                "quote": "Site: Tower F."
+              }
+            ]
+          }
+        ],
+        "status": "cancelled",
+        "reasons": [
+          {
+            "code": "explicit_cancellation",
+            "message": "The linked cancellation identifies this appointment occurrence.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "b444e21d3f1369cf8b82e4c6a3653092ec2b84bc53c6c18ee485fced4793ce3c",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 62,
+                "quote": "Attend the Moondial appointment on September 2, 2027 at 11:20."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "074d417e0e6eae71c61c769835b81a3a15d02f7393750113e06f92bebd503aff",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 68,
+                "quote": "The Moondial appointment is called off. No check-in will take place."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      },
+      {
+        "taskId": "da43268a82c0c6517768",
+        "action": [
+          {
+            "documentId": "document-2",
+            "digest": "074d417e0e6eae71c61c769835b81a3a15d02f7393750113e06f92bebd503aff",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 48,
+            "quote": "Print the cancellation voucher for your records."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "rejectedQwen": []
+  },
+  {
+    "id": "v2n-13",
+    "rules": [
+      {
+        "taskId": "f1431c02215d4177dff7",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "a5fbe8d4e838a24cfc0f136d34d599418e6329980f089f0600c0200ff4fedf8c",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 58,
+            "quote": "Submit the housing transfer certificate to Orchard Intake."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "location",
+            "value": "Orchard Intake",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "a5fbe8d4e838a24cfc0f136d34d599418e6329980f089f0600c0200ff4fedf8c",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 58,
+                "quote": "Submit the housing transfer certificate to Orchard Intake."
+              }
+            ]
+          }
+        ],
+        "status": "needs_clarification",
+        "reasons": [
+          {
+            "code": "conflicting_destinations",
+            "message": "Confirm which destination applies. The linked sources disagree.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "a5fbe8d4e838a24cfc0f136d34d599418e6329980f089f0600c0200ff4fedf8c",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 58,
+                "quote": "Submit the housing transfer certificate to Orchard Intake."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "639ca55b418ce533efbe928025122720e33e2bbdb7acaf4ed90e979e6a4f296e",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 56,
+                "quote": "Submit the housing transfer certificate to Flint Office."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      },
+      {
+        "taskId": "077531458525c400c3ce",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "a5fbe8d4e838a24cfc0f136d34d599418e6329980f089f0600c0200ff4fedf8c",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 22,
+            "quote": "Print the runner pass."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      },
+      {
+        "taskId": "6b4a330fb06ba3c7aae4",
+        "action": [
+          {
+            "documentId": "document-2",
+            "digest": "639ca55b418ce533efbe928025122720e33e2bbdb7acaf4ed90e979e6a4f296e",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 56,
+            "quote": "Submit the housing transfer certificate to Flint Office."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "location",
+            "value": "Flint Office",
+            "evidence": [
+              {
+                "documentId": "document-2",
+                "digest": "639ca55b418ce533efbe928025122720e33e2bbdb7acaf4ed90e979e6a4f296e",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 56,
+                "quote": "Submit the housing transfer certificate to Flint Office."
+              }
+            ]
+          }
+        ],
+        "status": "needs_clarification",
+        "reasons": [
+          {
+            "code": "conflicting_destinations",
+            "message": "Confirm which destination applies. The linked sources disagree.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "a5fbe8d4e838a24cfc0f136d34d599418e6329980f089f0600c0200ff4fedf8c",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 58,
+                "quote": "Submit the housing transfer certificate to Orchard Intake."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "639ca55b418ce533efbe928025122720e33e2bbdb7acaf4ed90e979e6a4f296e",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 56,
+                "quote": "Submit the housing transfer certificate to Flint Office."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      }
+    ],
+    "hybrid": [
+      {
+        "taskId": "f1431c02215d4177dff7",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "a5fbe8d4e838a24cfc0f136d34d599418e6329980f089f0600c0200ff4fedf8c",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 58,
+            "quote": "Submit the housing transfer certificate to Orchard Intake."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "location",
+            "value": "Orchard Intake",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "a5fbe8d4e838a24cfc0f136d34d599418e6329980f089f0600c0200ff4fedf8c",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 58,
+                "quote": "Submit the housing transfer certificate to Orchard Intake."
+              }
+            ]
+          }
+        ],
+        "status": "needs_clarification",
+        "reasons": [
+          {
+            "code": "conflicting_destinations",
+            "message": "Confirm which destination applies. The linked sources disagree.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "a5fbe8d4e838a24cfc0f136d34d599418e6329980f089f0600c0200ff4fedf8c",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 58,
+                "quote": "Submit the housing transfer certificate to Orchard Intake."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "639ca55b418ce533efbe928025122720e33e2bbdb7acaf4ed90e979e6a4f296e",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 56,
+                "quote": "Submit the housing transfer certificate to Flint Office."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      },
+      {
+        "taskId": "077531458525c400c3ce",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "a5fbe8d4e838a24cfc0f136d34d599418e6329980f089f0600c0200ff4fedf8c",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 22,
+            "quote": "Print the runner pass."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      },
+      {
+        "taskId": "6b4a330fb06ba3c7aae4",
+        "action": [
+          {
+            "documentId": "document-2",
+            "digest": "639ca55b418ce533efbe928025122720e33e2bbdb7acaf4ed90e979e6a4f296e",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 56,
+            "quote": "Submit the housing transfer certificate to Flint Office."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "location",
+            "value": "Flint Office",
+            "evidence": [
+              {
+                "documentId": "document-2",
+                "digest": "639ca55b418ce533efbe928025122720e33e2bbdb7acaf4ed90e979e6a4f296e",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 56,
+                "quote": "Submit the housing transfer certificate to Flint Office."
+              }
+            ]
+          }
+        ],
+        "status": "needs_clarification",
+        "reasons": [
+          {
+            "code": "conflicting_destinations",
+            "message": "Confirm which destination applies. The linked sources disagree.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "a5fbe8d4e838a24cfc0f136d34d599418e6329980f089f0600c0200ff4fedf8c",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 58,
+                "quote": "Submit the housing transfer certificate to Orchard Intake."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "639ca55b418ce533efbe928025122720e33e2bbdb7acaf4ed90e979e6a4f296e",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 56,
+                "quote": "Submit the housing transfer certificate to Flint Office."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      }
+    ],
+    "rejectedQwen": []
+  },
+  {
+    "id": "v2n-14",
+    "rules": [
+      {
+        "taskId": "3f713692f34378099892",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "63d069889d0e65d0a27893c29a47caf7894e68093fa3dd02fc57e2a99445ef0c",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 47,
+            "quote": "Visit GL-9. Attend the Finery Lane appointment."
+          }
+        ],
+        "scope": [
+          "GL-9"
+        ],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "time",
+            "value": "14:50",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "63d069889d0e65d0a27893c29a47caf7894e68093fa3dd02fc57e2a99445ef0c",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 18,
+                "quote": "Start time: 14:50."
+              }
+            ]
+          },
+          {
+            "field": "date",
+            "value": null,
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "63d069889d0e65d0a27893c29a47caf7894e68093fa3dd02fc57e2a99445ef0c",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 30,
+                "quote": "Date: see attached invitation."
+              }
+            ]
+          },
+          {
+            "field": "location",
+            "value": "Juniper Hall",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "63d069889d0e65d0a27893c29a47caf7894e68093fa3dd02fc57e2a99445ef0c",
+                "page": 1,
+                "line": 5,
+                "start": 0,
+                "end": 20,
+                "quote": "Venue: Juniper Hall."
+              }
+            ]
+          }
+        ],
+        "status": "needs_clarification",
+        "reasons": [
+          {
+            "code": "missing_required_field",
+            "message": "Confirm the date before approving this task.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "63d069889d0e65d0a27893c29a47caf7894e68093fa3dd02fc57e2a99445ef0c",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 47,
+                "quote": "Visit GL-9. Attend the Finery Lane appointment."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "63d069889d0e65d0a27893c29a47caf7894e68093fa3dd02fc57e2a99445ef0c",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 30,
+                "quote": "Date: see attached invitation."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      },
+      {
+        "taskId": "a926e420682e2102093c",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "63d069889d0e65d0a27893c29a47caf7894e68093fa3dd02fc57e2a99445ef0c",
+            "page": 1,
+            "line": 6,
+            "start": 0,
+            "end": 48,
+            "quote": "Deliver the visitor packet to the Green Counter."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "location",
+            "value": "the Green Counter",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "63d069889d0e65d0a27893c29a47caf7894e68093fa3dd02fc57e2a99445ef0c",
+                "page": 1,
+                "line": 6,
+                "start": 0,
+                "end": 48,
+                "quote": "Deliver the visitor packet to the Green Counter."
+              }
+            ]
+          }
+        ],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "hybrid": [
+      {
+        "taskId": "3f713692f34378099892",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "63d069889d0e65d0a27893c29a47caf7894e68093fa3dd02fc57e2a99445ef0c",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 47,
+            "quote": "Visit GL-9. Attend the Finery Lane appointment."
+          }
+        ],
+        "scope": [
+          "GL-9"
+        ],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "time",
+            "value": "14:50",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "63d069889d0e65d0a27893c29a47caf7894e68093fa3dd02fc57e2a99445ef0c",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 18,
+                "quote": "Start time: 14:50."
+              }
+            ]
+          },
+          {
+            "field": "date",
+            "value": null,
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "63d069889d0e65d0a27893c29a47caf7894e68093fa3dd02fc57e2a99445ef0c",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 30,
+                "quote": "Date: see attached invitation."
+              }
+            ]
+          },
+          {
+            "field": "location",
+            "value": "Juniper Hall",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "63d069889d0e65d0a27893c29a47caf7894e68093fa3dd02fc57e2a99445ef0c",
+                "page": 1,
+                "line": 5,
+                "start": 0,
+                "end": 20,
+                "quote": "Venue: Juniper Hall."
+              }
+            ]
+          }
+        ],
+        "status": "needs_clarification",
+        "reasons": [
+          {
+            "code": "missing_required_field",
+            "message": "Confirm the date before approving this task.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "63d069889d0e65d0a27893c29a47caf7894e68093fa3dd02fc57e2a99445ef0c",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 47,
+                "quote": "Visit GL-9. Attend the Finery Lane appointment."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "63d069889d0e65d0a27893c29a47caf7894e68093fa3dd02fc57e2a99445ef0c",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 30,
+                "quote": "Date: see attached invitation."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      },
+      {
+        "taskId": "a926e420682e2102093c",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "63d069889d0e65d0a27893c29a47caf7894e68093fa3dd02fc57e2a99445ef0c",
+            "page": 1,
+            "line": 6,
+            "start": 0,
+            "end": 48,
+            "quote": "Deliver the visitor packet to the Green Counter."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "location",
+            "value": "the Green Counter",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "63d069889d0e65d0a27893c29a47caf7894e68093fa3dd02fc57e2a99445ef0c",
+                "page": 1,
+                "line": 6,
+                "start": 0,
+                "end": 48,
+                "quote": "Deliver the visitor packet to the Green Counter."
+              }
+            ]
+          }
+        ],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "rejectedQwen": [
+      {
+        "candidateIndex": 2,
+        "code": "unsupported_action",
+        "evidence": [
+          {
+            "documentId": "document-1",
+            "digest": "63d069889d0e65d0a27893c29a47caf7894e68093fa3dd02fc57e2a99445ef0c",
+            "page": 1,
+            "line": 6,
+            "start": 0,
+            "end": 48,
+            "quote": "Deliver the visitor packet to the Green Counter."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v2n-15",
+    "rules": [
+      {
+        "taskId": "5e310c7a38fd1527996d",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "dee74a8d42f5850d9d95d6e0f85c825c7ad9733f5b17d42b9f6152f4e15f446a",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 46,
+            "quote": "Collect the canopy ramp from the court window."
+          }
+        ],
+        "scope": [
+          "F-61"
+        ],
+        "scopeEvidence": [
+          {
+            "documentId": "document-1",
+            "digest": "dee74a8d42f5850d9d95d6e0f85c825c7ad9733f5b17d42b9f6152f4e15f446a",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 53,
+            "quote": "Reservation F-61 applies to the following collection."
+          }
+        ],
+        "material": [
+          {
+            "field": "location",
+            "value": "the court window",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "dee74a8d42f5850d9d95d6e0f85c825c7ad9733f5b17d42b9f6152f4e15f446a",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 46,
+                "quote": "Collect the canopy ramp from the court window."
+              }
+            ]
+          }
+        ],
+        "status": "needs_clarification",
+        "reasons": [
+          {
+            "code": "pending_prerequisite",
+            "message": "Confirm whether the release has been completed before approving this task.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "dee74a8d42f5850d9d95d6e0f85c825c7ad9733f5b17d42b9f6152f4e15f446a",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 46,
+                "quote": "Collect the canopy ramp from the court window."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "dee74a8d42f5850d9d95d6e0f85c825c7ad9733f5b17d42b9f6152f4e15f446a",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 53,
+                "quote": "Reservation F-61 applies to the following collection."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "f868635178b7fa60017436195db79c7a5a55403674b72efeade1fff4b358ec32",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 84,
+                "quote": "Release must appear in the custody register before this reservation can be acted on."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "f868635178b7fa60017436195db79c7a5a55403674b72efeade1fff4b358ec32",
+                "page": 1,
+                "line": 1,
+                "start": 0,
+                "end": 23,
+                "quote": "CLEARANCE RECORD / F-61"
+              },
+              {
+                "documentId": "document-2",
+                "digest": "f868635178b7fa60017436195db79c7a5a55403674b72efeade1fff4b358ec32",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 42,
+                "quote": "The register shows the release as pending."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      },
+      {
+        "taskId": "e9f5f987842ce3601d00",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "dee74a8d42f5850d9d95d6e0f85c825c7ad9733f5b17d42b9f6152f4e15f446a",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 30,
+            "quote": "Bring the loan acknowledgment."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "hybrid": [
+      {
+        "taskId": "5e310c7a38fd1527996d",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "dee74a8d42f5850d9d95d6e0f85c825c7ad9733f5b17d42b9f6152f4e15f446a",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 46,
+            "quote": "Collect the canopy ramp from the court window."
+          }
+        ],
+        "scope": [
+          "F-61"
+        ],
+        "scopeEvidence": [
+          {
+            "documentId": "document-1",
+            "digest": "dee74a8d42f5850d9d95d6e0f85c825c7ad9733f5b17d42b9f6152f4e15f446a",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 53,
+            "quote": "Reservation F-61 applies to the following collection."
+          }
+        ],
+        "material": [
+          {
+            "field": "location",
+            "value": "the court window",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "dee74a8d42f5850d9d95d6e0f85c825c7ad9733f5b17d42b9f6152f4e15f446a",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 46,
+                "quote": "Collect the canopy ramp from the court window."
+              }
+            ]
+          }
+        ],
+        "status": "needs_clarification",
+        "reasons": [
+          {
+            "code": "pending_prerequisite",
+            "message": "Confirm whether the release has been completed before approving this task.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "dee74a8d42f5850d9d95d6e0f85c825c7ad9733f5b17d42b9f6152f4e15f446a",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 46,
+                "quote": "Collect the canopy ramp from the court window."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "dee74a8d42f5850d9d95d6e0f85c825c7ad9733f5b17d42b9f6152f4e15f446a",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 53,
+                "quote": "Reservation F-61 applies to the following collection."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "f868635178b7fa60017436195db79c7a5a55403674b72efeade1fff4b358ec32",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 84,
+                "quote": "Release must appear in the custody register before this reservation can be acted on."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "f868635178b7fa60017436195db79c7a5a55403674b72efeade1fff4b358ec32",
+                "page": 1,
+                "line": 1,
+                "start": 0,
+                "end": 23,
+                "quote": "CLEARANCE RECORD / F-61"
+              },
+              {
+                "documentId": "document-2",
+                "digest": "f868635178b7fa60017436195db79c7a5a55403674b72efeade1fff4b358ec32",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 42,
+                "quote": "The register shows the release as pending."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      },
+      {
+        "taskId": "e9f5f987842ce3601d00",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "dee74a8d42f5850d9d95d6e0f85c825c7ad9733f5b17d42b9f6152f4e15f446a",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 30,
+            "quote": "Bring the loan acknowledgment."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "rejectedQwen": [
+      {
+        "candidateIndex": 2,
+        "code": "unsupported_action",
+        "evidence": [
+          {
+            "documentId": "document-1",
+            "digest": "dee74a8d42f5850d9d95d6e0f85c825c7ad9733f5b17d42b9f6152f4e15f446a",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 46,
+            "quote": "Collect the canopy ramp from the court window."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v2n-16",
+    "rules": [],
+    "hybrid": [],
+    "rejectedQwen": []
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "beforeInference": true,
+  "metadata": {
+    "annotations.json": {
+      "sha256": "e548d19dd73ca539363f1462f29db08d7807153097edb073a3a42aa0ad40339a",
+      "bytes": 18469
+    },
+    "labels.json": {
+      "sha256": "d16a07d0f46ee6e6409af2842b484e6ed1258afebcf4dbaabc181929f4f2cc39",
+      "bytes": 63834
+    },
+    "manifest.json": {
+      "sha256": "d225394e91cbfd75aebb875e4aaef1b3b4deda4014e91d0dd2ac1ff57ef469f1",
+      "bytes": 12150
+    },
+    "metadata-check.json": {
+      "sha256": "33f0e07a19d9ddb8c995c5fc2baa3ad4fce7e02b22265ba44dfb7c52b375dfab",
+      "bytes": 104
+    },
+    "provenance.md": {
+      "sha256": "d697d2e4d7b25d116ac36d11defe31a434ca3831edbd25da183796b9eaff0adb",
+      "bytes": 2891
+    },
+    "source-overlap.json": {
+      "sha256": "d16f7bdda2afb88365331fea5d2dcfc57cab3a8147d22c0369e0d25e480e6b71",
+      "bytes": 37811
+    },
+    "source-reference.json": {
+      "sha256": "18fc62e1bfe097ddeca696c4c59afd135c925f829f6e8a07780c58be28fc5df7",
+      "bytes": 35240
+    }
+  },
+  "parsedSources": "2a0037d4897fbc84ff86fb38e189877bb9a9214ecda8b1f485e47454a730157c",
+  "frozenConfiguration": {
+    "benchmark/freeze/m5-v1.json": {
+      "sha256": "e3667419d265400dcd0eb784f30e94a709f44712d7478f1584ab3607cd162e08",
+      "bytes": 5984
+    }
+  },
+  "sourceDigestsIn": "manifest.json",
+  "preregistration": "c484407f3d0197d08e0d1e8516301b443bfd6969"
+}

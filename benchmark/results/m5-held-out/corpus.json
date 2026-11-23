@@ -1,0 +1,414 @@
+{
+  "version": 1,
+  "provenance": "original-fictitious-coder-authored",
+  "packets": [
+    {
+      "id": "m5-01",
+      "scenarioFamily": "shuttle-stop-change",
+      "documents": [
+        {
+          "filename": "shuttle-card.pdf",
+          "templateFamily": "transit-wallet-card",
+          "sha256": "2f79dc89fe383cffa55ca4e8262d33b37d1b51e4ee1796d86acc0a0273a5d93a",
+          "bytes": 1441
+        }
+      ]
+    },
+    {
+      "id": "m5-02",
+      "scenarioFamily": "shuttle-stop-change",
+      "documents": [
+        {
+          "filename": "transfer-log.txt",
+          "templateFamily": "dispatch-colon-log",
+          "sha256": "48fffb1e678e5544672660b8ae8804a1e563abe69db3f19a9e2c9d159db7082d",
+          "bytes": 167
+        }
+      ]
+    },
+    {
+      "id": "m5-03",
+      "scenarioFamily": "split-shift-enrollment",
+      "documents": [
+        {
+          "filename": "early-window.txt",
+          "templateFamily": "fixed-width-intake-row",
+          "sha256": "537163701472a02f7427cd1aff75b8640e4deb13d3f45dcb58cc468bfe4c2cba",
+          "bytes": 242
+        }
+      ]
+    },
+    {
+      "id": "m5-04",
+      "scenarioFamily": "split-shift-enrollment",
+      "documents": [
+        {
+          "filename": "reschedule-inbox.txt",
+          "templateFamily": "inbox-forward-header",
+          "sha256": "454373055c575e378b6bf3b76cc9af3d427e178ef8e036f7c174ee97e5060e2b",
+          "bytes": 189
+        }
+      ]
+    },
+    {
+      "id": "m5-05",
+      "scenarioFamily": "handoff-access-token",
+      "documents": [
+        {
+          "filename": "badge-docket.pdf",
+          "templateFamily": "numbered-access-docket",
+          "sha256": "b1b94fb1bf2e2f4b09acfec40a4f4d91a50e62e1164eea8efd35159f20c0017b",
+          "bytes": 929
+        },
+        {
+          "filename": "scan-memo.txt",
+          "templateFamily": "key-value-pass-approval",
+          "sha256": "f8023e646ae8a9085ed59500740b38488736c788f6408d3a866f8d335a687e90",
+          "bytes": 159
+        }
+      ]
+    },
+    {
+      "id": "m5-06",
+      "scenarioFamily": "handoff-access-token",
+      "documents": [
+        {
+          "filename": "lobby-kiosk.txt",
+          "templateFamily": "kiosk-checkout-strip",
+          "sha256": "0e7eca92f93168020bf4dfc4f4d87fe22a7c1fa8654b6a9b4a8d074d379f4ffb",
+          "bytes": 248
+        }
+      ]
+    },
+    {
+      "id": "m5-07",
+      "scenarioFamily": "transcription-corrections",
+      "documents": [
+        {
+          "filename": "dock-addendum.txt",
+          "templateFamily": "numbered-change-slip",
+          "sha256": "47aaf8cb3136dd51544e720cca29f378960989a58f1c8649b4aae0f44ea69eb3",
+          "bytes": 152
+        },
+        {
+          "filename": "dock-revision.txt",
+          "templateFamily": "timestamp-revision-register",
+          "sha256": "d7708367fce3f44744f4719e3d73227b76e5c8e1372f95dafd6053e631f1b69d",
+          "bytes": 150
+        }
+      ]
+    },
+    {
+      "id": "m5-08",
+      "scenarioFamily": "transcription-corrections",
+      "documents": [
+        {
+          "filename": "queue-book.txt",
+          "templateFamily": "conversation-queue-record",
+          "sha256": "d56d2f36907025a4376193c6e071e4a0fa77a0dbab9781c972df6552fa7edd09",
+          "bytes": 206
+        },
+        {
+          "filename": "queue-update.pdf",
+          "templateFamily": "large-type-notice",
+          "sha256": "83192f3d17f9a6e68ce41f9f289fd956d4cc9bf35fa97e1214b5dc965ad1a85e",
+          "bytes": 865
+        }
+      ]
+    },
+    {
+      "id": "m5-09",
+      "scenarioFamily": "physical-return-loan",
+      "documents": [
+        {
+          "filename": "summer-return.txt",
+          "templateFamily": "loan-closing-ticket",
+          "sha256": "01b6c69db941419e434e0e5caf31581081c8d3ab826aa7a85e66e27a65a3690a",
+          "bytes": 159
+        }
+      ]
+    },
+    {
+      "id": "m5-10",
+      "scenarioFamily": "physical-return-loan",
+      "documents": [
+        {
+          "filename": "side-counter-ticket.pdf",
+          "templateFamily": "warehouse-coupon",
+          "sha256": "c37f56263dcba2c10a7189a1653072c277218ed44b77cc14d34095804f562d87",
+          "bytes": 981
+        }
+      ]
+    },
+    {
+      "id": "m5-11",
+      "scenarioFamily": "moving-collection-window",
+      "documents": [
+        {
+          "filename": "pickup-telegram.txt",
+          "templateFamily": "two-party-relay-note",
+          "sha256": "43a231d4ead93451bc7a194a8774afebc1875970fd72dfbcf075a02fcf83046d",
+          "bytes": 138
+        }
+      ]
+    },
+    {
+      "id": "m5-12",
+      "scenarioFamily": "moving-collection-window",
+      "documents": [
+        {
+          "filename": "cart-receipt.txt",
+          "templateFamily": "cart-receipt-foldout",
+          "sha256": "528bc58398c5acad7e365ba6b094c02e9ca2e4dae1272d5dfd2ff7442118d03d",
+          "bytes": 99
+        }
+      ]
+    },
+    {
+      "id": "m5-13",
+      "scenarioFamily": "remote-copy-transfer",
+      "documents": [
+        {
+          "filename": "mail-instructions.txt",
+          "templateFamily": "ticket-comment-export",
+          "sha256": "a9e123fbf4b3aa9393d0d81670d1c2c3e2aba46c36a5387d589c5edc5568d4d1",
+          "bytes": 144
+        }
+      ]
+    },
+    {
+      "id": "m5-14",
+      "scenarioFamily": "remote-copy-transfer",
+      "documents": [
+        {
+          "filename": "missing-address.txt",
+          "templateFamily": "message-relay-bubble",
+          "sha256": "bce72a1927c418bf2310d1b7b250d48418cd54def62ca1f6b004eb502e746192",
+          "bytes": 135
+        }
+      ]
+    },
+    {
+      "id": "m5-15",
+      "scenarioFamily": "dual-desk-check-in",
+      "documents": [
+        {
+          "filename": "hall-pass.pdf",
+          "templateFamily": "parallel-column-summary",
+          "sha256": "cd79d8b8564b06969b462580c4ac7b7a154b9014013a3763ca831e9069d7cfdc",
+          "bytes": 1019
+        }
+      ]
+    },
+    {
+      "id": "m5-16",
+      "scenarioFamily": "dual-desk-check-in",
+      "documents": [
+        {
+          "filename": "theater-admission.txt",
+          "templateFamily": "text-access-matrix",
+          "sha256": "409267ca466f7be047639fcce3749979b2468ea456ec7949670b18004404c12e",
+          "bytes": 221
+        }
+      ]
+    },
+    {
+      "id": "m5-17",
+      "scenarioFamily": "contact-escalation",
+      "documents": [
+        {
+          "filename": "case-voice-slip.txt",
+          "templateFamily": "timestamp-voice-worksheet",
+          "sha256": "fc1dc48b15e121a500811bfa08aef47dbe7d47a0b88b052eaca636ccd07b7d4f",
+          "bytes": 183
+        }
+      ]
+    },
+    {
+      "id": "m5-18",
+      "scenarioFamily": "contact-escalation",
+      "documents": [
+        {
+          "filename": "bench-call-card.txt",
+          "templateFamily": "service-reference-panel",
+          "sha256": "91fd64500493974bb8531a649d28ec9d4882ac45b6c4158c9e050a90fe2f58f2",
+          "bytes": 68
+        },
+        {
+          "filename": "bench-call-note.txt",
+          "templateFamily": "routing-footer-note",
+          "sha256": "65bd129689351d3343600dac0275c5db1e1b27ab5dea86c7c96882307841f00e",
+          "bytes": 200
+        }
+      ]
+    },
+    {
+      "id": "m5-19",
+      "scenarioFamily": "dependent-form-routing",
+      "documents": [
+        {
+          "filename": "signature-gate.txt",
+          "templateFamily": "indent-with-prerequisite",
+          "sha256": "b50c1d243ca60ac358e4ce99b849a6ea1c75f29a7d1ea3c9a39fcee90b75ebf9",
+          "bytes": 160
+        }
+      ]
+    },
+    {
+      "id": "m5-20",
+      "scenarioFamily": "dependent-form-routing",
+      "documents": [
+        {
+          "filename": "sealed-unlock.txt",
+          "templateFamily": "semicolon-office-bulletin",
+          "sha256": "1be6aa70be82d33f1d666fce17f9108ec6bf0f82b3af5c200f53ba6a2ee3abf5",
+          "bytes": 173
+        }
+      ]
+    },
+    {
+      "id": "m5-21",
+      "scenarioFamily": "two-source-room-conflict",
+      "documents": [
+        {
+          "filename": "screening-pass.txt",
+          "templateFamily": "ticket-grid-report",
+          "sha256": "f26fecb0e8f539f021f7490d3d6b4fd7d19f8fa5c3037591826b03634c8bad28",
+          "bytes": 99
+        },
+        {
+          "filename": "event-mirror.txt",
+          "templateFamily": "single-record-mirror",
+          "sha256": "0cf1fb98825482b76f536374485a5637b2f69e888b0ae27a1a4c05472f11c00a",
+          "bytes": 128
+        }
+      ]
+    },
+    {
+      "id": "m5-22",
+      "scenarioFamily": "two-source-room-conflict",
+      "documents": [
+        {
+          "filename": "split-desk.pdf",
+          "templateFamily": "department-quick-sheet",
+          "sha256": "88c378f359357a47b05ada3368aa8ccc2856eb4da687b0e0ccf585396ca6722e",
+          "bytes": 867
+        },
+        {
+          "filename": "split-desk-inbox.pdf",
+          "templateFamily": "stub-duplicate-crossout",
+          "sha256": "2dbc657913cadd1434d4d77850653eefd5083e7a0e2c8a679194aa292835e92b",
+          "bytes": 958
+        }
+      ]
+    },
+    {
+      "id": "m5-23",
+      "scenarioFamily": "retired-activity-log",
+      "documents": [
+        {
+          "filename": "archive-fold.txt",
+          "templateFamily": "archive-keyed-export",
+          "sha256": "dc56cedcd51e1a1c1c2fc3b330ab318d9743a2351bebdf71e15f042e4080ee4c",
+          "bytes": 230
+        }
+      ]
+    },
+    {
+      "id": "m5-24",
+      "scenarioFamily": "retired-activity-log",
+      "documents": [
+        {
+          "filename": "previous-shift.pdf",
+          "templateFamily": "annotated-previous-shift-handout",
+          "sha256": "2c0db83474045cf8804e483ab041a2c5f2f62cc3bee46a962bc48440449bf3ca",
+          "bytes": 968
+        }
+      ]
+    },
+    {
+      "id": "m5-25",
+      "scenarioFamily": "correction-replaces-route",
+      "documents": [
+        {
+          "filename": "desk-consolidation.txt",
+          "templateFamily": "fields-and-pipe-bulletin",
+          "sha256": "452b225210e6f559feda556d9d28d83ab9a8e924660878b6a6d0270829d8a7f3",
+          "bytes": 130
+        },
+        {
+          "filename": "room-move.txt",
+          "templateFamily": "facilities-replacement-wire",
+          "sha256": "d028476787ea630175eecdb845750cb1fc7430ed895866ff227624e955757b38",
+          "bytes": 121
+        }
+      ]
+    },
+    {
+      "id": "m5-26",
+      "scenarioFamily": "correction-replaces-route",
+      "documents": [
+        {
+          "filename": "old-desk-cal.txt",
+          "templateFamily": "reservation-calendar-card",
+          "sha256": "bcba8a87f46ed51d32d1eafcc2933c0a5a8d0a3eea6ab04217c9643817fdec20",
+          "bytes": 119
+        },
+        {
+          "filename": "desk-later.txt",
+          "templateFamily": "follow-up-reissue-note",
+          "sha256": "1f363cdf59dcc921df3b1306d7097c0970833448121a65f9110a6a2e3163ce01",
+          "bytes": 241
+        }
+      ]
+    },
+    {
+      "id": "m5-27",
+      "scenarioFamily": "combined-runner-docket",
+      "documents": [
+        {
+          "filename": "runner-brief.txt",
+          "templateFamily": "compound-action-brief",
+          "sha256": "e97000013699169b727a0667d28b162bed142b95681776a753185b428cd0ab9c",
+          "bytes": 139
+        }
+      ]
+    },
+    {
+      "id": "m5-28",
+      "scenarioFamily": "combined-runner-docket",
+      "documents": [
+        {
+          "filename": "enumerated-courier.txt",
+          "templateFamily": "nested-roman-memo",
+          "sha256": "903d7c3ffdbffbdf7bb3327930777c299086ea1a856c9ad320d59f3334168cf7",
+          "bytes": 188
+        }
+      ]
+    },
+    {
+      "id": "m5-29",
+      "scenarioFamily": "preference-and-scheduling-noise",
+      "documents": [
+        {
+          "filename": "options-page.txt",
+          "templateFamily": "questions-and-answers-folio",
+          "sha256": "389736f1fdd7e29edf384ef13ece1f56a55e40a448923605e29b39bbc14fd652",
+          "bytes": 274
+        }
+      ]
+    },
+    {
+      "id": "m5-30",
+      "scenarioFamily": "preference-and-scheduling-noise",
+      "documents": [
+        {
+          "filename": "breakdown.pdf",
+          "templateFamily": "staggered-split-command",
+          "sha256": "e3fd5d90832631d12943397a52d7bfadbbfc7bd5468ca6ff78df8771b00527cc",
+          "bytes": 1115
+        }
+      ]
+    }
+  ]
+}

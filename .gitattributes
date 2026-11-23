@@ -1,0 +1,17 @@
+benchmark/results/m4-development/** text eol=lf
+benchmark/freeze/** text eol=lf
+benchmark/held-out/*.json text eol=lf
+benchmark/held-out/*.md text eol=lf
+benchmark/held-out/documents/**/*.txt -text whitespace=cr-at-eol
+benchmark/held-out/documents/**/*.pdf binary
+benchmark/results/m5-held-out/** text eol=lf
+benchmark/results/m55-*/** text eol=lf
+benchmark/research-v2/** text eol=lf
+src/research-v2/** text eol=lf
+scripts/research-v2-*.ts text eol=lf
+scripts/m5-loss-audit.ts text eol=lf
+benchmark/results/m56-*/** text eol=lf
+benchmark/research-v3/** text eol=lf
+src/research-v3/** text eol=lf
+scripts/research-v3-*.ts text eol=lf
+benchmark/demo-v3/*.pdf binary

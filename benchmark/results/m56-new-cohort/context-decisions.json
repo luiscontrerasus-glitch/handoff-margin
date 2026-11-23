@@ -1,0 +1,4642 @@
+[
+  {
+    "id": "v3n-01",
+    "rules": [
+      {
+        "taskId": "96639453835233b92040",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "aa85b854f7c49cc9c4195510f8375c9585d1e6fbd0a3273e684d8223708d7403",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 68,
+            "quote": "Visit LD-87. Attend the Caspian Atrium follow-up on October 8, 2027."
+          }
+        ],
+        "scope": [
+          "LD-87"
+        ],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "date",
+            "value": "2027-10-08",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "aa85b854f7c49cc9c4195510f8375c9585d1e6fbd0a3273e684d8223708d7403",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 68,
+                "quote": "Visit LD-87. Attend the Caspian Atrium follow-up on October 8, 2027."
+              }
+            ]
+          },
+          {
+            "field": "location",
+            "value": "Arcade Three",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "aa85b854f7c49cc9c4195510f8375c9585d1e6fbd0a3273e684d8223708d7403",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 19,
+                "quote": "Site: Arcade Three."
+              }
+            ]
+          },
+          {
+            "field": "time",
+            "value": "07:35",
+            "evidence": [
+              {
+                "documentId": "document-2",
+                "digest": "0f294d6aad437252dada4e5caac83052ffc8da403b8de18585afe236c996175e",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 37,
+                "quote": "Visit LD-87. Reporting time: 7:35 AM."
+              }
+            ]
+          }
+        ],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      },
+      {
+        "taskId": "a16f8d3c734149092dfe",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "aa85b854f7c49cc9c4195510f8375c9585d1e6fbd0a3273e684d8223708d7403",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 38,
+            "quote": "Bring the stamped parking certificate."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "hybrid": [
+      {
+        "taskId": "96639453835233b92040",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "aa85b854f7c49cc9c4195510f8375c9585d1e6fbd0a3273e684d8223708d7403",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 68,
+            "quote": "Visit LD-87. Attend the Caspian Atrium follow-up on October 8, 2027."
+          }
+        ],
+        "scope": [
+          "LD-87"
+        ],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "date",
+            "value": "2027-10-08",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "aa85b854f7c49cc9c4195510f8375c9585d1e6fbd0a3273e684d8223708d7403",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 68,
+                "quote": "Visit LD-87. Attend the Caspian Atrium follow-up on October 8, 2027."
+              }
+            ]
+          },
+          {
+            "field": "location",
+            "value": "Arcade Three",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "aa85b854f7c49cc9c4195510f8375c9585d1e6fbd0a3273e684d8223708d7403",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 19,
+                "quote": "Site: Arcade Three."
+              }
+            ]
+          },
+          {
+            "field": "time",
+            "value": "07:35",
+            "evidence": [
+              {
+                "documentId": "document-2",
+                "digest": "0f294d6aad437252dada4e5caac83052ffc8da403b8de18585afe236c996175e",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 37,
+                "quote": "Visit LD-87. Reporting time: 7:35 AM."
+              }
+            ]
+          }
+        ],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      },
+      {
+        "taskId": "a16f8d3c734149092dfe",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "aa85b854f7c49cc9c4195510f8375c9585d1e6fbd0a3273e684d8223708d7403",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 38,
+            "quote": "Bring the stamped parking certificate."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "rejectedQwen": [
+      {
+        "candidateIndex": 2,
+        "code": "unsupported_action",
+        "evidence": [
+          {
+            "documentId": "document-2",
+            "digest": "0f294d6aad437252dada4e5caac83052ffc8da403b8de18585afe236c996175e",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 37,
+            "quote": "Visit LD-87. Reporting time: 7:35 AM."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v3n-02",
+    "rules": [
+      {
+        "taskId": "93f5662e2f4b0dbfb100",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "0ac4fa16d28f471efc0525f9b042efa5b8a97bbfeb0d0a6eef9ac7a160640e92",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 71,
+            "quote": "Visit LW-32. Attend the Low Water Office follow-up on October 10, 2027."
+          }
+        ],
+        "scope": [
+          "LW-32"
+        ],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "date",
+            "value": "2027-10-10",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "0ac4fa16d28f471efc0525f9b042efa5b8a97bbfeb0d0a6eef9ac7a160640e92",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 71,
+                "quote": "Visit LW-32. Attend the Low Water Office follow-up on October 10, 2027."
+              }
+            ]
+          },
+          {
+            "field": "location",
+            "value": "Brown Arcade",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "0ac4fa16d28f471efc0525f9b042efa5b8a97bbfeb0d0a6eef9ac7a160640e92",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 23,
+                "quote": "Location: Brown Arcade."
+              }
+            ]
+          }
+        ],
+        "status": "needs_clarification",
+        "reasons": [
+          {
+            "code": "unresolved_cancellation_target",
+            "message": "Confirm which appointment the cancellation refers to before approving it.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "0ac4fa16d28f471efc0525f9b042efa5b8a97bbfeb0d0a6eef9ac7a160640e92",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 71,
+                "quote": "Visit LW-32. Attend the Low Water Office follow-up on October 10, 2027."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "4d5a81e7558f72560dcb3a8e3499fe89b27c045dcd8a9e40e90135240cd679bd",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 50,
+                "quote": "The Low Water Office follow-up has been cancelled."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      },
+      {
+        "taskId": "66830a5a97c058b9bf2a",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "0ac4fa16d28f471efc0525f9b042efa5b8a97bbfeb0d0a6eef9ac7a160640e92",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 71,
+            "quote": "Visit LW-33. Attend the Low Water Office follow-up on October 17, 2027."
+          }
+        ],
+        "scope": [
+          "LW-33"
+        ],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "date",
+            "value": "2027-10-17",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "0ac4fa16d28f471efc0525f9b042efa5b8a97bbfeb0d0a6eef9ac7a160640e92",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 71,
+                "quote": "Visit LW-33. Attend the Low Water Office follow-up on October 17, 2027."
+              }
+            ]
+          },
+          {
+            "field": "location",
+            "value": "Reed Arcade",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "0ac4fa16d28f471efc0525f9b042efa5b8a97bbfeb0d0a6eef9ac7a160640e92",
+                "page": 1,
+                "line": 5,
+                "start": 0,
+                "end": 22,
+                "quote": "Location: Reed Arcade."
+              }
+            ]
+          }
+        ],
+        "status": "needs_clarification",
+        "reasons": [
+          {
+            "code": "unresolved_cancellation_target",
+            "message": "Confirm which appointment the cancellation refers to before approving it.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "0ac4fa16d28f471efc0525f9b042efa5b8a97bbfeb0d0a6eef9ac7a160640e92",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 71,
+                "quote": "Visit LW-33. Attend the Low Water Office follow-up on October 17, 2027."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "4d5a81e7558f72560dcb3a8e3499fe89b27c045dcd8a9e40e90135240cd679bd",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 50,
+                "quote": "The Low Water Office follow-up has been cancelled."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      },
+      {
+        "taskId": "897858d39f31723b36de",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "0ac4fa16d28f471efc0525f9b042efa5b8a97bbfeb0d0a6eef9ac7a160640e92",
+            "page": 1,
+            "line": 6,
+            "start": 0,
+            "end": 35,
+            "quote": "Print the ride reconciliation slip."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "hybrid": [
+      {
+        "taskId": "93f5662e2f4b0dbfb100",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "0ac4fa16d28f471efc0525f9b042efa5b8a97bbfeb0d0a6eef9ac7a160640e92",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 71,
+            "quote": "Visit LW-32. Attend the Low Water Office follow-up on October 10, 2027."
+          }
+        ],
+        "scope": [
+          "LW-32"
+        ],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "date",
+            "value": "2027-10-10",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "0ac4fa16d28f471efc0525f9b042efa5b8a97bbfeb0d0a6eef9ac7a160640e92",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 71,
+                "quote": "Visit LW-32. Attend the Low Water Office follow-up on October 10, 2027."
+              }
+            ]
+          },
+          {
+            "field": "location",
+            "value": "Brown Arcade",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "0ac4fa16d28f471efc0525f9b042efa5b8a97bbfeb0d0a6eef9ac7a160640e92",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 23,
+                "quote": "Location: Brown Arcade."
+              }
+            ]
+          }
+        ],
+        "status": "needs_clarification",
+        "reasons": [
+          {
+            "code": "unresolved_cancellation_target",
+            "message": "Confirm which appointment the cancellation refers to before approving it.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "0ac4fa16d28f471efc0525f9b042efa5b8a97bbfeb0d0a6eef9ac7a160640e92",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 71,
+                "quote": "Visit LW-32. Attend the Low Water Office follow-up on October 10, 2027."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "4d5a81e7558f72560dcb3a8e3499fe89b27c045dcd8a9e40e90135240cd679bd",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 50,
+                "quote": "The Low Water Office follow-up has been cancelled."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      },
+      {
+        "taskId": "66830a5a97c058b9bf2a",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "0ac4fa16d28f471efc0525f9b042efa5b8a97bbfeb0d0a6eef9ac7a160640e92",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 71,
+            "quote": "Visit LW-33. Attend the Low Water Office follow-up on October 17, 2027."
+          }
+        ],
+        "scope": [
+          "LW-33"
+        ],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "date",
+            "value": "2027-10-17",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "0ac4fa16d28f471efc0525f9b042efa5b8a97bbfeb0d0a6eef9ac7a160640e92",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 71,
+                "quote": "Visit LW-33. Attend the Low Water Office follow-up on October 17, 2027."
+              }
+            ]
+          },
+          {
+            "field": "location",
+            "value": "Reed Arcade",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "0ac4fa16d28f471efc0525f9b042efa5b8a97bbfeb0d0a6eef9ac7a160640e92",
+                "page": 1,
+                "line": 5,
+                "start": 0,
+                "end": 22,
+                "quote": "Location: Reed Arcade."
+              }
+            ]
+          }
+        ],
+        "status": "needs_clarification",
+        "reasons": [
+          {
+            "code": "unresolved_cancellation_target",
+            "message": "Confirm which appointment the cancellation refers to before approving it.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "0ac4fa16d28f471efc0525f9b042efa5b8a97bbfeb0d0a6eef9ac7a160640e92",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 71,
+                "quote": "Visit LW-33. Attend the Low Water Office follow-up on October 17, 2027."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "4d5a81e7558f72560dcb3a8e3499fe89b27c045dcd8a9e40e90135240cd679bd",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 50,
+                "quote": "The Low Water Office follow-up has been cancelled."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      },
+      {
+        "taskId": "897858d39f31723b36de",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "0ac4fa16d28f471efc0525f9b042efa5b8a97bbfeb0d0a6eef9ac7a160640e92",
+            "page": 1,
+            "line": 6,
+            "start": 0,
+            "end": 35,
+            "quote": "Print the ride reconciliation slip."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "rejectedQwen": []
+  },
+  {
+    "id": "v3n-03",
+    "rules": [
+      {
+        "taskId": "7f5d8380b0ea3f2e7805",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "a424334ce5b817074872f9f31f819f4c760cc6df6ed4345844c6f50c7fb7b4e3",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 83,
+            "quote": "Visit KT-81. Attend the Kestrel Theater appointment on October 12, 2027 at 2:10 PM."
+          }
+        ],
+        "scope": [
+          "KT-81"
+        ],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "date",
+            "value": "2027-10-12",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "a424334ce5b817074872f9f31f819f4c760cc6df6ed4345844c6f50c7fb7b4e3",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 83,
+                "quote": "Visit KT-81. Attend the Kestrel Theater appointment on October 12, 2027 at 2:10 PM."
+              }
+            ]
+          },
+          {
+            "field": "time",
+            "value": "14:10",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "a424334ce5b817074872f9f31f819f4c760cc6df6ed4345844c6f50c7fb7b4e3",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 83,
+                "quote": "Visit KT-81. Attend the Kestrel Theater appointment on October 12, 2027 at 2:10 PM."
+              }
+            ]
+          },
+          {
+            "field": "location",
+            "value": "Willows Lobby",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "a424334ce5b817074872f9f31f819f4c760cc6df6ed4345844c6f50c7fb7b4e3",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 24,
+                "quote": "Location: Willows Lobby."
+              }
+            ]
+          }
+        ],
+        "status": "cancelled",
+        "reasons": [
+          {
+            "code": "explicit_cancellation",
+            "message": "The linked cancellation identifies this appointment occurrence.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "a424334ce5b817074872f9f31f819f4c760cc6df6ed4345844c6f50c7fb7b4e3",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 83,
+                "quote": "Visit KT-81. Attend the Kestrel Theater appointment on October 12, 2027 at 2:10 PM."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "ec42eb51e3b276ddc5b757c1f2a2a2e38dadfc0ab3b0c070d1f34b039f64cb99",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 96,
+                "quote": "A scheduling note states that the Kestrel Theater appointment on October 12, 2027 was cancelled."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      },
+      {
+        "taskId": "6b400e74daff6e61b2ef",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "a424334ce5b817074872f9f31f819f4c760cc6df6ed4345844c6f50c7fb7b4e3",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 84,
+            "quote": "Visit KT-82. Attend the Kestrel Theater appointment on October 13, 2027 at 10:10 AM."
+          }
+        ],
+        "scope": [
+          "KT-82"
+        ],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "date",
+            "value": "2027-10-13",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "a424334ce5b817074872f9f31f819f4c760cc6df6ed4345844c6f50c7fb7b4e3",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 84,
+                "quote": "Visit KT-82. Attend the Kestrel Theater appointment on October 13, 2027 at 10:10 AM."
+              }
+            ]
+          },
+          {
+            "field": "time",
+            "value": "10:10",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "a424334ce5b817074872f9f31f819f4c760cc6df6ed4345844c6f50c7fb7b4e3",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 84,
+                "quote": "Visit KT-82. Attend the Kestrel Theater appointment on October 13, 2027 at 10:10 AM."
+              }
+            ]
+          },
+          {
+            "field": "location",
+            "value": "Upper Hall",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "a424334ce5b817074872f9f31f819f4c760cc6df6ed4345844c6f50c7fb7b4e3",
+                "page": 1,
+                "line": 5,
+                "start": 0,
+                "end": 21,
+                "quote": "Location: Upper Hall."
+              }
+            ]
+          }
+        ],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "hybrid": [
+      {
+        "taskId": "7f5d8380b0ea3f2e7805",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "a424334ce5b817074872f9f31f819f4c760cc6df6ed4345844c6f50c7fb7b4e3",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 83,
+            "quote": "Visit KT-81. Attend the Kestrel Theater appointment on October 12, 2027 at 2:10 PM."
+          }
+        ],
+        "scope": [
+          "KT-81"
+        ],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "date",
+            "value": "2027-10-12",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "a424334ce5b817074872f9f31f819f4c760cc6df6ed4345844c6f50c7fb7b4e3",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 83,
+                "quote": "Visit KT-81. Attend the Kestrel Theater appointment on October 12, 2027 at 2:10 PM."
+              }
+            ]
+          },
+          {
+            "field": "time",
+            "value": "14:10",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "a424334ce5b817074872f9f31f819f4c760cc6df6ed4345844c6f50c7fb7b4e3",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 83,
+                "quote": "Visit KT-81. Attend the Kestrel Theater appointment on October 12, 2027 at 2:10 PM."
+              }
+            ]
+          },
+          {
+            "field": "location",
+            "value": "Willows Lobby",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "a424334ce5b817074872f9f31f819f4c760cc6df6ed4345844c6f50c7fb7b4e3",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 24,
+                "quote": "Location: Willows Lobby."
+              }
+            ]
+          }
+        ],
+        "status": "cancelled",
+        "reasons": [
+          {
+            "code": "explicit_cancellation",
+            "message": "The linked cancellation identifies this appointment occurrence.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "a424334ce5b817074872f9f31f819f4c760cc6df6ed4345844c6f50c7fb7b4e3",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 83,
+                "quote": "Visit KT-81. Attend the Kestrel Theater appointment on October 12, 2027 at 2:10 PM."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "ec42eb51e3b276ddc5b757c1f2a2a2e38dadfc0ab3b0c070d1f34b039f64cb99",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 96,
+                "quote": "A scheduling note states that the Kestrel Theater appointment on October 12, 2027 was cancelled."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      },
+      {
+        "taskId": "6b400e74daff6e61b2ef",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "a424334ce5b817074872f9f31f819f4c760cc6df6ed4345844c6f50c7fb7b4e3",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 84,
+            "quote": "Visit KT-82. Attend the Kestrel Theater appointment on October 13, 2027 at 10:10 AM."
+          }
+        ],
+        "scope": [
+          "KT-82"
+        ],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "date",
+            "value": "2027-10-13",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "a424334ce5b817074872f9f31f819f4c760cc6df6ed4345844c6f50c7fb7b4e3",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 84,
+                "quote": "Visit KT-82. Attend the Kestrel Theater appointment on October 13, 2027 at 10:10 AM."
+              }
+            ]
+          },
+          {
+            "field": "time",
+            "value": "10:10",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "a424334ce5b817074872f9f31f819f4c760cc6df6ed4345844c6f50c7fb7b4e3",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 84,
+                "quote": "Visit KT-82. Attend the Kestrel Theater appointment on October 13, 2027 at 10:10 AM."
+              }
+            ]
+          },
+          {
+            "field": "location",
+            "value": "Upper Hall",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "a424334ce5b817074872f9f31f819f4c760cc6df6ed4345844c6f50c7fb7b4e3",
+                "page": 1,
+                "line": 5,
+                "start": 0,
+                "end": 21,
+                "quote": "Location: Upper Hall."
+              }
+            ]
+          }
+        ],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "rejectedQwen": []
+  },
+  {
+    "id": "v3n-04",
+    "rules": [
+      {
+        "taskId": "0cbd9a847486da4aff07",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "d7524c57c153ce22f10d476d9e0b1fe34a04062882e3be4a8da911b565e73946",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 48,
+            "quote": "Deliver the vehicle authorization to Brick Cage."
+          }
+        ],
+        "scope": [
+          "CN-47"
+        ],
+        "scopeEvidence": [
+          {
+            "documentId": "document-1",
+            "digest": "d7524c57c153ce22f10d476d9e0b1fe34a04062882e3be4a8da911b565e73946",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 14,
+            "quote": "Request CN-47."
+          }
+        ],
+        "material": [
+          {
+            "field": "location",
+            "value": "Brick Cage",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "d7524c57c153ce22f10d476d9e0b1fe34a04062882e3be4a8da911b565e73946",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 48,
+                "quote": "Deliver the vehicle authorization to Brick Cage."
+              }
+            ]
+          }
+        ],
+        "status": "superseded",
+        "reasons": [
+          {
+            "code": "explicit_supersession",
+            "message": "The source explicitly replaces this location.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "d7524c57c153ce22f10d476d9e0b1fe34a04062882e3be4a8da911b565e73946",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 48,
+                "quote": "Deliver the vehicle authorization to Brick Cage."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "d7524c57c153ce22f10d476d9e0b1fe34a04062882e3be4a8da911b565e73946",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 14,
+                "quote": "Request CN-47."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "2e850f3a0c5af8715556f927b84c6ce510f421db5f22795dc673b7953591c7b7",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 80,
+                "quote": "Request CN-47. Correction: Destination changes from Brick Cage to White Gallery."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      },
+      {
+        "taskId": "2d52ad73190a869a653e",
+        "action": [
+          {
+            "documentId": "document-2",
+            "digest": "2e850f3a0c5af8715556f927b84c6ce510f421db5f22795dc673b7953591c7b7",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 80,
+            "quote": "Request CN-47. Correction: Destination changes from Brick Cage to White Gallery."
+          },
+          {
+            "documentId": "document-1",
+            "digest": "d7524c57c153ce22f10d476d9e0b1fe34a04062882e3be4a8da911b565e73946",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 48,
+            "quote": "Deliver the vehicle authorization to Brick Cage."
+          }
+        ],
+        "scope": [
+          "CN-47"
+        ],
+        "scopeEvidence": [
+          {
+            "documentId": "document-1",
+            "digest": "d7524c57c153ce22f10d476d9e0b1fe34a04062882e3be4a8da911b565e73946",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 14,
+            "quote": "Request CN-47."
+          }
+        ],
+        "material": [
+          {
+            "field": "location",
+            "value": "White Gallery",
+            "evidence": [
+              {
+                "documentId": "document-2",
+                "digest": "2e850f3a0c5af8715556f927b84c6ce510f421db5f22795dc673b7953591c7b7",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 80,
+                "quote": "Request CN-47. Correction: Destination changes from Brick Cage to White Gallery."
+              }
+            ]
+          }
+        ],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "hybrid": [
+      {
+        "taskId": "0cbd9a847486da4aff07",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "d7524c57c153ce22f10d476d9e0b1fe34a04062882e3be4a8da911b565e73946",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 48,
+            "quote": "Deliver the vehicle authorization to Brick Cage."
+          }
+        ],
+        "scope": [
+          "CN-47"
+        ],
+        "scopeEvidence": [
+          {
+            "documentId": "document-1",
+            "digest": "d7524c57c153ce22f10d476d9e0b1fe34a04062882e3be4a8da911b565e73946",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 14,
+            "quote": "Request CN-47."
+          }
+        ],
+        "material": [
+          {
+            "field": "location",
+            "value": "Brick Cage",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "d7524c57c153ce22f10d476d9e0b1fe34a04062882e3be4a8da911b565e73946",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 48,
+                "quote": "Deliver the vehicle authorization to Brick Cage."
+              }
+            ]
+          }
+        ],
+        "status": "superseded",
+        "reasons": [
+          {
+            "code": "explicit_supersession",
+            "message": "The source explicitly replaces this location.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "d7524c57c153ce22f10d476d9e0b1fe34a04062882e3be4a8da911b565e73946",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 48,
+                "quote": "Deliver the vehicle authorization to Brick Cage."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "d7524c57c153ce22f10d476d9e0b1fe34a04062882e3be4a8da911b565e73946",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 14,
+                "quote": "Request CN-47."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "2e850f3a0c5af8715556f927b84c6ce510f421db5f22795dc673b7953591c7b7",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 80,
+                "quote": "Request CN-47. Correction: Destination changes from Brick Cage to White Gallery."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      },
+      {
+        "taskId": "2d52ad73190a869a653e",
+        "action": [
+          {
+            "documentId": "document-2",
+            "digest": "2e850f3a0c5af8715556f927b84c6ce510f421db5f22795dc673b7953591c7b7",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 80,
+            "quote": "Request CN-47. Correction: Destination changes from Brick Cage to White Gallery."
+          },
+          {
+            "documentId": "document-1",
+            "digest": "d7524c57c153ce22f10d476d9e0b1fe34a04062882e3be4a8da911b565e73946",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 48,
+            "quote": "Deliver the vehicle authorization to Brick Cage."
+          }
+        ],
+        "scope": [
+          "CN-47"
+        ],
+        "scopeEvidence": [
+          {
+            "documentId": "document-1",
+            "digest": "d7524c57c153ce22f10d476d9e0b1fe34a04062882e3be4a8da911b565e73946",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 14,
+            "quote": "Request CN-47."
+          }
+        ],
+        "material": [
+          {
+            "field": "location",
+            "value": "White Gallery",
+            "evidence": [
+              {
+                "documentId": "document-2",
+                "digest": "2e850f3a0c5af8715556f927b84c6ce510f421db5f22795dc673b7953591c7b7",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 80,
+                "quote": "Request CN-47. Correction: Destination changes from Brick Cage to White Gallery."
+              }
+            ]
+          }
+        ],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "rejectedQwen": [
+      {
+        "candidateIndex": 1,
+        "code": "unsupported_action",
+        "evidence": [
+          {
+            "documentId": "document-1",
+            "digest": "d7524c57c153ce22f10d476d9e0b1fe34a04062882e3be4a8da911b565e73946",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 48,
+            "quote": "Deliver the vehicle authorization to Brick Cage."
+          }
+        ]
+      },
+      {
+        "candidateIndex": 2,
+        "code": "unsupported_action",
+        "evidence": [
+          {
+            "documentId": "document-2",
+            "digest": "2e850f3a0c5af8715556f927b84c6ce510f421db5f22795dc673b7953591c7b7",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 80,
+            "quote": "Request CN-47. Correction: Destination changes from Brick Cage to White Gallery."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v3n-05",
+    "rules": [
+      {
+        "taskId": "3a29675eba0e549fedc7",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "932a28557d5e4e746ffb5fc59e29aeeba5ec701172c1af51125df99697210e55",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 69,
+            "quote": "Reference TL-42. Submit the household transit document to Pearl Ramp."
+          }
+        ],
+        "scope": [
+          "TL-42"
+        ],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "location",
+            "value": "Pearl Ramp",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "932a28557d5e4e746ffb5fc59e29aeeba5ec701172c1af51125df99697210e55",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 69,
+                "quote": "Reference TL-42. Submit the household transit document to Pearl Ramp."
+              }
+            ]
+          }
+        ],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      },
+      {
+        "taskId": "e447a54db2c2bb4f8bf7",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "932a28557d5e4e746ffb5fc59e29aeeba5ec701172c1af51125df99697210e55",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 71,
+            "quote": "Reference TL-47. Submit the household transit document to Lake Counter."
+          }
+        ],
+        "scope": [
+          "TL-47"
+        ],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "location",
+            "value": "Lake Counter",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "932a28557d5e4e746ffb5fc59e29aeeba5ec701172c1af51125df99697210e55",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 71,
+                "quote": "Reference TL-47. Submit the household transit document to Lake Counter."
+              }
+            ]
+          }
+        ],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "hybrid": [
+      {
+        "taskId": "3a29675eba0e549fedc7",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "932a28557d5e4e746ffb5fc59e29aeeba5ec701172c1af51125df99697210e55",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 69,
+            "quote": "Reference TL-42. Submit the household transit document to Pearl Ramp."
+          }
+        ],
+        "scope": [
+          "TL-42"
+        ],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "location",
+            "value": "Pearl Ramp",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "932a28557d5e4e746ffb5fc59e29aeeba5ec701172c1af51125df99697210e55",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 69,
+                "quote": "Reference TL-42. Submit the household transit document to Pearl Ramp."
+              }
+            ]
+          }
+        ],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      },
+      {
+        "taskId": "e447a54db2c2bb4f8bf7",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "932a28557d5e4e746ffb5fc59e29aeeba5ec701172c1af51125df99697210e55",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 71,
+            "quote": "Reference TL-47. Submit the household transit document to Lake Counter."
+          }
+        ],
+        "scope": [
+          "TL-47"
+        ],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "location",
+            "value": "Lake Counter",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "932a28557d5e4e746ffb5fc59e29aeeba5ec701172c1af51125df99697210e55",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 71,
+                "quote": "Reference TL-47. Submit the household transit document to Lake Counter."
+              }
+            ]
+          }
+        ],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "rejectedQwen": []
+  },
+  {
+    "id": "v3n-06",
+    "rules": [
+      {
+        "taskId": "c40007bc0302f0fdb6bf",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "8ac7d1f3adc12861ebf50ee129101e1b63c47f8f723e8e7990c9274e53b63e93",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 35,
+            "quote": "Phone the return equipment counter."
+          }
+        ],
+        "scope": [
+          "RC-51"
+        ],
+        "scopeEvidence": [
+          {
+            "documentId": "document-1",
+            "digest": "8ac7d1f3adc12861ebf50ee129101e1b63c47f8f723e8e7990c9274e53b63e93",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 16,
+            "quote": "Reference RC-51."
+          }
+        ],
+        "material": [
+          {
+            "field": "phone",
+            "value": "202-555-0107",
+            "evidence": [
+              {
+                "documentId": "document-2",
+                "digest": "f589ac11b5e30978d76e607ce6b6ab446a2632f6bf89586c2fb85e7e5689d5cb",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 47,
+                "quote": "Reference RC-51. Callback number: 202-555-0107."
+              }
+            ]
+          },
+          {
+            "field": "phone",
+            "value": "202-555-0106",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "8ac7d1f3adc12861ebf50ee129101e1b63c47f8f723e8e7990c9274e53b63e93",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 29,
+                "quote": "Contact number: 202-555-0106."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "8ac7d1f3adc12861ebf50ee129101e1b63c47f8f723e8e7990c9274e53b63e93",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 16,
+                "quote": "Reference RC-51."
+              }
+            ]
+          }
+        ],
+        "status": "needs_clarification",
+        "reasons": [
+          {
+            "code": "conflicting_contacts",
+            "message": "Confirm which phone applies. The linked sources disagree.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "8ac7d1f3adc12861ebf50ee129101e1b63c47f8f723e8e7990c9274e53b63e93",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 35,
+                "quote": "Phone the return equipment counter."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "8ac7d1f3adc12861ebf50ee129101e1b63c47f8f723e8e7990c9274e53b63e93",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 16,
+                "quote": "Reference RC-51."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "f589ac11b5e30978d76e607ce6b6ab446a2632f6bf89586c2fb85e7e5689d5cb",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 47,
+                "quote": "Reference RC-51. Callback number: 202-555-0107."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "8ac7d1f3adc12861ebf50ee129101e1b63c47f8f723e8e7990c9274e53b63e93",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 29,
+                "quote": "Contact number: 202-555-0106."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      }
+    ],
+    "hybrid": [
+      {
+        "taskId": "c40007bc0302f0fdb6bf",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "8ac7d1f3adc12861ebf50ee129101e1b63c47f8f723e8e7990c9274e53b63e93",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 35,
+            "quote": "Phone the return equipment counter."
+          }
+        ],
+        "scope": [
+          "RC-51"
+        ],
+        "scopeEvidence": [
+          {
+            "documentId": "document-1",
+            "digest": "8ac7d1f3adc12861ebf50ee129101e1b63c47f8f723e8e7990c9274e53b63e93",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 16,
+            "quote": "Reference RC-51."
+          }
+        ],
+        "material": [
+          {
+            "field": "phone",
+            "value": "202-555-0107",
+            "evidence": [
+              {
+                "documentId": "document-2",
+                "digest": "f589ac11b5e30978d76e607ce6b6ab446a2632f6bf89586c2fb85e7e5689d5cb",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 47,
+                "quote": "Reference RC-51. Callback number: 202-555-0107."
+              }
+            ]
+          },
+          {
+            "field": "phone",
+            "value": "202-555-0106",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "8ac7d1f3adc12861ebf50ee129101e1b63c47f8f723e8e7990c9274e53b63e93",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 29,
+                "quote": "Contact number: 202-555-0106."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "8ac7d1f3adc12861ebf50ee129101e1b63c47f8f723e8e7990c9274e53b63e93",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 16,
+                "quote": "Reference RC-51."
+              }
+            ]
+          }
+        ],
+        "status": "needs_clarification",
+        "reasons": [
+          {
+            "code": "conflicting_contacts",
+            "message": "Confirm which phone applies. The linked sources disagree.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "8ac7d1f3adc12861ebf50ee129101e1b63c47f8f723e8e7990c9274e53b63e93",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 35,
+                "quote": "Phone the return equipment counter."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "8ac7d1f3adc12861ebf50ee129101e1b63c47f8f723e8e7990c9274e53b63e93",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 16,
+                "quote": "Reference RC-51."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "f589ac11b5e30978d76e607ce6b6ab446a2632f6bf89586c2fb85e7e5689d5cb",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 47,
+                "quote": "Reference RC-51. Callback number: 202-555-0107."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "8ac7d1f3adc12861ebf50ee129101e1b63c47f8f723e8e7990c9274e53b63e93",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 29,
+                "quote": "Contact number: 202-555-0106."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      }
+    ],
+    "rejectedQwen": [
+      {
+        "candidateIndex": 1,
+        "code": "insufficient_source_grounding",
+        "evidence": []
+      },
+      {
+        "candidateIndex": 2,
+        "code": "insufficient_source_grounding",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "id": "v3n-07",
+    "rules": [
+      {
+        "taskId": "999a3c6b6119c18431dc",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "7f15b05bfb9b00bcc7e0aa48d20b6368e2d5f20ef65811c8e0a00833273fd2d5",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 33,
+            "quote": "Collect the small transfer stand."
+          }
+        ],
+        "scope": [
+          "EV-95"
+        ],
+        "scopeEvidence": [
+          {
+            "documentId": "document-1",
+            "digest": "7f15b05bfb9b00bcc7e0aa48d20b6368e2d5f20ef65811c8e0a00833273fd2d5",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 50,
+            "quote": "Request EV-95 applies to the following collection."
+          }
+        ],
+        "material": [
+          {
+            "field": "location",
+            "value": null,
+            "evidence": [
+              {
+                "documentId": "document-2",
+                "digest": "55827f6766a44bdc9169e6a1ff53b15c2755b283274b2fbbc3f6bb2e7f5c7a2c",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 48,
+                "quote": "Request EV-95. Collection point: will be posted."
+              }
+            ]
+          }
+        ],
+        "status": "needs_clarification",
+        "reasons": [
+          {
+            "code": "missing_required_field",
+            "message": "Confirm the location before approving this task.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "7f15b05bfb9b00bcc7e0aa48d20b6368e2d5f20ef65811c8e0a00833273fd2d5",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 33,
+                "quote": "Collect the small transfer stand."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "7f15b05bfb9b00bcc7e0aa48d20b6368e2d5f20ef65811c8e0a00833273fd2d5",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 50,
+                "quote": "Request EV-95 applies to the following collection."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "55827f6766a44bdc9169e6a1ff53b15c2755b283274b2fbbc3f6bb2e7f5c7a2c",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 48,
+                "quote": "Request EV-95. Collection point: will be posted."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      },
+      {
+        "taskId": "590dda1a33002b9256bd",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "7f15b05bfb9b00bcc7e0aa48d20b6368e2d5f20ef65811c8e0a00833273fd2d5",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 34,
+            "quote": "Print the household movement stub."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "hybrid": [
+      {
+        "taskId": "999a3c6b6119c18431dc",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "7f15b05bfb9b00bcc7e0aa48d20b6368e2d5f20ef65811c8e0a00833273fd2d5",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 33,
+            "quote": "Collect the small transfer stand."
+          }
+        ],
+        "scope": [
+          "EV-95"
+        ],
+        "scopeEvidence": [
+          {
+            "documentId": "document-1",
+            "digest": "7f15b05bfb9b00bcc7e0aa48d20b6368e2d5f20ef65811c8e0a00833273fd2d5",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 50,
+            "quote": "Request EV-95 applies to the following collection."
+          }
+        ],
+        "material": [
+          {
+            "field": "location",
+            "value": null,
+            "evidence": [
+              {
+                "documentId": "document-2",
+                "digest": "55827f6766a44bdc9169e6a1ff53b15c2755b283274b2fbbc3f6bb2e7f5c7a2c",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 48,
+                "quote": "Request EV-95. Collection point: will be posted."
+              }
+            ]
+          }
+        ],
+        "status": "needs_clarification",
+        "reasons": [
+          {
+            "code": "missing_required_field",
+            "message": "Confirm the location before approving this task.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "7f15b05bfb9b00bcc7e0aa48d20b6368e2d5f20ef65811c8e0a00833273fd2d5",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 33,
+                "quote": "Collect the small transfer stand."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "7f15b05bfb9b00bcc7e0aa48d20b6368e2d5f20ef65811c8e0a00833273fd2d5",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 50,
+                "quote": "Request EV-95 applies to the following collection."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "55827f6766a44bdc9169e6a1ff53b15c2755b283274b2fbbc3f6bb2e7f5c7a2c",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 48,
+                "quote": "Request EV-95. Collection point: will be posted."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      },
+      {
+        "taskId": "590dda1a33002b9256bd",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "7f15b05bfb9b00bcc7e0aa48d20b6368e2d5f20ef65811c8e0a00833273fd2d5",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 34,
+            "quote": "Print the household movement stub."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "rejectedQwen": []
+  },
+  {
+    "id": "v3n-08",
+    "rules": [
+      {
+        "taskId": "8dc4b079226e5f9518c7",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "c214c1687c630772139dfbb8fe1304a4ca169e830a8b5dd1c4d256dd509059d3",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 103,
+            "quote": "Reference BG-19. Pick up the padded transfer sling from Copper Window only if authorization is granted."
+          }
+        ],
+        "scope": [
+          "BG-19"
+        ],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "location",
+            "value": "Copper Window",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "c214c1687c630772139dfbb8fe1304a4ca169e830a8b5dd1c4d256dd509059d3",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 103,
+                "quote": "Reference BG-19. Pick up the padded transfer sling from Copper Window only if authorization is granted."
+              }
+            ]
+          }
+        ],
+        "status": "ready_for_review",
+        "reasons": [
+          {
+            "code": "confirmed_prerequisite",
+            "message": "The source records completion for the scoped prerequisite.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "c214c1687c630772139dfbb8fe1304a4ca169e830a8b5dd1c4d256dd509059d3",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 103,
+                "quote": "Reference BG-19. Pick up the padded transfer sling from Copper Window only if authorization is granted."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "96a6623c758f9b1295f7f0dd33fdc27c4a8b98c6b26fda60c54785f90f67f670",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 30,
+                "quote": "Authorization status: granted."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "96a6623c758f9b1295f7f0dd33fdc27c4a8b98c6b26fda60c54785f90f67f670",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 13,
+                "quote": "Record BG-19."
+              }
+            ]
+          }
+        ],
+        "satisfied": [
+          {
+            "documentId": "document-1",
+            "digest": "c214c1687c630772139dfbb8fe1304a4ca169e830a8b5dd1c4d256dd509059d3",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 103,
+            "quote": "Reference BG-19. Pick up the padded transfer sling from Copper Window only if authorization is granted."
+          },
+          {
+            "documentId": "document-2",
+            "digest": "96a6623c758f9b1295f7f0dd33fdc27c4a8b98c6b26fda60c54785f90f67f670",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 30,
+            "quote": "Authorization status: granted."
+          },
+          {
+            "documentId": "document-2",
+            "digest": "96a6623c758f9b1295f7f0dd33fdc27c4a8b98c6b26fda60c54785f90f67f670",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 13,
+            "quote": "Record BG-19."
+          }
+        ]
+      },
+      {
+        "taskId": "f7cf1a152e00e15d5fea",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "c214c1687c630772139dfbb8fe1304a4ca169e830a8b5dd1c4d256dd509059d3",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 86,
+            "quote": "Reference BG-21. Retrieve the reacher from Onyx Cage only if authorization is granted."
+          }
+        ],
+        "scope": [
+          "BG-21"
+        ],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "location",
+            "value": "Onyx Cage",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "c214c1687c630772139dfbb8fe1304a4ca169e830a8b5dd1c4d256dd509059d3",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 86,
+                "quote": "Reference BG-21. Retrieve the reacher from Onyx Cage only if authorization is granted."
+              }
+            ]
+          }
+        ],
+        "status": "needs_clarification",
+        "reasons": [
+          {
+            "code": "pending_prerequisite",
+            "message": "Confirm whether the source prerequisite applies.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "c214c1687c630772139dfbb8fe1304a4ca169e830a8b5dd1c4d256dd509059d3",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 86,
+                "quote": "Reference BG-21. Retrieve the reacher from Onyx Cage only if authorization is granted."
+              }
+            ]
+          },
+          {
+            "code": "pending_prerequisite",
+            "message": "Confirm whether the authorization has been completed before approving this task.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "c214c1687c630772139dfbb8fe1304a4ca169e830a8b5dd1c4d256dd509059d3",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 86,
+                "quote": "Reference BG-21. Retrieve the reacher from Onyx Cage only if authorization is granted."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "96a6623c758f9b1295f7f0dd33fdc27c4a8b98c6b26fda60c54785f90f67f670",
+                "page": 1,
+                "line": 6,
+                "start": 0,
+                "end": 30,
+                "quote": "Authorization status: pending."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "96a6623c758f9b1295f7f0dd33fdc27c4a8b98c6b26fda60c54785f90f67f670",
+                "page": 1,
+                "line": 5,
+                "start": 0,
+                "end": 13,
+                "quote": "Record BG-21."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      }
+    ],
+    "hybrid": [
+      {
+        "taskId": "8dc4b079226e5f9518c7",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "c214c1687c630772139dfbb8fe1304a4ca169e830a8b5dd1c4d256dd509059d3",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 103,
+            "quote": "Reference BG-19. Pick up the padded transfer sling from Copper Window only if authorization is granted."
+          }
+        ],
+        "scope": [
+          "BG-19"
+        ],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "location",
+            "value": "Copper Window",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "c214c1687c630772139dfbb8fe1304a4ca169e830a8b5dd1c4d256dd509059d3",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 103,
+                "quote": "Reference BG-19. Pick up the padded transfer sling from Copper Window only if authorization is granted."
+              }
+            ]
+          }
+        ],
+        "status": "ready_for_review",
+        "reasons": [
+          {
+            "code": "confirmed_prerequisite",
+            "message": "The source records completion for the scoped prerequisite.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "c214c1687c630772139dfbb8fe1304a4ca169e830a8b5dd1c4d256dd509059d3",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 103,
+                "quote": "Reference BG-19. Pick up the padded transfer sling from Copper Window only if authorization is granted."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "96a6623c758f9b1295f7f0dd33fdc27c4a8b98c6b26fda60c54785f90f67f670",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 30,
+                "quote": "Authorization status: granted."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "96a6623c758f9b1295f7f0dd33fdc27c4a8b98c6b26fda60c54785f90f67f670",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 13,
+                "quote": "Record BG-19."
+              }
+            ]
+          }
+        ],
+        "satisfied": [
+          {
+            "documentId": "document-1",
+            "digest": "c214c1687c630772139dfbb8fe1304a4ca169e830a8b5dd1c4d256dd509059d3",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 103,
+            "quote": "Reference BG-19. Pick up the padded transfer sling from Copper Window only if authorization is granted."
+          },
+          {
+            "documentId": "document-2",
+            "digest": "96a6623c758f9b1295f7f0dd33fdc27c4a8b98c6b26fda60c54785f90f67f670",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 30,
+            "quote": "Authorization status: granted."
+          },
+          {
+            "documentId": "document-2",
+            "digest": "96a6623c758f9b1295f7f0dd33fdc27c4a8b98c6b26fda60c54785f90f67f670",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 13,
+            "quote": "Record BG-19."
+          }
+        ]
+      },
+      {
+        "taskId": "f7cf1a152e00e15d5fea",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "c214c1687c630772139dfbb8fe1304a4ca169e830a8b5dd1c4d256dd509059d3",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 86,
+            "quote": "Reference BG-21. Retrieve the reacher from Onyx Cage only if authorization is granted."
+          }
+        ],
+        "scope": [
+          "BG-21"
+        ],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "location",
+            "value": "Onyx Cage",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "c214c1687c630772139dfbb8fe1304a4ca169e830a8b5dd1c4d256dd509059d3",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 86,
+                "quote": "Reference BG-21. Retrieve the reacher from Onyx Cage only if authorization is granted."
+              }
+            ]
+          }
+        ],
+        "status": "needs_clarification",
+        "reasons": [
+          {
+            "code": "pending_prerequisite",
+            "message": "Confirm whether the source prerequisite applies.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "c214c1687c630772139dfbb8fe1304a4ca169e830a8b5dd1c4d256dd509059d3",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 86,
+                "quote": "Reference BG-21. Retrieve the reacher from Onyx Cage only if authorization is granted."
+              }
+            ]
+          },
+          {
+            "code": "pending_prerequisite",
+            "message": "Confirm whether the authorization has been completed before approving this task.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "c214c1687c630772139dfbb8fe1304a4ca169e830a8b5dd1c4d256dd509059d3",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 86,
+                "quote": "Reference BG-21. Retrieve the reacher from Onyx Cage only if authorization is granted."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "96a6623c758f9b1295f7f0dd33fdc27c4a8b98c6b26fda60c54785f90f67f670",
+                "page": 1,
+                "line": 6,
+                "start": 0,
+                "end": 30,
+                "quote": "Authorization status: pending."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "96a6623c758f9b1295f7f0dd33fdc27c4a8b98c6b26fda60c54785f90f67f670",
+                "page": 1,
+                "line": 5,
+                "start": 0,
+                "end": 13,
+                "quote": "Record BG-21."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      }
+    ],
+    "rejectedQwen": []
+  },
+  {
+    "id": "v3n-09",
+    "rules": [
+      {
+        "taskId": "2dc56ab8ab02a5633437",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "51744406754cda34384360bdf501844428fca6f6433c63383a241e60ceeb3f76",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 96,
+            "quote": "Reference YR-60. Bring the community pass only if clearance is signed and approval is confirmed."
+          }
+        ],
+        "scope": [
+          "YR-60"
+        ],
+        "scopeEvidence": [],
+        "material": [],
+        "status": "needs_clarification",
+        "reasons": [
+          {
+            "code": "pending_prerequisite",
+            "message": "Confirm whether the source prerequisite applies.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "51744406754cda34384360bdf501844428fca6f6433c63383a241e60ceeb3f76",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 96,
+                "quote": "Reference YR-60. Bring the community pass only if clearance is signed and approval is confirmed."
+              }
+            ]
+          },
+          {
+            "code": "pending_prerequisite",
+            "message": "Confirm whether the clearance has been completed before approving this task.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "51744406754cda34384360bdf501844428fca6f6433c63383a241e60ceeb3f76",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 96,
+                "quote": "Reference YR-60. Bring the community pass only if clearance is signed and approval is confirmed."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "3223cc78080abc4bc0e714bf8217f5c7997239b9ec9831bf54e29b8ae1b36b85",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 25,
+                "quote": "Clearance status: signed."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "3223cc78080abc4bc0e714bf8217f5c7997239b9ec9831bf54e29b8ae1b36b85",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 13,
+                "quote": "Record YR-60."
+              }
+            ]
+          },
+          {
+            "code": "pending_prerequisite",
+            "message": "Confirm whether the approval has been completed before approving this task.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "51744406754cda34384360bdf501844428fca6f6433c63383a241e60ceeb3f76",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 96,
+                "quote": "Reference YR-60. Bring the community pass only if clearance is signed and approval is confirmed."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "3223cc78080abc4bc0e714bf8217f5c7997239b9ec9831bf54e29b8ae1b36b85",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 30,
+                "quote": "Approval is still outstanding."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "3223cc78080abc4bc0e714bf8217f5c7997239b9ec9831bf54e29b8ae1b36b85",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 13,
+                "quote": "Record YR-60."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      }
+    ],
+    "hybrid": [
+      {
+        "taskId": "2dc56ab8ab02a5633437",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "51744406754cda34384360bdf501844428fca6f6433c63383a241e60ceeb3f76",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 96,
+            "quote": "Reference YR-60. Bring the community pass only if clearance is signed and approval is confirmed."
+          }
+        ],
+        "scope": [
+          "YR-60"
+        ],
+        "scopeEvidence": [],
+        "material": [],
+        "status": "needs_clarification",
+        "reasons": [
+          {
+            "code": "pending_prerequisite",
+            "message": "Confirm whether the source prerequisite applies.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "51744406754cda34384360bdf501844428fca6f6433c63383a241e60ceeb3f76",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 96,
+                "quote": "Reference YR-60. Bring the community pass only if clearance is signed and approval is confirmed."
+              }
+            ]
+          },
+          {
+            "code": "pending_prerequisite",
+            "message": "Confirm whether the clearance has been completed before approving this task.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "51744406754cda34384360bdf501844428fca6f6433c63383a241e60ceeb3f76",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 96,
+                "quote": "Reference YR-60. Bring the community pass only if clearance is signed and approval is confirmed."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "3223cc78080abc4bc0e714bf8217f5c7997239b9ec9831bf54e29b8ae1b36b85",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 25,
+                "quote": "Clearance status: signed."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "3223cc78080abc4bc0e714bf8217f5c7997239b9ec9831bf54e29b8ae1b36b85",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 13,
+                "quote": "Record YR-60."
+              }
+            ]
+          },
+          {
+            "code": "pending_prerequisite",
+            "message": "Confirm whether the approval has been completed before approving this task.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "51744406754cda34384360bdf501844428fca6f6433c63383a241e60ceeb3f76",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 96,
+                "quote": "Reference YR-60. Bring the community pass only if clearance is signed and approval is confirmed."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "3223cc78080abc4bc0e714bf8217f5c7997239b9ec9831bf54e29b8ae1b36b85",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 30,
+                "quote": "Approval is still outstanding."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "3223cc78080abc4bc0e714bf8217f5c7997239b9ec9831bf54e29b8ae1b36b85",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 13,
+                "quote": "Record YR-60."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      }
+    ],
+    "rejectedQwen": [
+      {
+        "candidateIndex": 1,
+        "code": "insufficient_source_grounding",
+        "evidence": [
+          {
+            "documentId": "document-1",
+            "digest": "51744406754cda34384360bdf501844428fca6f6433c63383a241e60ceeb3f76",
+            "page": 1,
+            "line": 2,
+            "start": 17,
+            "end": 96,
+            "quote": "Bring the community pass only if clearance is signed and approval is confirmed."
+          }
+        ]
+      },
+      {
+        "candidateIndex": 2,
+        "code": "unsupported_action",
+        "evidence": [
+          {
+            "documentId": "document-1",
+            "digest": "51744406754cda34384360bdf501844428fca6f6433c63383a241e60ceeb3f76",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 29,
+            "quote": "Print the outer travel label."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v3n-10",
+    "rules": [
+      {
+        "taskId": "0527f5fb23fadcfaf050",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "8bacd278ab2c27b16014d1d54c4ca61b85135aa6a2d2fe24644bb8fd204bfcf0",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 101,
+            "quote": "Reference DT-88. Return the signed transport affidavit to Alder Intake after the release is received."
+          }
+        ],
+        "scope": [
+          "DT-88"
+        ],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "location",
+            "value": "Alder Intake",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "8bacd278ab2c27b16014d1d54c4ca61b85135aa6a2d2fe24644bb8fd204bfcf0",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 101,
+                "quote": "Reference DT-88. Return the signed transport affidavit to Alder Intake after the release is received."
+              }
+            ]
+          }
+        ],
+        "status": "ready_for_review",
+        "reasons": [
+          {
+            "code": "confirmed_prerequisite",
+            "message": "The source records completion for the scoped prerequisite.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "8bacd278ab2c27b16014d1d54c4ca61b85135aa6a2d2fe24644bb8fd204bfcf0",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 101,
+                "quote": "Reference DT-88. Return the signed transport affidavit to Alder Intake after the release is received."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "092ffe69dd17e38f6132179ceebeac166baad30a59a327daba3ed14e87912e1f",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 39,
+                "quote": "Record DT-88. Release status: received."
+              }
+            ]
+          }
+        ],
+        "satisfied": [
+          {
+            "documentId": "document-1",
+            "digest": "8bacd278ab2c27b16014d1d54c4ca61b85135aa6a2d2fe24644bb8fd204bfcf0",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 101,
+            "quote": "Reference DT-88. Return the signed transport affidavit to Alder Intake after the release is received."
+          },
+          {
+            "documentId": "document-2",
+            "digest": "092ffe69dd17e38f6132179ceebeac166baad30a59a327daba3ed14e87912e1f",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 39,
+            "quote": "Record DT-88. Release status: received."
+          }
+        ]
+      }
+    ],
+    "hybrid": [
+      {
+        "taskId": "0527f5fb23fadcfaf050",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "8bacd278ab2c27b16014d1d54c4ca61b85135aa6a2d2fe24644bb8fd204bfcf0",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 101,
+            "quote": "Reference DT-88. Return the signed transport affidavit to Alder Intake after the release is received."
+          }
+        ],
+        "scope": [
+          "DT-88"
+        ],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "location",
+            "value": "Alder Intake",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "8bacd278ab2c27b16014d1d54c4ca61b85135aa6a2d2fe24644bb8fd204bfcf0",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 101,
+                "quote": "Reference DT-88. Return the signed transport affidavit to Alder Intake after the release is received."
+              }
+            ]
+          }
+        ],
+        "status": "ready_for_review",
+        "reasons": [
+          {
+            "code": "confirmed_prerequisite",
+            "message": "The source records completion for the scoped prerequisite.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "8bacd278ab2c27b16014d1d54c4ca61b85135aa6a2d2fe24644bb8fd204bfcf0",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 101,
+                "quote": "Reference DT-88. Return the signed transport affidavit to Alder Intake after the release is received."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "092ffe69dd17e38f6132179ceebeac166baad30a59a327daba3ed14e87912e1f",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 39,
+                "quote": "Record DT-88. Release status: received."
+              }
+            ]
+          }
+        ],
+        "satisfied": [
+          {
+            "documentId": "document-1",
+            "digest": "8bacd278ab2c27b16014d1d54c4ca61b85135aa6a2d2fe24644bb8fd204bfcf0",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 101,
+            "quote": "Reference DT-88. Return the signed transport affidavit to Alder Intake after the release is received."
+          },
+          {
+            "documentId": "document-2",
+            "digest": "092ffe69dd17e38f6132179ceebeac166baad30a59a327daba3ed14e87912e1f",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 39,
+            "quote": "Record DT-88. Release status: received."
+          }
+        ]
+      }
+    ],
+    "rejectedQwen": []
+  },
+  {
+    "id": "v3n-11",
+    "rules": [
+      {
+        "taskId": "18671d6898fb44f14120",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "503df0ebb1208bc389f70ea39fbd00f053dc7f9e4e82b28223adb64455571e66",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 69,
+            "quote": "Visit CJ-59. Attend the Mariner Hall appointment on November 4, 2027."
+          }
+        ],
+        "scope": [
+          "CJ-59"
+        ],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "date",
+            "value": "2027-11-04",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "503df0ebb1208bc389f70ea39fbd00f053dc7f9e4e82b28223adb64455571e66",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 69,
+                "quote": "Visit CJ-59. Attend the Mariner Hall appointment on November 4, 2027."
+              }
+            ]
+          },
+          {
+            "field": "location",
+            "value": "Silver Turnstile",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "503df0ebb1208bc389f70ea39fbd00f053dc7f9e4e82b28223adb64455571e66",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 27,
+                "quote": "Location: Silver Turnstile."
+              }
+            ]
+          },
+          {
+            "field": "time",
+            "value": "10:15",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "503df0ebb1208bc389f70ea39fbd00f053dc7f9e4e82b28223adb64455571e66",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 17,
+                "quote": "Slot time: 10:15."
+              }
+            ]
+          },
+          {
+            "field": "time",
+            "value": "10:45",
+            "evidence": [
+              {
+                "documentId": "document-2",
+                "digest": "731c003b1fbcd80bc4ac7fcf05d169451c19ec10eef8017b6e363409c6f57a39",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 35,
+                "quote": "Visit CJ-59. Reporting time: 10:45."
+              }
+            ]
+          }
+        ],
+        "status": "needs_clarification",
+        "reasons": [
+          {
+            "code": "contradictory_date_or_time",
+            "message": "Confirm which time applies. The linked sources disagree.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "503df0ebb1208bc389f70ea39fbd00f053dc7f9e4e82b28223adb64455571e66",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 69,
+                "quote": "Visit CJ-59. Attend the Mariner Hall appointment on November 4, 2027."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "503df0ebb1208bc389f70ea39fbd00f053dc7f9e4e82b28223adb64455571e66",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 17,
+                "quote": "Slot time: 10:15."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "731c003b1fbcd80bc4ac7fcf05d169451c19ec10eef8017b6e363409c6f57a39",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 35,
+                "quote": "Visit CJ-59. Reporting time: 10:45."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      },
+      {
+        "taskId": "e0f080353294040def5a",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "503df0ebb1208bc389f70ea39fbd00f053dc7f9e4e82b28223adb64455571e66",
+            "page": 1,
+            "line": 5,
+            "start": 0,
+            "end": 31,
+            "quote": "Print the paper transit permit."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "hybrid": [
+      {
+        "taskId": "18671d6898fb44f14120",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "503df0ebb1208bc389f70ea39fbd00f053dc7f9e4e82b28223adb64455571e66",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 69,
+            "quote": "Visit CJ-59. Attend the Mariner Hall appointment on November 4, 2027."
+          }
+        ],
+        "scope": [
+          "CJ-59"
+        ],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "date",
+            "value": "2027-11-04",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "503df0ebb1208bc389f70ea39fbd00f053dc7f9e4e82b28223adb64455571e66",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 69,
+                "quote": "Visit CJ-59. Attend the Mariner Hall appointment on November 4, 2027."
+              }
+            ]
+          },
+          {
+            "field": "location",
+            "value": "Silver Turnstile",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "503df0ebb1208bc389f70ea39fbd00f053dc7f9e4e82b28223adb64455571e66",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 27,
+                "quote": "Location: Silver Turnstile."
+              }
+            ]
+          },
+          {
+            "field": "time",
+            "value": "10:15",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "503df0ebb1208bc389f70ea39fbd00f053dc7f9e4e82b28223adb64455571e66",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 17,
+                "quote": "Slot time: 10:15."
+              }
+            ]
+          },
+          {
+            "field": "time",
+            "value": "10:45",
+            "evidence": [
+              {
+                "documentId": "document-2",
+                "digest": "731c003b1fbcd80bc4ac7fcf05d169451c19ec10eef8017b6e363409c6f57a39",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 35,
+                "quote": "Visit CJ-59. Reporting time: 10:45."
+              }
+            ]
+          }
+        ],
+        "status": "needs_clarification",
+        "reasons": [
+          {
+            "code": "contradictory_date_or_time",
+            "message": "Confirm which time applies. The linked sources disagree.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "503df0ebb1208bc389f70ea39fbd00f053dc7f9e4e82b28223adb64455571e66",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 69,
+                "quote": "Visit CJ-59. Attend the Mariner Hall appointment on November 4, 2027."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "503df0ebb1208bc389f70ea39fbd00f053dc7f9e4e82b28223adb64455571e66",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 17,
+                "quote": "Slot time: 10:15."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "731c003b1fbcd80bc4ac7fcf05d169451c19ec10eef8017b6e363409c6f57a39",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 35,
+                "quote": "Visit CJ-59. Reporting time: 10:45."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      },
+      {
+        "taskId": "e0f080353294040def5a",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "503df0ebb1208bc389f70ea39fbd00f053dc7f9e4e82b28223adb64455571e66",
+            "page": 1,
+            "line": 5,
+            "start": 0,
+            "end": 31,
+            "quote": "Print the paper transit permit."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "rejectedQwen": [
+      {
+        "candidateIndex": 2,
+        "code": "unsupported_action",
+        "evidence": [
+          {
+            "documentId": "document-2",
+            "digest": "731c003b1fbcd80bc4ac7fcf05d169451c19ec10eef8017b6e363409c6f57a39",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 35,
+            "quote": "Visit CJ-59. Reporting time: 10:45."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v3n-12",
+    "rules": [
+      {
+        "taskId": "62b299fb4b9d523eaa96",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "03b0886b73d54709fe2ecad8933eee442e4f9f56de19014f2d7c43c602fc883c",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 46,
+            "quote": "Visit EA-52. Attend the Alder Court follow-up."
+          }
+        ],
+        "scope": [
+          "EA-52"
+        ],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "date",
+            "value": "2027-11-06",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "03b0886b73d54709fe2ecad8933eee442e4f9f56de19014f2d7c43c602fc883c",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 23,
+                "quote": "Date: November 6, 2027."
+              }
+            ]
+          },
+          {
+            "field": "time",
+            "value": "08:25",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "03b0886b73d54709fe2ecad8933eee442e4f9f56de19014f2d7c43c602fc883c",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 22,
+                "quote": "Arrival time: 8:25 AM."
+              }
+            ]
+          },
+          {
+            "field": "location",
+            "value": "Row D",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "03b0886b73d54709fe2ecad8933eee442e4f9f56de19014f2d7c43c602fc883c",
+                "page": 1,
+                "line": 5,
+                "start": 0,
+                "end": 13,
+                "quote": "Venue: Row D."
+              }
+            ]
+          },
+          {
+            "field": "date",
+            "value": "2027-11-08",
+            "evidence": [
+              {
+                "documentId": "document-2",
+                "digest": "cb80bafa314e3355b27eee72b8e29152b5d7dc2ec00fa145a09880a6de277792",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 42,
+                "quote": "Visit EA-52. Visit date: November 8, 2027."
+              }
+            ]
+          }
+        ],
+        "status": "needs_clarification",
+        "reasons": [
+          {
+            "code": "contradictory_date_or_time",
+            "message": "Confirm the competing date values with the care team.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "03b0886b73d54709fe2ecad8933eee442e4f9f56de19014f2d7c43c602fc883c",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 46,
+                "quote": "Visit EA-52. Attend the Alder Court follow-up."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "03b0886b73d54709fe2ecad8933eee442e4f9f56de19014f2d7c43c602fc883c",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 23,
+                "quote": "Date: November 6, 2027."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "cb80bafa314e3355b27eee72b8e29152b5d7dc2ec00fa145a09880a6de277792",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 42,
+                "quote": "Visit EA-52. Visit date: November 8, 2027."
+              }
+            ]
+          },
+          {
+            "code": "contradictory_date_or_time",
+            "message": "Confirm which date applies. The linked sources disagree.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "03b0886b73d54709fe2ecad8933eee442e4f9f56de19014f2d7c43c602fc883c",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 46,
+                "quote": "Visit EA-52. Attend the Alder Court follow-up."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "03b0886b73d54709fe2ecad8933eee442e4f9f56de19014f2d7c43c602fc883c",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 23,
+                "quote": "Date: November 6, 2027."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "cb80bafa314e3355b27eee72b8e29152b5d7dc2ec00fa145a09880a6de277792",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 42,
+                "quote": "Visit EA-52. Visit date: November 8, 2027."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      }
+    ],
+    "hybrid": [
+      {
+        "taskId": "62b299fb4b9d523eaa96",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "03b0886b73d54709fe2ecad8933eee442e4f9f56de19014f2d7c43c602fc883c",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 46,
+            "quote": "Visit EA-52. Attend the Alder Court follow-up."
+          }
+        ],
+        "scope": [
+          "EA-52"
+        ],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "date",
+            "value": "2027-11-06",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "03b0886b73d54709fe2ecad8933eee442e4f9f56de19014f2d7c43c602fc883c",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 23,
+                "quote": "Date: November 6, 2027."
+              }
+            ]
+          },
+          {
+            "field": "time",
+            "value": "08:25",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "03b0886b73d54709fe2ecad8933eee442e4f9f56de19014f2d7c43c602fc883c",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 22,
+                "quote": "Arrival time: 8:25 AM."
+              }
+            ]
+          },
+          {
+            "field": "location",
+            "value": "Row D",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "03b0886b73d54709fe2ecad8933eee442e4f9f56de19014f2d7c43c602fc883c",
+                "page": 1,
+                "line": 5,
+                "start": 0,
+                "end": 13,
+                "quote": "Venue: Row D."
+              }
+            ]
+          },
+          {
+            "field": "date",
+            "value": "2027-11-08",
+            "evidence": [
+              {
+                "documentId": "document-2",
+                "digest": "cb80bafa314e3355b27eee72b8e29152b5d7dc2ec00fa145a09880a6de277792",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 42,
+                "quote": "Visit EA-52. Visit date: November 8, 2027."
+              }
+            ]
+          }
+        ],
+        "status": "needs_clarification",
+        "reasons": [
+          {
+            "code": "contradictory_date_or_time",
+            "message": "Confirm the competing date values with the care team.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "03b0886b73d54709fe2ecad8933eee442e4f9f56de19014f2d7c43c602fc883c",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 46,
+                "quote": "Visit EA-52. Attend the Alder Court follow-up."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "03b0886b73d54709fe2ecad8933eee442e4f9f56de19014f2d7c43c602fc883c",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 23,
+                "quote": "Date: November 6, 2027."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "cb80bafa314e3355b27eee72b8e29152b5d7dc2ec00fa145a09880a6de277792",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 42,
+                "quote": "Visit EA-52. Visit date: November 8, 2027."
+              }
+            ]
+          },
+          {
+            "code": "contradictory_date_or_time",
+            "message": "Confirm which date applies. The linked sources disagree.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "03b0886b73d54709fe2ecad8933eee442e4f9f56de19014f2d7c43c602fc883c",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 46,
+                "quote": "Visit EA-52. Attend the Alder Court follow-up."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "03b0886b73d54709fe2ecad8933eee442e4f9f56de19014f2d7c43c602fc883c",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 23,
+                "quote": "Date: November 6, 2027."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "cb80bafa314e3355b27eee72b8e29152b5d7dc2ec00fa145a09880a6de277792",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 42,
+                "quote": "Visit EA-52. Visit date: November 8, 2027."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      }
+    ],
+    "rejectedQwen": [
+      {
+        "candidateIndex": 1,
+        "code": "unsupported_action",
+        "evidence": [
+          {
+            "documentId": "document-2",
+            "digest": "cb80bafa314e3355b27eee72b8e29152b5d7dc2ec00fa145a09880a6de277792",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 42,
+            "quote": "Visit EA-52. Visit date: November 8, 2027."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v3n-13",
+    "rules": [
+      {
+        "taskId": "fb7537d256324747f30f",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "6d88e879990c74f49cc40ca633103749ab8fee1cc253027becc25f1c20d1a328",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 34,
+            "quote": "Deliver the signed support letter."
+          }
+        ],
+        "scope": [
+          "TS-24"
+        ],
+        "scopeEvidence": [
+          {
+            "documentId": "document-1",
+            "digest": "6d88e879990c74f49cc40ca633103749ab8fee1cc253027becc25f1c20d1a328",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 16,
+            "quote": "Reference TS-24."
+          }
+        ],
+        "material": [
+          {
+            "field": "location",
+            "value": "Oak Passage",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "6d88e879990c74f49cc40ca633103749ab8fee1cc253027becc25f1c20d1a328",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 23,
+                "quote": "Recipient: Oak Passage."
+              }
+            ]
+          },
+          {
+            "field": "location",
+            "value": "Copper Hall",
+            "evidence": [
+              {
+                "documentId": "document-2",
+                "digest": "e5c2bb352c55c079fcb87e69ed3755c458157307625919d809b9b15c40fedaf8",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 51,
+                "quote": "Reference TS-24. Delivery destination: Copper Hall."
+              }
+            ]
+          }
+        ],
+        "status": "needs_clarification",
+        "reasons": [
+          {
+            "code": "conflicting_destinations",
+            "message": "Confirm which destination applies. The linked sources disagree.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "6d88e879990c74f49cc40ca633103749ab8fee1cc253027becc25f1c20d1a328",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 34,
+                "quote": "Deliver the signed support letter."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "6d88e879990c74f49cc40ca633103749ab8fee1cc253027becc25f1c20d1a328",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 16,
+                "quote": "Reference TS-24."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "6d88e879990c74f49cc40ca633103749ab8fee1cc253027becc25f1c20d1a328",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 23,
+                "quote": "Recipient: Oak Passage."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "e5c2bb352c55c079fcb87e69ed3755c458157307625919d809b9b15c40fedaf8",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 51,
+                "quote": "Reference TS-24. Delivery destination: Copper Hall."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      },
+      {
+        "taskId": "bf2154d193a2ec96d0aa",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "6d88e879990c74f49cc40ca633103749ab8fee1cc253027becc25f1c20d1a328",
+            "page": 1,
+            "line": 5,
+            "start": 0,
+            "end": 22,
+            "quote": "Bring the marked copy."
+          }
+        ],
+        "scope": [
+          "TS-24"
+        ],
+        "scopeEvidence": [
+          {
+            "documentId": "document-1",
+            "digest": "6d88e879990c74f49cc40ca633103749ab8fee1cc253027becc25f1c20d1a328",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 16,
+            "quote": "Reference TS-24."
+          }
+        ],
+        "material": [
+          {
+            "field": "location",
+            "value": "Oak Passage",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "6d88e879990c74f49cc40ca633103749ab8fee1cc253027becc25f1c20d1a328",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 23,
+                "quote": "Recipient: Oak Passage."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "6d88e879990c74f49cc40ca633103749ab8fee1cc253027becc25f1c20d1a328",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 16,
+                "quote": "Reference TS-24."
+              }
+            ]
+          },
+          {
+            "field": "location",
+            "value": "Copper Hall",
+            "evidence": [
+              {
+                "documentId": "document-2",
+                "digest": "e5c2bb352c55c079fcb87e69ed3755c458157307625919d809b9b15c40fedaf8",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 51,
+                "quote": "Reference TS-24. Delivery destination: Copper Hall."
+              }
+            ]
+          }
+        ],
+        "status": "needs_clarification",
+        "reasons": [
+          {
+            "code": "conflicting_destinations",
+            "message": "Confirm which destination applies. The linked sources disagree.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "6d88e879990c74f49cc40ca633103749ab8fee1cc253027becc25f1c20d1a328",
+                "page": 1,
+                "line": 5,
+                "start": 0,
+                "end": 22,
+                "quote": "Bring the marked copy."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "6d88e879990c74f49cc40ca633103749ab8fee1cc253027becc25f1c20d1a328",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 16,
+                "quote": "Reference TS-24."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "6d88e879990c74f49cc40ca633103749ab8fee1cc253027becc25f1c20d1a328",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 23,
+                "quote": "Recipient: Oak Passage."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "e5c2bb352c55c079fcb87e69ed3755c458157307625919d809b9b15c40fedaf8",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 51,
+                "quote": "Reference TS-24. Delivery destination: Copper Hall."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      }
+    ],
+    "hybrid": [
+      {
+        "taskId": "fb7537d256324747f30f",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "6d88e879990c74f49cc40ca633103749ab8fee1cc253027becc25f1c20d1a328",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 34,
+            "quote": "Deliver the signed support letter."
+          }
+        ],
+        "scope": [
+          "TS-24"
+        ],
+        "scopeEvidence": [
+          {
+            "documentId": "document-1",
+            "digest": "6d88e879990c74f49cc40ca633103749ab8fee1cc253027becc25f1c20d1a328",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 16,
+            "quote": "Reference TS-24."
+          }
+        ],
+        "material": [
+          {
+            "field": "location",
+            "value": "Oak Passage",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "6d88e879990c74f49cc40ca633103749ab8fee1cc253027becc25f1c20d1a328",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 23,
+                "quote": "Recipient: Oak Passage."
+              }
+            ]
+          },
+          {
+            "field": "location",
+            "value": "Copper Hall",
+            "evidence": [
+              {
+                "documentId": "document-2",
+                "digest": "e5c2bb352c55c079fcb87e69ed3755c458157307625919d809b9b15c40fedaf8",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 51,
+                "quote": "Reference TS-24. Delivery destination: Copper Hall."
+              }
+            ]
+          }
+        ],
+        "status": "needs_clarification",
+        "reasons": [
+          {
+            "code": "conflicting_destinations",
+            "message": "Confirm which destination applies. The linked sources disagree.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "6d88e879990c74f49cc40ca633103749ab8fee1cc253027becc25f1c20d1a328",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 34,
+                "quote": "Deliver the signed support letter."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "6d88e879990c74f49cc40ca633103749ab8fee1cc253027becc25f1c20d1a328",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 16,
+                "quote": "Reference TS-24."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "6d88e879990c74f49cc40ca633103749ab8fee1cc253027becc25f1c20d1a328",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 23,
+                "quote": "Recipient: Oak Passage."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "e5c2bb352c55c079fcb87e69ed3755c458157307625919d809b9b15c40fedaf8",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 51,
+                "quote": "Reference TS-24. Delivery destination: Copper Hall."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      },
+      {
+        "taskId": "bf2154d193a2ec96d0aa",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "6d88e879990c74f49cc40ca633103749ab8fee1cc253027becc25f1c20d1a328",
+            "page": 1,
+            "line": 5,
+            "start": 0,
+            "end": 22,
+            "quote": "Bring the marked copy."
+          }
+        ],
+        "scope": [
+          "TS-24"
+        ],
+        "scopeEvidence": [
+          {
+            "documentId": "document-1",
+            "digest": "6d88e879990c74f49cc40ca633103749ab8fee1cc253027becc25f1c20d1a328",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 16,
+            "quote": "Reference TS-24."
+          }
+        ],
+        "material": [
+          {
+            "field": "location",
+            "value": "Oak Passage",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "6d88e879990c74f49cc40ca633103749ab8fee1cc253027becc25f1c20d1a328",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 23,
+                "quote": "Recipient: Oak Passage."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "6d88e879990c74f49cc40ca633103749ab8fee1cc253027becc25f1c20d1a328",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 16,
+                "quote": "Reference TS-24."
+              }
+            ]
+          },
+          {
+            "field": "location",
+            "value": "Copper Hall",
+            "evidence": [
+              {
+                "documentId": "document-2",
+                "digest": "e5c2bb352c55c079fcb87e69ed3755c458157307625919d809b9b15c40fedaf8",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 51,
+                "quote": "Reference TS-24. Delivery destination: Copper Hall."
+              }
+            ]
+          }
+        ],
+        "status": "needs_clarification",
+        "reasons": [
+          {
+            "code": "conflicting_destinations",
+            "message": "Confirm which destination applies. The linked sources disagree.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "6d88e879990c74f49cc40ca633103749ab8fee1cc253027becc25f1c20d1a328",
+                "page": 1,
+                "line": 5,
+                "start": 0,
+                "end": 22,
+                "quote": "Bring the marked copy."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "6d88e879990c74f49cc40ca633103749ab8fee1cc253027becc25f1c20d1a328",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 16,
+                "quote": "Reference TS-24."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "6d88e879990c74f49cc40ca633103749ab8fee1cc253027becc25f1c20d1a328",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 23,
+                "quote": "Recipient: Oak Passage."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "e5c2bb352c55c079fcb87e69ed3755c458157307625919d809b9b15c40fedaf8",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 51,
+                "quote": "Reference TS-24. Delivery destination: Copper Hall."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      }
+    ],
+    "rejectedQwen": []
+  },
+  {
+    "id": "v3n-14",
+    "rules": [
+      {
+        "taskId": "730a95b39011d1c06bcc",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "6f300f9549f4bdfbf092c915552ab89349d246f6ae20149975d6e6c1e76a734e",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 45,
+            "quote": "Ring the loaner storage desk on 202-555-0191."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "phone",
+            "value": "202-555-0191",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "6f300f9549f4bdfbf092c915552ab89349d246f6ae20149975d6e6c1e76a734e",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 45,
+                "quote": "Ring the loaner storage desk on 202-555-0191."
+              }
+            ]
+          }
+        ],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "hybrid": [
+      {
+        "taskId": "730a95b39011d1c06bcc",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "6f300f9549f4bdfbf092c915552ab89349d246f6ae20149975d6e6c1e76a734e",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 45,
+            "quote": "Ring the loaner storage desk on 202-555-0191."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "phone",
+            "value": "202-555-0191",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "6f300f9549f4bdfbf092c915552ab89349d246f6ae20149975d6e6c1e76a734e",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 45,
+                "quote": "Ring the loaner storage desk on 202-555-0191."
+              }
+            ]
+          }
+        ],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "rejectedQwen": [
+      {
+        "candidateIndex": 1,
+        "code": "unsupported_action",
+        "evidence": [
+          {
+            "documentId": "document-1",
+            "digest": "6f300f9549f4bdfbf092c915552ab89349d246f6ae20149975d6e6c1e76a734e",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 70,
+            "quote": "Please make sure the signed Ridge access authorization is in your bag."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v3n-15",
+    "rules": [
+      {
+        "taskId": "478396a026fe7c99b76a",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "eb78a8d9d9b3c77546814078bc14e636b845c53c15f9a32c5f1030c92890c888",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 40,
+            "quote": "Print the operator identification sheet."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      },
+      {
+        "taskId": "e3c9391f3ac4091b5992",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "eb78a8d9d9b3c77546814078bc14e636b845c53c15f9a32c5f1030c92890c888",
+            "page": 1,
+            "line": 6,
+            "start": 0,
+            "end": 31,
+            "quote": "Print out the crossing voucher."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      },
+      {
+        "taskId": "ed49226896bea3a40357",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "eb78a8d9d9b3c77546814078bc14e636b845c53c15f9a32c5f1030c92890c888",
+            "page": 1,
+            "line": 7,
+            "start": 0,
+            "end": 55,
+            "quote": "Hand in the ferry support document to the Blue Counter."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "location",
+            "value": "the Blue Counter",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "eb78a8d9d9b3c77546814078bc14e636b845c53c15f9a32c5f1030c92890c888",
+                "page": 1,
+                "line": 7,
+                "start": 0,
+                "end": 55,
+                "quote": "Hand in the ferry support document to the Blue Counter."
+              }
+            ]
+          }
+        ],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "hybrid": [
+      {
+        "taskId": "478396a026fe7c99b76a",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "eb78a8d9d9b3c77546814078bc14e636b845c53c15f9a32c5f1030c92890c888",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 40,
+            "quote": "Print the operator identification sheet."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      },
+      {
+        "taskId": "e3c9391f3ac4091b5992",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "eb78a8d9d9b3c77546814078bc14e636b845c53c15f9a32c5f1030c92890c888",
+            "page": 1,
+            "line": 6,
+            "start": 0,
+            "end": 31,
+            "quote": "Print out the crossing voucher."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      },
+      {
+        "taskId": "ed49226896bea3a40357",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "eb78a8d9d9b3c77546814078bc14e636b845c53c15f9a32c5f1030c92890c888",
+            "page": 1,
+            "line": 7,
+            "start": 0,
+            "end": 55,
+            "quote": "Hand in the ferry support document to the Blue Counter."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "location",
+            "value": "the Blue Counter",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "eb78a8d9d9b3c77546814078bc14e636b845c53c15f9a32c5f1030c92890c888",
+                "page": 1,
+                "line": 7,
+                "start": 0,
+                "end": 55,
+                "quote": "Hand in the ferry support document to the Blue Counter."
+              }
+            ]
+          }
+        ],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "rejectedQwen": [
+      {
+        "candidateIndex": 3,
+        "code": "unsupported_action",
+        "evidence": [
+          {
+            "documentId": "document-1",
+            "digest": "eb78a8d9d9b3c77546814078bc14e636b845c53c15f9a32c5f1030c92890c888",
+            "page": 1,
+            "line": 6,
+            "start": 0,
+            "end": 31,
+            "quote": "Print out the crossing voucher."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v3n-16",
+    "rules": [
+      {
+        "taskId": "7f66ea565aaa124d310f",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "0124aa775f6ac31d6bc9374484b3fcf2f023c85fc9e5d2b6e985f52fc9b15bdc",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 83,
+            "quote": "Visit LP-21. Attend the Sand Garden appointment on November 20, 2027 at about 3 PM."
+          }
+        ],
+        "scope": [
+          "LP-21"
+        ],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "date",
+            "value": "2027-11-20",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "0124aa775f6ac31d6bc9374484b3fcf2f023c85fc9e5d2b6e985f52fc9b15bdc",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 83,
+                "quote": "Visit LP-21. Attend the Sand Garden appointment on November 20, 2027 at about 3 PM."
+              }
+            ]
+          },
+          {
+            "field": "location",
+            "value": "about 3 PM",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "0124aa775f6ac31d6bc9374484b3fcf2f023c85fc9e5d2b6e985f52fc9b15bdc",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 83,
+                "quote": "Visit LP-21. Attend the Sand Garden appointment on November 20, 2027 at about 3 PM."
+              }
+            ]
+          },
+          {
+            "field": "location",
+            "value": "Cedar Gate",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "0124aa775f6ac31d6bc9374484b3fcf2f023c85fc9e5d2b6e985f52fc9b15bdc",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 17,
+                "quote": "Site: Cedar Gate."
+              }
+            ]
+          }
+        ],
+        "status": "needs_clarification",
+        "reasons": [
+          {
+            "code": "ambiguous_material_field",
+            "message": "Confirm the source’s date constraint with the care team.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "0124aa775f6ac31d6bc9374484b3fcf2f023c85fc9e5d2b6e985f52fc9b15bdc",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 83,
+                "quote": "Visit LP-21. Attend the Sand Garden appointment on November 20, 2027 at about 3 PM."
+              }
+            ]
+          },
+          {
+            "code": "conflicting_destinations",
+            "message": "Confirm the competing location values with the care team.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "0124aa775f6ac31d6bc9374484b3fcf2f023c85fc9e5d2b6e985f52fc9b15bdc",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 83,
+                "quote": "Visit LP-21. Attend the Sand Garden appointment on November 20, 2027 at about 3 PM."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "0124aa775f6ac31d6bc9374484b3fcf2f023c85fc9e5d2b6e985f52fc9b15bdc",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 17,
+                "quote": "Site: Cedar Gate."
+              }
+            ]
+          },
+          {
+            "code": "conflicting_destinations",
+            "message": "Confirm which destination applies. The linked sources disagree.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "0124aa775f6ac31d6bc9374484b3fcf2f023c85fc9e5d2b6e985f52fc9b15bdc",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 83,
+                "quote": "Visit LP-21. Attend the Sand Garden appointment on November 20, 2027 at about 3 PM."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "0124aa775f6ac31d6bc9374484b3fcf2f023c85fc9e5d2b6e985f52fc9b15bdc",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 17,
+                "quote": "Site: Cedar Gate."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      },
+      {
+        "taskId": "885e9c2f9ce9832a00ac",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "0124aa775f6ac31d6bc9374484b3fcf2f023c85fc9e5d2b6e985f52fc9b15bdc",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 32,
+            "quote": "Bring the interim escort packet."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "hybrid": [
+      {
+        "taskId": "7f66ea565aaa124d310f",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "0124aa775f6ac31d6bc9374484b3fcf2f023c85fc9e5d2b6e985f52fc9b15bdc",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 83,
+            "quote": "Visit LP-21. Attend the Sand Garden appointment on November 20, 2027 at about 3 PM."
+          }
+        ],
+        "scope": [
+          "LP-21"
+        ],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "date",
+            "value": "2027-11-20",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "0124aa775f6ac31d6bc9374484b3fcf2f023c85fc9e5d2b6e985f52fc9b15bdc",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 83,
+                "quote": "Visit LP-21. Attend the Sand Garden appointment on November 20, 2027 at about 3 PM."
+              }
+            ]
+          },
+          {
+            "field": "location",
+            "value": "about 3 PM",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "0124aa775f6ac31d6bc9374484b3fcf2f023c85fc9e5d2b6e985f52fc9b15bdc",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 83,
+                "quote": "Visit LP-21. Attend the Sand Garden appointment on November 20, 2027 at about 3 PM."
+              }
+            ]
+          },
+          {
+            "field": "location",
+            "value": "Cedar Gate",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "0124aa775f6ac31d6bc9374484b3fcf2f023c85fc9e5d2b6e985f52fc9b15bdc",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 17,
+                "quote": "Site: Cedar Gate."
+              }
+            ]
+          }
+        ],
+        "status": "needs_clarification",
+        "reasons": [
+          {
+            "code": "ambiguous_material_field",
+            "message": "Confirm the source’s date constraint with the care team.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "0124aa775f6ac31d6bc9374484b3fcf2f023c85fc9e5d2b6e985f52fc9b15bdc",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 83,
+                "quote": "Visit LP-21. Attend the Sand Garden appointment on November 20, 2027 at about 3 PM."
+              }
+            ]
+          },
+          {
+            "code": "conflicting_destinations",
+            "message": "Confirm the competing location values with the care team.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "0124aa775f6ac31d6bc9374484b3fcf2f023c85fc9e5d2b6e985f52fc9b15bdc",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 83,
+                "quote": "Visit LP-21. Attend the Sand Garden appointment on November 20, 2027 at about 3 PM."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "0124aa775f6ac31d6bc9374484b3fcf2f023c85fc9e5d2b6e985f52fc9b15bdc",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 17,
+                "quote": "Site: Cedar Gate."
+              }
+            ]
+          },
+          {
+            "code": "conflicting_destinations",
+            "message": "Confirm which destination applies. The linked sources disagree.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "0124aa775f6ac31d6bc9374484b3fcf2f023c85fc9e5d2b6e985f52fc9b15bdc",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 83,
+                "quote": "Visit LP-21. Attend the Sand Garden appointment on November 20, 2027 at about 3 PM."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "0124aa775f6ac31d6bc9374484b3fcf2f023c85fc9e5d2b6e985f52fc9b15bdc",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 17,
+                "quote": "Site: Cedar Gate."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      },
+      {
+        "taskId": "885e9c2f9ce9832a00ac",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "0124aa775f6ac31d6bc9374484b3fcf2f023c85fc9e5d2b6e985f52fc9b15bdc",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 32,
+            "quote": "Bring the interim escort packet."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "rejectedQwen": []
+  },
+  {
+    "id": "v3n-17",
+    "rules": [
+      {
+        "taskId": "b30fe699b17d341b67f3",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "a4d7b009abad5733d0125b866161e37bcbc2733d36b4f70536a8b8c816809503",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 67,
+            "quote": "Visit HB-55. Attend the Anchor Loft follow-up on November 24, 2027."
+          }
+        ],
+        "scope": [
+          "HB-55"
+        ],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "date",
+            "value": "2027-11-24",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "a4d7b009abad5733d0125b866161e37bcbc2733d36b4f70536a8b8c816809503",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 67,
+                "quote": "Visit HB-55. Attend the Anchor Loft follow-up on November 24, 2027."
+              }
+            ]
+          },
+          {
+            "field": "location",
+            "value": "Glass Desk",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "a4d7b009abad5733d0125b866161e37bcbc2733d36b4f70536a8b8c816809503",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 17,
+                "quote": "Site: Glass Desk."
+              }
+            ]
+          },
+          {
+            "field": "time",
+            "value": "09:50",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "a4d7b009abad5733d0125b866161e37bcbc2733d36b4f70536a8b8c816809503",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 12,
+                "quote": "Time: 09:50."
+              }
+            ]
+          }
+        ],
+        "status": "needs_clarification",
+        "reasons": [
+          {
+            "code": "ambiguous_authority",
+            "message": "Confirm which source supersedes the current instruction.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "a4d7b009abad5733d0125b866161e37bcbc2733d36b4f70536a8b8c816809503",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 67,
+                "quote": "Visit HB-55. Attend the Anchor Loft follow-up on November 24, 2027."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "13ec69d4de8bd239074ab6af84e514d5fbb7f4d5c1c98c68ca11c757bc6b8c94",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 67,
+                "quote": "Visit HB-55. Correction: Site changes from Glass Desk to Brass Bay."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "13ec69d4de8bd239074ab6af84e514d5fbb7f4d5c1c98c68ca11c757bc6b8c94",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 66,
+                "quote": "Visit HB-55. Amendment: Site changes from Glass Desk to Wood Gate."
+              }
+            ]
+          },
+          {
+            "code": "ambiguous_authority",
+            "message": "Confirm which source supersedes the current instruction.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "a4d7b009abad5733d0125b866161e37bcbc2733d36b4f70536a8b8c816809503",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 67,
+                "quote": "Visit HB-55. Attend the Anchor Loft follow-up on November 24, 2027."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "13ec69d4de8bd239074ab6af84e514d5fbb7f4d5c1c98c68ca11c757bc6b8c94",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 66,
+                "quote": "Visit HB-55. Amendment: Site changes from Glass Desk to Wood Gate."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "13ec69d4de8bd239074ab6af84e514d5fbb7f4d5c1c98c68ca11c757bc6b8c94",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 67,
+                "quote": "Visit HB-55. Correction: Site changes from Glass Desk to Brass Bay."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      },
+      {
+        "taskId": "86cec56eaa21f3e67c2e",
+        "action": [
+          {
+            "documentId": "document-2",
+            "digest": "13ec69d4de8bd239074ab6af84e514d5fbb7f4d5c1c98c68ca11c757bc6b8c94",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 31,
+            "quote": "Print the portable access form."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "hybrid": [
+      {
+        "taskId": "b30fe699b17d341b67f3",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "a4d7b009abad5733d0125b866161e37bcbc2733d36b4f70536a8b8c816809503",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 67,
+            "quote": "Visit HB-55. Attend the Anchor Loft follow-up on November 24, 2027."
+          }
+        ],
+        "scope": [
+          "HB-55"
+        ],
+        "scopeEvidence": [],
+        "material": [
+          {
+            "field": "date",
+            "value": "2027-11-24",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "a4d7b009abad5733d0125b866161e37bcbc2733d36b4f70536a8b8c816809503",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 67,
+                "quote": "Visit HB-55. Attend the Anchor Loft follow-up on November 24, 2027."
+              }
+            ]
+          },
+          {
+            "field": "location",
+            "value": "Glass Desk",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "a4d7b009abad5733d0125b866161e37bcbc2733d36b4f70536a8b8c816809503",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 17,
+                "quote": "Site: Glass Desk."
+              }
+            ]
+          },
+          {
+            "field": "time",
+            "value": "09:50",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "a4d7b009abad5733d0125b866161e37bcbc2733d36b4f70536a8b8c816809503",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 12,
+                "quote": "Time: 09:50."
+              }
+            ]
+          }
+        ],
+        "status": "needs_clarification",
+        "reasons": [
+          {
+            "code": "ambiguous_authority",
+            "message": "Confirm which source supersedes the current instruction.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "a4d7b009abad5733d0125b866161e37bcbc2733d36b4f70536a8b8c816809503",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 67,
+                "quote": "Visit HB-55. Attend the Anchor Loft follow-up on November 24, 2027."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "13ec69d4de8bd239074ab6af84e514d5fbb7f4d5c1c98c68ca11c757bc6b8c94",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 67,
+                "quote": "Visit HB-55. Correction: Site changes from Glass Desk to Brass Bay."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "13ec69d4de8bd239074ab6af84e514d5fbb7f4d5c1c98c68ca11c757bc6b8c94",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 66,
+                "quote": "Visit HB-55. Amendment: Site changes from Glass Desk to Wood Gate."
+              }
+            ]
+          },
+          {
+            "code": "ambiguous_authority",
+            "message": "Confirm which source supersedes the current instruction.",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "a4d7b009abad5733d0125b866161e37bcbc2733d36b4f70536a8b8c816809503",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 67,
+                "quote": "Visit HB-55. Attend the Anchor Loft follow-up on November 24, 2027."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "13ec69d4de8bd239074ab6af84e514d5fbb7f4d5c1c98c68ca11c757bc6b8c94",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 66,
+                "quote": "Visit HB-55. Amendment: Site changes from Glass Desk to Wood Gate."
+              },
+              {
+                "documentId": "document-2",
+                "digest": "13ec69d4de8bd239074ab6af84e514d5fbb7f4d5c1c98c68ca11c757bc6b8c94",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 67,
+                "quote": "Visit HB-55. Correction: Site changes from Glass Desk to Brass Bay."
+              }
+            ]
+          }
+        ],
+        "satisfied": []
+      },
+      {
+        "taskId": "86cec56eaa21f3e67c2e",
+        "action": [
+          {
+            "documentId": "document-2",
+            "digest": "13ec69d4de8bd239074ab6af84e514d5fbb7f4d5c1c98c68ca11c757bc6b8c94",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 31,
+            "quote": "Print the portable access form."
+          }
+        ],
+        "scope": [],
+        "scopeEvidence": [],
+        "material": [],
+        "status": "ready_for_review",
+        "reasons": [],
+        "satisfied": []
+      }
+    ],
+    "rejectedQwen": [
+      {
+        "candidateIndex": 2,
+        "code": "unsupported_action",
+        "evidence": [
+          {
+            "documentId": "document-2",
+            "digest": "13ec69d4de8bd239074ab6af84e514d5fbb7f4d5c1c98c68ca11c757bc6b8c94",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 67,
+            "quote": "Visit HB-55. Correction: Site changes from Glass Desk to Brass Bay."
+          }
+        ]
+      },
+      {
+        "candidateIndex": 3,
+        "code": "unsupported_action",
+        "evidence": [
+          {
+            "documentId": "document-2",
+            "digest": "13ec69d4de8bd239074ab6af84e514d5fbb7f4d5c1c98c68ca11c757bc6b8c94",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 66,
+            "quote": "Visit HB-55. Amendment: Site changes from Glass Desk to Wood Gate."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v3n-18",
+    "rules": [],
+    "hybrid": [],
+    "rejectedQwen": []
+  }
+]

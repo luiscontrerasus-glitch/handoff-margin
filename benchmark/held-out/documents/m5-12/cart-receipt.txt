@@ -1,0 +1,4 @@
+CART PICKUP RECEIPT
+Pick up the folding cart.
+No pickup point has been assigned.
+Receipt-only copy.

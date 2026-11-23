@@ -1,0 +1,73 @@
+{
+  "id": "dev-draft-001",
+  "split": "development",
+  "annotationStatus": "draft",
+  "documents": [
+    {
+      "id": "discharge",
+      "title": "Synthetic discharge logistics sheet",
+      "blocks": [
+        {"id": "appointment", "page": 1, "text": "Visit N-17. Attend your North Clinic follow-up on November 27, 2026."},
+        {"id": "paperwork", "page": 1, "text": "Print a copy of the visit summary for your records."},
+        {"id": "equipment", "page": 1, "text": "Call the equipment desk using the number in the contact box to arrange pickup."},
+        {"id": "contact", "page": 1, "text": "Equipment desk phone:"}
+      ]
+    },
+    {
+      "id": "clinic-note",
+      "title": "Synthetic clinic scheduling note",
+      "blocks": [
+        {"id": "appointment", "page": 1, "text": "Visit N-17. Attend your North Clinic follow-up on November 29, 2026."}
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "follow-up-n-17",
+      "category": "follow_up",
+      "expectedState": "requires_clarification",
+      "evidence": [
+        {"documentId": "discharge", "page": 1, "blockId": "appointment", "start": 12, "end": 46, "quote": "Attend your North Clinic follow-up"}
+      ]
+    },
+    {
+      "id": "print-visit-summary",
+      "category": "paperwork",
+      "expectedState": "ready",
+      "evidence": [
+        {"documentId": "discharge", "page": 1, "blockId": "paperwork", "start": 0, "end": 33, "quote": "Print a copy of the visit summary"}
+      ]
+    },
+    {
+      "id": "arrange-equipment-pickup",
+      "category": "equipment_logistics",
+      "expectedState": "requires_clarification",
+      "evidence": [
+        {"documentId": "discharge", "page": 1, "blockId": "equipment", "start": 0, "end": 78, "quote": "Call the equipment desk using the number in the contact box to arrange pickup."}
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "conflicting-appointment-date",
+      "type": "contradiction",
+      "taskId": "follow-up-n-17",
+      "field": "date",
+      "evidence": [
+        {"documentId": "discharge", "page": 1, "blockId": "appointment", "start": 50, "end": 67, "quote": "November 27, 2026"},
+        {"documentId": "clinic-note", "page": 1, "blockId": "appointment", "start": 50, "end": 67, "quote": "November 29, 2026"}
+      ]
+    },
+    {
+      "id": "missing-equipment-phone",
+      "type": "missing_referenced_detail",
+      "taskId": "arrange-equipment-pickup",
+      "field": "phone",
+      "searchedScope": "Both supplied documents. The explicitly referenced equipment desk contact box is blank.",
+      "evidence": [
+        {"documentId": "discharge", "page": 1, "blockId": "equipment", "start": 0, "end": 78, "quote": "Call the equipment desk using the number in the contact box to arrange pickup."},
+        {"documentId": "discharge", "page": 1, "blockId": "contact", "start": 0, "end": 21, "quote": "Equipment desk phone:"}
+      ]
+    }
+  ]
+}

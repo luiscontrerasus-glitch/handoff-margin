@@ -1,0 +1,22 @@
+[
+  {
+    "packetId": "stress-wrapped-verb",
+    "candidateIndex": 1,
+    "method": "unique_adjacent_full_line",
+    "attemptedQuote": "print the loan receipt.",
+    "declared": {
+      "documentId": "document-1",
+      "page": 1,
+      "line": 3
+    },
+    "source": {
+      "documentId": "document-1",
+      "digest": "9f69acf2b00a7155374c0ff8100f60b0d6d402aea633f1d13308ffb5484e9562",
+      "page": 1,
+      "line": 4,
+      "start": 0,
+      "end": 23,
+      "quote": "Print the loan receipt."
+    }
+  }
+]

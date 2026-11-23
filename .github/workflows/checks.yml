@@ -1,0 +1,38 @@
+name: Repository checks
+
+on: [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: windows-2025
+    timeout-minutes: 15
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6.5.0
+        with:
+          node-version: 24.22.3
+          package-manager-cache: false
+      - run: npm ci --ignore-scripts
+      - run: npm run typecheck
+      - run: npm run check
+      - run: npm test
+      - run: npm run test:browser
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6.5.0
+        with:
+          node-version: 24.14.1
+          package-manager-cache: false
+      - run: npm run benchmark:check
+      - run: npm run benchmark:verify-development
+      - run: npm run benchmark:verify-held-out
+      - run: npm run benchmark:research-v2 -- verify benchmark/results/m55-development
+      - run: npm run benchmark:research-v2 -- verify benchmark/results/m55-new-cohort
+      - run: npm run benchmark:research-v3 -- verify benchmark/results/m56-exposed
+      - run: npm run benchmark:research-v3 -- verify benchmark/results/m56-new-cohort

@@ -1,0 +1,42 @@
+{
+  "attempt.json": {
+    "sha256": "260c23d96a3e7d2237c14a569dfdf47561fc5de669af468a3cc3aa5be0d8c35a",
+    "bytes": 287
+  },
+  "classification.json": {
+    "sha256": "d40ea7752fb26fe0b503df15b2a61780deb9f42bc3c4a14efbd9d088f8cbbd3d",
+    "bytes": 228
+  },
+  "errors.jsonl": {
+    "sha256": "17dd796a3143c7034514a1984a30ab5af6cff9e988413eba10eb8e54d2545d04",
+    "bytes": 592918
+  },
+  "field-proofs.json": {
+    "sha256": "5ac2f296b1275be079dfdc4ee78e64def0ef0f5c7cea8528e551731339511561",
+    "bytes": 33896
+  },
+  "labels.json": {
+    "sha256": "ccf72fee24402d3e25e8e628c8fa2a23ac965be078c15bc0241ddd31895e9e88",
+    "bytes": 40657
+  },
+  "metrics.json": {
+    "sha256": "226adb8d1b5b0007ded7664e2b661f78c3ad848730d170ea8f7351e7d8ed0e45",
+    "bytes": 245829
+  },
+  "predictions.json": {
+    "sha256": "743c1b82f97c14b7bf0bfbbf09f4c1900a72f74d800cbadd9c3e8af09844c198",
+    "bytes": 301001
+  },
+  "qwen-runtime.json": {
+    "sha256": "00d2ae7fc63217682888376bb601b189bdeb9b05cf60375ea3bb61c149f6a9c7",
+    "bytes": 1066
+  },
+  "qwen-traces.jsonl": {
+    "sha256": "019d89a761b90aab60edf98c16668bae52e7be1eb30e0577b915cae6ef5ad8e7",
+    "bytes": 11698
+  },
+  "runtime.json": {
+    "sha256": "78c6a06c44050721be486ab0182c2c11ac014115590f263bc69882f5bc035c1d",
+    "bytes": 6725
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "attempt": 1,
+  "startedAt": "2026-11-23T01:48:50.021Z",
+  "sourceAndLabelSeal": {
+    "seal.json": {
+      "sha256": "2924ed004dd69b5b19b76f3113ea173e91b06813399ff399665282fce7de96c9",
+      "bytes": 4393
+    }
+  },
+  "inferenceRequestsPerPacket": 1,
+  "formalScoringAttempts": 1
+}

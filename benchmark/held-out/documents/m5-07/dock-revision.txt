@@ -1,0 +1,3 @@
+DOCK COUNTER REGISTER     16:12
+Visit OAK-27. Correction: The Oak Counter follow-up is on February 5, 2027.
+This change replaces the February 3 entry.

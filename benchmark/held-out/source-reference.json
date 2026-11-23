@@ -1,0 +1,1454 @@
+[
+  {
+    "id": "m5-01",
+    "documents": [
+      {
+        "id": "document-1",
+        "digest": "2f79dc89fe383cffa55ca4e8262d33b37d1b51e4ee1796d86acc0a0273a5d93a",
+        "filename": "shuttle-card.pdf",
+        "format": "pdf",
+        "pages": 2,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "SHUTTLE WALLET CARD"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": ""
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "Keep this card with the transport envelope."
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": ""
+          },
+          {
+            "page": 1,
+            "line": 5,
+            "text": "Attend the Willow Desk follow-up on January 8, 2027."
+          },
+          {
+            "page": 1,
+            "line": 6,
+            "text": "Location: Pavilion B."
+          },
+          {
+            "page": 1,
+            "line": 7,
+            "text": "Time: 09:20."
+          },
+          {
+            "page": 2,
+            "line": 1,
+            "text": "TRAVEL NOTES"
+          },
+          {
+            "page": 2,
+            "line": 2,
+            "text": ""
+          },
+          {
+            "page": 2,
+            "line": 3,
+            "text": "The old South Gate layover was a driver-only stop."
+          },
+          {
+            "page": 2,
+            "line": 4,
+            "text": "Bring the shuttle access slip."
+          }
+        ]
+      }
+    ],
+    "parserError": null
+  },
+  {
+    "id": "m5-02",
+    "documents": [
+      {
+        "id": "document-1",
+        "digest": "48fffb1e678e5544672660b8ae8804a1e563abe69db3f19a9e2c9d159db7082d",
+        "filename": "transfer-log.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "ASSISTED TRANSPORT // OUTGOING DESK"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Portal memo for the household runner"
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": ""
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": "The ferry terminal check-in has been called off."
+          },
+          {
+            "page": 1,
+            "line": 5,
+            "text": "No action remains on the terminal checklist."
+          }
+        ]
+      }
+    ],
+    "parserError": null
+  },
+  {
+    "id": "m5-03",
+    "documents": [
+      {
+        "id": "document-1",
+        "digest": "537163701472a02f7427cd1aff75b8640e4deb13d3f45dcb58cc468bfe4c2cba",
+        "filename": "early-window.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "READBACK    | FAMILY DESK"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Entry point | Cedar Desk"
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "--------------------------------"
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": "Arrange a follow-up with Cedar Desk."
+          },
+          {
+            "page": 1,
+            "line": 5,
+            "text": "Contact: 202-555-0121."
+          },
+          {
+            "page": 1,
+            "line": 6,
+            "text": "Print the family pass."
+          },
+          {
+            "page": 1,
+            "line": 7,
+            "text": "--------------------------------"
+          },
+          {
+            "page": 1,
+            "line": 8,
+            "text": "Operations copy follows separately."
+          }
+        ]
+      }
+    ],
+    "parserError": null
+  },
+  {
+    "id": "m5-04",
+    "documents": [
+      {
+        "id": "document-1",
+        "digest": "454373055c575e378b6bf3b76cc9af3d427e178ef8e036f7c174ee97e5060e2b",
+        "filename": "reschedule-inbox.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "From: Granite Intake"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Subject: weekend switchboard"
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": ""
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": "Put a follow-up with Granite Intake on the calendar."
+          },
+          {
+            "page": 1,
+            "line": 5,
+            "text": "Reach the intake desk at 202-555-0122."
+          },
+          {
+            "page": 1,
+            "line": 6,
+            "text": "The prior window is crossed out in our binder."
+          }
+        ]
+      }
+    ],
+    "parserError": null
+  },
+  {
+    "id": "m5-05",
+    "documents": [
+      {
+        "id": "document-1",
+        "digest": "b1b94fb1bf2e2f4b09acfec40a4f4d91a50e62e1164eea8efd35159f20c0017b",
+        "filename": "badge-docket.pdf",
+        "format": "pdf",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "HOUSEHOLD ACCESS DOCKET"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": ""
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "01) Print out the temporary badge."
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": "02) Bring the badge sleeve."
+          },
+          {
+            "page": 1,
+            "line": 5,
+            "text": "Outlet routing: building use only."
+          }
+        ]
+      },
+      {
+        "id": "document-2",
+        "digest": "f8023e646ae8a9085ed59500740b38488736c788f6408d3a866f8d335a687e90",
+        "filename": "scan-memo.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "Badge desk response"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "If the badge reader is back online, email the ID consent sheet to the access desk."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "This message does not confirm that the reader is online."
+          }
+        ]
+      }
+    ],
+    "parserError": null
+  },
+  {
+    "id": "m5-06",
+    "documents": [
+      {
+        "id": "document-1",
+        "digest": "0e7eca92f93168020bf4dfc4f4d87fe22a7c1fa8654b6a9b4a8d074d379f4ffb",
+        "filename": "lobby-kiosk.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "╔═ LOBBY KIOSK COPY ═╗"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "A  ›  Get a hard copy of the lobby pass."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "B  ›  Deliver the signer receipt to the kiosk attendant."
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": "C  ›  An escort token was collected yesterday."
+          },
+          {
+            "page": 1,
+            "line": 5,
+            "text": "╚════════════════════╝"
+          }
+        ]
+      }
+    ],
+    "parserError": null
+  },
+  {
+    "id": "m5-07",
+    "documents": [
+      {
+        "id": "document-1",
+        "digest": "47aaf8cb3136dd51544e720cca29f378960989a58f1c8649b4aae0f44ea69eb3",
+        "filename": "dock-addendum.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "CHANGE SLIP // DOCK COUNTER"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Visit OAK-27. Attend the Oak Counter follow-up on February 3, 2027."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "Location: East Gallery."
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": "Print the replacement dock pass."
+          }
+        ]
+      },
+      {
+        "id": "document-2",
+        "digest": "d7708367fce3f44744f4719e3d73227b76e5c8e1372f95dafd6053e631f1b69d",
+        "filename": "dock-revision.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "DOCK COUNTER REGISTER     16:12"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Visit OAK-27. Correction: The Oak Counter follow-up is on February 5, 2027."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "This change replaces the February 3 entry."
+          }
+        ]
+      }
+    ],
+    "parserError": null
+  },
+  {
+    "id": "m5-08",
+    "documents": [
+      {
+        "id": "document-1",
+        "digest": "d56d2f36907025a4376193c6e071e4a0fa77a0dbab9781c972df6552fa7edd09",
+        "filename": "queue-book.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "FRONT-HALL QUEUE"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Visit LAKE-18. Attend the Lake Hall follow-up on February 9, 2027."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "Location: Level 2 Desk."
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": "Visit LAKE-19. Attend the Lake Hall follow-up on February 12, 2027."
+          },
+          {
+            "page": 1,
+            "line": 5,
+            "text": "Location: Gate F."
+          },
+          {
+            "page": 1,
+            "line": 6,
+            "text": "Time: 10:40."
+          }
+        ]
+      },
+      {
+        "id": "document-2",
+        "digest": "83192f3d17f9a6e68ce41f9f289fd956d4cc9bf35fa97e1214b5dc965ad1a85e",
+        "filename": "queue-update.pdf",
+        "format": "pdf",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "NOTIFY THE HOUSEHOLD"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": ""
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "Visit LAKE-18. The Lake Hall follow-up is cancelled."
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": "Print the callback slip."
+          }
+        ]
+      }
+    ],
+    "parserError": null
+  },
+  {
+    "id": "m5-09",
+    "documents": [
+      {
+        "id": "document-1",
+        "digest": "01b6c69db941419e434e0e5caf31581081c8d3ab826aa7a85e66e27a65a3690a",
+        "filename": "summer-return.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "LOAN DESK / AFTER-USE COPY"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Bring the turn-in docket."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "If the depot calls first, return the loan inventory sheet to the stock desk."
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": "The depot has not called yet."
+          }
+        ]
+      }
+    ],
+    "parserError": null
+  },
+  {
+    "id": "m5-10",
+    "documents": [
+      {
+        "id": "document-1",
+        "digest": "c37f56263dcba2c10a7189a1653072c277218ed44b77cc14d34095804f562d87",
+        "filename": "side-counter-ticket.pdf",
+        "format": "pdf",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "STOCKROOM COUNTER STUB"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": ""
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "Pick up the loaner tray."
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": "Location: Store 4."
+          },
+          {
+            "page": 1,
+            "line": 5,
+            "text": "Call the tray service line at 202-555-0131."
+          },
+          {
+            "page": 1,
+            "line": 6,
+            "text": "Counter record ends here."
+          }
+        ]
+      }
+    ],
+    "parserError": null
+  },
+  {
+    "id": "m5-11",
+    "documents": [
+      {
+        "id": "document-1",
+        "digest": "43a231d4ead93451bc7a194a8774afebc1875970fd72dfbcf075a02fcf83046d",
+        "filename": "pickup-telegram.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "TO: Household runner"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Collect the transfer cart from Bay 3."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "Our back office also printed its internal checklist."
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": "Bring the collection stub."
+          }
+        ]
+      }
+    ],
+    "parserError": null
+  },
+  {
+    "id": "m5-12",
+    "documents": [
+      {
+        "id": "document-1",
+        "digest": "528bc58398c5acad7e365ba6b094c02e9ca2e4dae1272d5dfd2ff7442118d03d",
+        "filename": "cart-receipt.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "CART PICKUP RECEIPT"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Pick up the folding cart."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "No pickup point has been assigned."
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": "Receipt-only copy."
+          }
+        ]
+      }
+    ],
+    "parserError": null
+  },
+  {
+    "id": "m5-13",
+    "documents": [
+      {
+        "id": "document-1",
+        "digest": "a9e123fbf4b3aa9393d0d81670d1c2c3e2aba46c36a5387d589c5edc5568d4d1",
+        "filename": "mail-instructions.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "CASE COMMENT / POSTED BY COUNTER STAFF"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Forward the countersigned voucher by email to Permit Dispatch."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "Keep an empty envelope for the front desk."
+          }
+        ]
+      }
+    ],
+    "parserError": null
+  },
+  {
+    "id": "m5-14",
+    "documents": [
+      {
+        "id": "document-1",
+        "digest": "bce72a1927c418bf2310d1b7b250d48418cd54def62ca1f6b004eb502e746192",
+        "filename": "missing-address.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "12:10 / desk ➜ household"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Email the escort authorization."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "Destination was left blank on the routing card."
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": "Routing card is unavailable."
+          }
+        ]
+      }
+    ],
+    "parserError": null
+  },
+  {
+    "id": "m5-15",
+    "documents": [
+      {
+        "id": "document-1",
+        "digest": "cd79d8b8564b06969b462580c4ac7b7a154b9014013a3763ca831e9069d7cfdc",
+        "filename": "hall-pass.pdf",
+        "format": "pdf",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "EVENT ACCESS RECORD"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": ""
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "Record: household copy"
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": ""
+          },
+          {
+            "page": 1,
+            "line": 5,
+            "text": "The Pine Hall follow-up is on March 4, 2027."
+          },
+          {
+            "page": 1,
+            "line": 6,
+            "text": "Please check in for that follow-up at Pine Hall West Desk."
+          },
+          {
+            "page": 1,
+            "line": 7,
+            "text": "Print the access clearance."
+          }
+        ]
+      }
+    ],
+    "parserError": null
+  },
+  {
+    "id": "m5-16",
+    "documents": [
+      {
+        "id": "document-1",
+        "digest": "409267ca466f7be047639fcce3749979b2468ea456ec7949670b18004404c12e",
+        "filename": "theater-admission.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "ADMISSION NOTES"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Visit ELM-31. Attend the Elm Lobby follow-up on March 11, 2027."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "Location: Side Office."
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": "Time: 10:30."
+          },
+          {
+            "page": 1,
+            "line": 5,
+            "text": "Visit ELM-32. Attend the Elm Lobby follow-up on March 12, 2027."
+          },
+          {
+            "page": 1,
+            "line": 6,
+            "text": "Location: Service Vestibule."
+          },
+          {
+            "page": 1,
+            "line": 7,
+            "text": "Time: 15:40."
+          }
+        ]
+      }
+    ],
+    "parserError": null
+  },
+  {
+    "id": "m5-17",
+    "documents": [
+      {
+        "id": "document-1",
+        "digest": "fc1dc48b15e121a500811bfa08aef47dbe7d47a0b88b052eaca636ccd07b7d4f",
+        "filename": "case-voice-slip.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "17:40 | EQUIPMENT DESK"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Phone the monitor service office."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "The office surname is missing and the number has not been supplied."
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": "As of this message, staff are still looking up the number."
+          }
+        ]
+      }
+    ],
+    "parserError": null
+  },
+  {
+    "id": "m5-18",
+    "documents": [
+      {
+        "id": "document-1",
+        "digest": "91fd64500493974bb8531a649d28ec9d4882ac45b6c4158c9e050a90fe2f58f2",
+        "filename": "bench-call-card.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "SERVICE CALLBACK / TO DO"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Call the rental bench line at 202-555-0142."
+          }
+        ]
+      },
+      {
+        "id": "document-2",
+        "digest": "65bd129689351d3343600dac0275c5db1e1b27ab5dea86c7c96882307841f00e",
+        "filename": "bench-call-note.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "DIRECTORY EXTRACT / FOR THE SAME CALLBACK"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Routing field  : rental bench line"
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "Published phone: 202-555-0143"
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": "Dispatch note: use this active number for the rental bench callback. Both copies are current."
+          }
+        ]
+      }
+    ],
+    "parserError": null
+  },
+  {
+    "id": "m5-19",
+    "documents": [
+      {
+        "id": "document-1",
+        "digest": "b50c1d243ca60ac358e4ce99b849a6ea1c75f29a7d1ea3c9a39fcee90b75ebf9",
+        "filename": "signature-gate.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "RETURN ROUTE"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "If the witness line is signed:"
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "    Submit the travel affidavit to the River Desk."
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": "The witness line has not yet been signed."
+          },
+          {
+            "page": 1,
+            "line": 5,
+            "text": "Bring the stamped copy."
+          }
+        ]
+      }
+    ],
+    "parserError": null
+  },
+  {
+    "id": "m5-20",
+    "documents": [
+      {
+        "id": "document-1",
+        "digest": "1be6aa70be82d33f1d666fce17f9108ec6bf0f82b3af5c200f53ba6a2ee3abf5",
+        "filename": "sealed-unlock.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "SEALED ENVELOPE BULLETIN"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": ""
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "Once the release envelope has actually arrived, take the filing receipt with you."
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": "No arrival has been confirmed."
+          },
+          {
+            "page": 1,
+            "line": 5,
+            "text": ""
+          },
+          {
+            "page": 1,
+            "line": 6,
+            "text": "Print the roster acknowledgement."
+          }
+        ]
+      }
+    ],
+    "parserError": null
+  },
+  {
+    "id": "m5-21",
+    "documents": [
+      {
+        "id": "document-1",
+        "digest": "f26fecb0e8f539f021f7490d3d6b4fd7d19f8fa5c3037591826b03634c8bad28",
+        "filename": "screening-pass.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "COUNTER ACCESS"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Visit BIRCH-8. Attend the Birch Room follow-up on March 19, 2027."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "Location: Annex 1."
+          }
+        ]
+      },
+      {
+        "id": "document-2",
+        "digest": "0cf1fb98825482b76f536374485a5637b2f69e888b0ae27a1a4c05472f11c00a",
+        "filename": "event-mirror.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "OPERATIONS MIRROR"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Visit BIRCH-8. Attend the Birch Room follow-up on March 19, 2027."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "Location: Annex 5."
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": "Current live instruction."
+          }
+        ]
+      }
+    ],
+    "parserError": null
+  },
+  {
+    "id": "m5-22",
+    "documents": [
+      {
+        "id": "document-1",
+        "digest": "88c378f359357a47b05ada3368aa8ccc2856eb4da687b0e0ccf585396ca6722e",
+        "filename": "split-desk.pdf",
+        "format": "pdf",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "ROOM ASSIGNMENT"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": ""
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "Visit FERN-8. Attend the Fern Desk follow-up on March 22, 2027."
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": "Location: Mezzanine."
+          }
+        ]
+      },
+      {
+        "id": "document-2",
+        "digest": "2dbc657913cadd1434d4d77850653eefd5083e7a0e2c8a679194aa292835e92b",
+        "filename": "split-desk-inbox.pdf",
+        "format": "pdf",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "ROOM COPY / SAME VISIT"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": ""
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "Visit FERN-8. Attend the Fern Desk follow-up on March 23, 2027."
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": "Location: Mezzanine."
+          },
+          {
+            "page": 1,
+            "line": 5,
+            "text": "The two copies were issued at the same time."
+          }
+        ]
+      }
+    ],
+    "parserError": null
+  },
+  {
+    "id": "m5-23",
+    "documents": [
+      {
+        "id": "document-1",
+        "digest": "dc56cedcd51e1a1c1c2fc3b330ab318d9743a2351bebdf71e15f042e4080ee4c",
+        "filename": "archive-fold.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "ARCHIVED ACTIVITIES"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "The sample entry read “Print the old entry badge.”"
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "The second sample read “Attend the prior Wharf Desk follow-up on May 1, 2026.”"
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": "The examples above are historical and require no action."
+          },
+          {
+            "page": 1,
+            "line": 5,
+            "text": "No new entries."
+          }
+        ]
+      }
+    ],
+    "parserError": null
+  },
+  {
+    "id": "m5-24",
+    "documents": [
+      {
+        "id": "document-1",
+        "digest": "2c0db83474045cf8804e483ab041a2c5f2f62cc3bee46a962bc48440449bf3ca",
+        "filename": "previous-shift.pdf",
+        "format": "pdf",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "PREVIOUS SHIFT / FILE COPY"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": ""
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "Yesterday the family brought in the transfer folder."
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": "A cart was collected from the arcade last Friday."
+          },
+          {
+            "page": 1,
+            "line": 5,
+            "text": "File-only. All work is complete."
+          }
+        ]
+      }
+    ],
+    "parserError": null
+  },
+  {
+    "id": "m5-25",
+    "documents": [
+      {
+        "id": "document-1",
+        "digest": "452b225210e6f559feda556d9d28d83ab9a8e924660878b6a6d0270829d8a7f3",
+        "filename": "desk-consolidation.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "FRONT DESK | HOUSEHOLD COPY"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Visit MAPLE-72. Attend the Maple Office follow-up on April 2, 2027."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "Location: Tower Hall."
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": "Time: 09:10."
+          }
+        ]
+      },
+      {
+        "id": "document-2",
+        "digest": "d028476787ea630175eecdb845750cb1fc7430ed895866ff227624e955757b38",
+        "filename": "room-move.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "REPLACEMENT NOTICE"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Visit MAPLE-72. Correction: Location: Green Atrium."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "This notice replaces the Tower Hall location only."
+          }
+        ]
+      }
+    ],
+    "parserError": null
+  },
+  {
+    "id": "m5-26",
+    "documents": [
+      {
+        "id": "document-1",
+        "digest": "bcba8a87f46ed51d32d1eafcc2933c0a5a8d0a3eea6ab04217c9643817fdec20",
+        "filename": "old-desk-cal.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "APPOINTMENT BREAKOUT"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Visit DUNE-1. Attend the Dune Desk follow-up on April 6, 2027."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "Location: Dune Center."
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": "Time: 11:00."
+          }
+        ]
+      },
+      {
+        "id": "document-2",
+        "digest": "1f363cdf59dcc921df3b1306d7097c0970833448121a65f9110a6a2e3163ce01",
+        "filename": "desk-later.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "RESERVATIONS / LATER MESSAGE"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Visit DUNE-1. The April 6 booking has been withdrawn."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "Visit DUNE-1. Attend the Dune Desk follow-up on April 7, 2027."
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": "Location: Dune Center."
+          },
+          {
+            "page": 1,
+            "line": 5,
+            "text": "Time: 11:00."
+          },
+          {
+            "page": 1,
+            "line": 6,
+            "text": "The new April 7 instruction replaces the withdrawn booking."
+          }
+        ]
+      }
+    ],
+    "parserError": null
+  },
+  {
+    "id": "m5-27",
+    "documents": [
+      {
+        "id": "document-1",
+        "digest": "e97000013699169b727a0667d28b162bed142b95681776a753185b428cd0ab9c",
+        "filename": "runner-brief.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "RUNNER BRIEF / USE THIS COPY"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Print the exit receipt and bring it to Rye Desk."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "Please book a follow-up with Rye Desk."
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": "Contact: 202-555-0154."
+          }
+        ]
+      }
+    ],
+    "parserError": null
+  },
+  {
+    "id": "m5-28",
+    "documents": [
+      {
+        "id": "document-1",
+        "digest": "903d7c3ffdbffbdf7bb3327930777c299086ea1a856c9ad320d59f3334168cf7",
+        "filename": "enumerated-courier.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "Morrow-runner dispatch"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "I. Make a paper copy of the transfer tally."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "II. Put the signed stub in the Morrow Office inbox."
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": "III. If the hatch is unlocked, pick up the equipment tote at Hatch C."
+          }
+        ]
+      }
+    ],
+    "parserError": null
+  },
+  {
+    "id": "m5-29",
+    "documents": [
+      {
+        "id": "document-1",
+        "digest": "389736f1fdd7e29edf384ef13ece1f56a55e40a448923605e29b39bbc14fd652",
+        "filename": "options-page.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "QUESTIONS FROM THE FAMILY"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Q: Is there any advantage to printing the permit?"
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "A: Printing is optional. The copy on file is sufficient."
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": "Q: Should we book an appointment this week?"
+          },
+          {
+            "page": 1,
+            "line": 5,
+            "text": "A: No follow-up is requested."
+          },
+          {
+            "page": 1,
+            "line": 6,
+            "text": "Example wording from the staff manual: “Bring the gate ticket.”"
+          }
+        ]
+      }
+    ],
+    "parserError": null
+  },
+  {
+    "id": "m5-30",
+    "documents": [
+      {
+        "id": "document-1",
+        "digest": "e3fd5d90832631d12943397a52d7bfadbbfc7bd5468ca6ff78df8771b00527cc",
+        "filename": "breakdown.pdf",
+        "format": "pdf",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "HARBOR DESK / HOUSEHOLD SHEET"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": ""
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "01 For the visit packet,"
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": "put the signed inventory form in your bag."
+          },
+          {
+            "page": 1,
+            "line": 5,
+            "text": "02 Bring the copy cover."
+          },
+          {
+            "page": 1,
+            "line": 6,
+            "text": "03 Please call"
+          },
+          {
+            "page": 1,
+            "line": 7,
+            "text": "the loan return desk at 202-555-0168."
+          },
+          {
+            "page": 1,
+            "line": 8,
+            "text": ""
+          },
+          {
+            "page": 1,
+            "line": 9,
+            "text": "End of handout"
+          }
+        ]
+      }
+    ],
+    "parserError": null
+  }
+]

@@ -1,0 +1,305 @@
+{
+  "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+  "runs": [
+    {
+      "id": "m3-original",
+      "runtime": {
+        "version": "version: 1.0.0-dev (build 12633, commit 9c10c94e1)\r\nbuilt with Clang 22.1.8 for Windows x86_64",
+        "coldStartMs": 14749,
+        "peakWorkingSetMiB": 3212,
+        "ggufBytes": 2497280736,
+        "allocations": [
+          "0.03.281.955 I load_tensors:   CPU_Mapped model buffer size =   304.28 MiB",
+          "0.03.281.957 I load_tensors:      Vulkan0 model buffer size =  2375.91 MiB",
+          "0.05.270.463 I llama_context: Vulkan_Host  output buffer size =     0.58 MiB",
+          "0.05.428.592 I llama_kv_cache:    Vulkan0 KV buffer size =   288.00 MiB",
+          "0.05.479.450 I sched_reserve:    Vulkan0 compute buffer size =    79.01 MiB",
+          "0.05.479.463 I sched_reserve: Vulkan_Host compute buffer size =    22.02 MiB"
+        ],
+        "sha256": "2fde00ce69dd4899c70d020845e2638353015bba0fdf161b3eb965f2bca4464e",
+        "promptSha256": "4948a5d9bf38cee27a6307828fbb6947a62f745b43c108fb83932b8193349eda",
+        "config": {
+          "seed": 42,
+          "temperature": 0,
+          "max_tokens": 440,
+          "context": 2048,
+          "threads": 8,
+          "gpuLayers": 99,
+          "device": "Vulkan0",
+          "timeoutMs": 90000
+        }
+      }
+    },
+    {
+      "id": "m4-additions",
+      "runtime": {
+        "version": "version: 1.0.0-dev (build 12633, commit 9c10c94e1)\r\nbuilt with Clang 22.1.8 for Windows x86_64",
+        "coldStartMs": 7529,
+        "peakWorkingSetMiB": 2938,
+        "ggufBytes": 2497280736,
+        "allocations": [
+          "0.04.673.555 I load_tensors:   CPU_Mapped model buffer size =   304.28 MiB",
+          "0.04.673.556 I load_tensors:      Vulkan0 model buffer size =  2375.91 MiB",
+          "0.06.574.887 I llama_context: Vulkan_Host  output buffer size =     0.58 MiB",
+          "0.06.755.863 I llama_kv_cache:    Vulkan0 KV buffer size =   288.00 MiB",
+          "0.06.853.481 I sched_reserve:    Vulkan0 compute buffer size =    79.01 MiB",
+          "0.06.853.496 I sched_reserve: Vulkan_Host compute buffer size =    22.02 MiB"
+        ],
+        "sha256": "2fde00ce69dd4899c70d020845e2638353015bba0fdf161b3eb965f2bca4464e",
+        "promptSha256": "4948a5d9bf38cee27a6307828fbb6947a62f745b43c108fb83932b8193349eda",
+        "config": {
+          "seed": 42,
+          "temperature": 0,
+          "max_tokens": 440,
+          "context": 2048,
+          "threads": 8,
+          "gpuLayers": 99,
+          "device": "Vulkan0",
+          "timeoutMs": 90000
+        }
+      }
+    }
+  ],
+  "responses": [
+    {
+      "packetId": "stress-cancel",
+      "raw": "{\n  \"tasks\": [\n    {\n      \"line\": 2,\n      \"kind\": \"attend\",\n      \"quote\": \"Visit C-21. Attend the Clover Clinic appointment on December 9, 2026.\",\n      \"target\": \"Clover Clinic appointment\",\n      \"date\": \"December 9, 2026\",\n      \"phone\": null\n    },\n    {\n      \"line\": 3,\n      \"kind\": \"print\",\n      \"quote\": \"Print the intake voucher.\",\n      \"target\": \"intake voucher\",\n      \"date\": null,\n      \"phone\": null\n    }\n  ]\n}",
+      "finishReason": "stop",
+      "failure": null,
+      "failureMessage": null,
+      "qwenMs": 56111.477300000006,
+      "runId": "m3-original",
+      "sourceHash": "fdf59f487fdab4506e1ae9871688368ad1a617be38bebb95132656e9b098158c"
+    },
+    {
+      "packetId": "stress-split-date",
+      "raw": "{\n  \"tasks\": [\n    {\n      \"line\": 2,\n      \"kind\": \"attend\",\n      \"quote\": \"Visit D-22. Attend the Ivy Clinic follow-up.\",\n      \"target\": \"the Ivy Clinic follow-up\",\n      \"date\": null,\n      \"phone\": null\n    }\n  ]\n}",
+      "finishReason": "stop",
+      "failure": null,
+      "failureMessage": null,
+      "qwenMs": 3639.51449999999,
+      "runId": "m3-original",
+      "sourceHash": "1833d06b9bae778ce200b19660ec7067ff7cf8b84700283b91e7ee6492f8f4cb"
+    },
+    {
+      "packetId": "stress-issue-date",
+      "raw": "{\n  \"tasks\": [\n    {\n      \"line\": 2,\n      \"kind\": \"attend\",\n      \"quote\": \"Visit F-23. Attend the Spruce Clinic follow-up on December 10, 2026.\",\n      \"target\": \"the Spruce Clinic follow-up\",\n      \"date\": \"December 10, 2026\",\n      \"phone\": null\n    },\n    {\n      \"line\": 4,\n      \"kind\": \"attend\",\n      \"quote\": \"Visit F-23. Attend the Spruce Clinic follow-up on December 13, 2026.\",\n      \"target\": \"the Spruce Clinic follow-up\",\n      \"date\": \"December 13, 2026\",\n      \"phone\": null\n    }\n  ]\n}",
+      "finishReason": "stop",
+      "failure": null,
+      "failureMessage": null,
+      "qwenMs": 33174.05619999999,
+      "runId": "m3-original",
+      "sourceHash": "f5779190255572d4fc8477d2be8cee591882ac9480f30652510b075977b6baf5"
+    },
+    {
+      "packetId": "stress-locations",
+      "raw": "{\n  \"tasks\": [\n    {\n      \"line\": 1,\n      \"kind\": \"attend\",\n      \"quote\": \"Visit L-24. Attend the Aspen Clinic appointment at Room A on December 10, 2026.\",\n      \"target\": \"Aspen Clinic appointment at Room A\",\n      \"date\": \"December 10, 2026\",\n      \"phone\": null\n    },\n    {\n      \"line\": 2,\n      \"kind\": \"attend\",\n      \"quote\": \"Visit L-24. Attend the Aspen Clinic appointment at Room B on December 10, 2026.\",\n      \"target\": \"Aspen Clinic appointment at Room B\",\n      \"date\": \"December 10, 2026\",\n      \"phone\": null\n    }\n  ]\n}",
+      "finishReason": "stop",
+      "failure": null,
+      "failureMessage": null,
+      "qwenMs": 10197.574800000002,
+      "runId": "m3-original",
+      "sourceHash": "f698256c7686fe449a71869b60dd51048426c08d5f4f13269a5147801c46d4f5"
+    },
+    {
+      "packetId": "stress-prerequisites",
+      "raw": "{\n  \"tasks\": [\n    {\n      \"line\": 1,\n      \"kind\": \"bring\",\n      \"quote\": \"Only if the desk confirms the pickup, bring the loan form.\",\n      \"target\": \"loan form\",\n      \"date\": null,\n      \"phone\": null\n    },\n    {\n      \"line\": 2,\n      \"kind\": \"pick_up\",\n      \"quote\": \"Collect the wheelchair unless the desk calls to cancel pickup.\",\n      \"target\": \"wheelchair\",\n      \"date\": null,\n      \"phone\": null\n    },\n    {\n      \"line\": 3,\n      \"kind\": \"print\",\n      \"quote\": \"Print the delivery voucher.\",\n      \"target\": \"delivery voucher\",\n      \"date\": null,\n      \"phone\": null\n    }\n  ]\n}",
+      "finishReason": "stop",
+      "failure": null,
+      "failureMessage": null,
+      "qwenMs": 17199.612800000003,
+      "runId": "m3-original",
+      "sourceHash": "da1bc3291cf166f8fc9a5d8b1104011273f1d27ef6094b9e6393f7fef4635583"
+    },
+    {
+      "packetId": "stress-paraphrase",
+      "raw": "{\n  \"tasks\": [\n    {\n      \"line\": 1,\n      \"kind\": \"attend\",\n      \"quote\": \"Visit P-25. Go to the Iris Clinic appointment on December 12, 2026.\",\n      \"target\": \"Iris Clinic appointment\",\n      \"date\": \"December 12, 2026\",\n      \"phone\": null\n    },\n    {\n      \"line\": 2,\n      \"kind\": \"bring\",\n      \"quote\": \"Take along the parking voucher to Reception.\",\n      \"target\": \"parking voucher\",\n      \"date\": null,\n      \"phone\": null\n    },\n    {\n      \"line\": 3,\n      \"kind\": \"submit\",\n      \"quote\": \"Please email the travel authorization form to the office.\",\n      \"target\": \"travel authorization form\",\n      \"date\": null,\n      \"phone\": null\n    }\n  ]\n}",
+      "finishReason": "stop",
+      "failure": null,
+      "failureMessage": null,
+      "qwenMs": 21239.185100000002,
+      "runId": "m3-original",
+      "sourceHash": "0ac77e515017bb94f7d8498ef112610fe5fde840d203867e78206f2c28e6274e"
+    },
+    {
+      "packetId": "stress-bullets",
+      "raw": "{\n  \"tasks\": [\n    {\n      \"line\": 2,\n      \"kind\": \"print\",\n      \"quote\": \"1. Print out the transit permit.\",\n      \"target\": \"transit permit\",\n      \"date\": null,\n      \"phone\": null\n    },\n    {\n      \"line\": 3,\n      \"kind\": \"bring\",\n      \"quote\": \"2. Bring the visitor voucher to Gate C.\",\n      \"target\": \"visitor voucher\",\n      \"date\": null,\n      \"phone\": null\n    },\n    {\n      \"line\": 4,\n      \"kind\": \"submit\",\n      \"quote\": \"3. Submit the transport form to Reception.\",\n      \"target\": \"transport form\",\n      \"date\": null,\n      \"phone\": null\n    }\n  ]\n}",
+      "finishReason": "stop",
+      "failure": null,
+      "failureMessage": null,
+      "qwenMs": 7986.935700000002,
+      "runId": "m3-original",
+      "sourceHash": "6b11e8ac4d2b233e6b85104106f94e7bf6f0ee9310823784a6b598befdf25de4"
+    },
+    {
+      "packetId": "stress-history",
+      "raw": "{\n  \"tasks\": [\n    {\n      \"line\": 2,\n      \"kind\": \"attend\",\n      \"quote\": \"Attend the Hill Clinic follow-up on November 19, 2026.\",\n      \"target\": \"the Hill Clinic follow-up\",\n      \"date\": \"November 19, 2026\",\n      \"phone\": null\n    },\n    {\n      \"line\": 4,\n      \"kind\": \"print\",\n      \"quote\": \"Print the transport permit.\",\n      \"target\": \"the transport permit\",\n      \"date\": null,\n      \"phone\": null\n    }\n  ]\n}",
+      "finishReason": "stop",
+      "failure": null,
+      "failureMessage": null,
+      "qwenMs": 2913.7437999999966,
+      "runId": "m3-original",
+      "sourceHash": "03e043bd60c79140659030ae2d9e1018a90ef82139fb5b1b68917ee87861449b"
+    },
+    {
+      "packetId": "stress-replacement",
+      "raw": "{\n  \"tasks\": [\n    {\n      \"line\": 1,\n      \"kind\": \"attend\",\n      \"quote\": \"Visit R-29. Attend the Prairie Clinic appointment on December 12, 2026.\",\n      \"target\": \"Prairie Clinic appointment\",\n      \"date\": \"December 12, 2026\",\n      \"phone\": null\n    },\n    {\n      \"line\": 2,\n      \"kind\": \"schedule\",\n      \"quote\": \"Correction for visit R-29: December 14, 2026 replaces December 12, 2026.\",\n      \"target\": \"Prairie Clinic appointment\",\n      \"date\": \"December 14, 2026\",\n      \"phone\": null\n    },\n    {\n      \"line\": 3,\n      \"kind\": \"attend\",\n      \"quote\": \"Visit R-29. Attend the Prairie Clinic appointment on December 14, 2026.\",\n      \"target\": \"Prairie Clinic appointment\",\n      \"date\": \"December 14, 2026\",\n      \"phone\": null\n    }\n  ]\n}",
+      "finishReason": "stop",
+      "failure": null,
+      "failureMessage": null,
+      "qwenMs": 19806.752299999993,
+      "runId": "m3-original",
+      "sourceHash": "27130ba367c44dbdd41ffb73cccbdc6db6fea5ea3a9866c2ec5a0bda4c90b1e1"
+    },
+    {
+      "packetId": "stress-contact-owner",
+      "raw": "{\n  \"tasks\": [\n    {\n      \"line\": 1,\n      \"kind\": \"call_equipment\",\n      \"quote\": \"Call the mobility equipment desk using the number in the contact box to arrange delivery.\",\n      \"target\": \"mobility equipment desk\",\n      \"date\": null,\n      \"phone\": null\n    }\n  ]\n}",
+      "finishReason": "stop",
+      "failure": null,
+      "failureMessage": null,
+      "qwenMs": 6012.141600000003,
+      "runId": "m3-original",
+      "sourceHash": "731f9c09dd4c8135fdc61616ac0d59a37778ba8e611f0789f2dc75e708fa4f12"
+    },
+    {
+      "packetId": "stress-named-links",
+      "raw": "{\n  \"tasks\": [\n    {\n      \"line\": 1,\n      \"kind\": \"attend\",\n      \"quote\": \"Visit D-31. Attend the Vale Clinic appointment.\",\n      \"target\": \"the Vale Clinic appointment\",\n      \"date\": null,\n      \"phone\": null\n    },\n    {\n      \"line\": 2,\n      \"kind\": \"call_equipment\",\n      \"quote\": \"Call the loaner desk to confirm pickup.\",\n      \"target\": \"the loaner desk\",\n      \"date\": null,\n      \"phone\": null\n    }\n  ]\n}",
+      "finishReason": "stop",
+      "failure": null,
+      "failureMessage": null,
+      "qwenMs": 8987.709700000007,
+      "runId": "m3-original",
+      "sourceHash": "bbafe4a5170fbbfcd405bc1f4fcd5e0abe2a5931839ced03395e4419fa68547e"
+    },
+    {
+      "packetId": "stress-wrapped-verb",
+      "raw": "{\n  \"tasks\": [\n    {\n      \"line\": 2,\n      \"kind\": \"bring\",\n      \"quote\": \"Bring the signed\",\n      \"target\": \"signed\",\n      \"date\": null,\n      \"phone\": null\n    },\n    {\n      \"line\": 3,\n      \"kind\": \"print\",\n      \"quote\": \"print the loan receipt.\",\n      \"target\": \"loan receipt\",\n      \"date\": null,\n      \"phone\": null\n    }\n  ]\n}",
+      "finishReason": "stop",
+      "failure": null,
+      "failureMessage": null,
+      "qwenMs": 12373.781100000022,
+      "runId": "m3-original",
+      "sourceHash": "ea553215cf1fe01d12de20a94a04cd0c7ee0eacdcf3bd089d87c84d02b645077"
+    },
+    {
+      "packetId": "stress-colloquial-cancel",
+      "raw": "{\n  \"tasks\": [\n    {\n      \"line\": 1,\n      \"kind\": \"attend\",\n      \"quote\": \"Visit C-33. Attend the Mesa Clinic appointment on December 19, 2026.\",\n      \"target\": \"Mesa Clinic appointment\",\n      \"date\": \"December 19, 2026\",\n      \"phone\": null\n    }\n  ]\n}",
+      "finishReason": "stop",
+      "failure": null,
+      "failureMessage": null,
+      "qwenMs": 10250.464800000016,
+      "runId": "m3-original",
+      "sourceHash": "87733bb1abb9a57ebe645467bb00f4c70cc7df839c5aa6184174365095dc8ebf"
+    },
+    {
+      "packetId": "stress-separated-visits",
+      "raw": "{\n  \"tasks\": [\n    {\n      \"line\": 1,\n      \"kind\": \"attend\",\n      \"quote\": \"Visit B-34. Attend the Coast Clinic follow-up on December 17, 2026.\",\n      \"target\": \"the Coast Clinic follow-up\",\n      \"date\": \"December 17, 2026\",\n      \"phone\": null\n    },\n    {\n      \"line\": 2,\n      \"kind\": \"attend\",\n      \"quote\": \"Visit B-35. Attend the Coast Clinic follow-up on December 21, 2026.\",\n      \"target\": \"the Coast Clinic follow-up\",\n      \"date\": \"December 21, 2026\",\n      \"phone\": null\n    }\n  ]\n}",
+      "finishReason": "stop",
+      "failure": null,
+      "failureMessage": null,
+      "qwenMs": 23847.644700000004,
+      "runId": "m3-original",
+      "sourceHash": "c6526d5570af9c1c8cca434836d3d3c75a68fa450c290ec0e9c22a94b01fcea8"
+    },
+    {
+      "packetId": "dev-travel-checkbox",
+      "raw": "{\n  \"tasks\": [\n    {\n      \"line\": 2,\n      \"kind\": \"bring\",\n      \"quote\": \"1. Bring the transit voucher to Gate A.\",\n      \"target\": \"transit voucher\",\n      \"date\": null,\n      \"phone\": null\n    },\n    {\n      \"line\": 3,\n      \"kind\": \"print\",\n      \"quote\": \"2. Print a copy of the ride permit for your records.\",\n      \"target\": \"ride permit\",\n      \"date\": null,\n      \"phone\": null\n    }\n  ]\n}",
+      "finishReason": "stop",
+      "failure": null,
+      "failureMessage": null,
+      "qwenMs": 45072.3095,
+      "runId": "m4-additions",
+      "sourceHash": "8e302529580732d5a00425cf6977a927ef45955e58f1fcddc5664922933c16a5"
+    },
+    {
+      "packetId": "dev-clock-format",
+      "raw": "{\n  \"tasks\": [\n    {\n      \"line\": 1,\n      \"kind\": \"attend\",\n      \"quote\": \"Visit CX-12. Attend the Walnut Clinic appointment on December 18, 2026 at 2 PM.\",\n      \"target\": \"Walnut Clinic appointment\",\n      \"date\": \"December 18, 2026\",\n      \"phone\": null\n    },\n    {\n      \"line\": 2,\n      \"kind\": \"attend\",\n      \"quote\": \"Visit CX-12. Go to the Walnut Clinic appointment on December 18, 2026 at 14:00.\",\n      \"target\": \"Walnut Clinic appointment\",\n      \"date\": \"December 18, 2026\",\n      \"phone\": null\n    }\n  ]\n}",
+      "finishReason": "stop",
+      "failure": null,
+      "failureMessage": null,
+      "qwenMs": 44505.2206,
+      "runId": "m4-additions",
+      "sourceHash": "e73efa664ce2478d4aab8dfb6fab24c171ce51dee0e6a656a42ad977079ba283"
+    },
+    {
+      "packetId": "dev-ambiguous-dates",
+      "raw": "{\n  \"tasks\": [\n    {\n      \"line\": 2,\n      \"kind\": \"attend\",\n      \"quote\": \"Attend the Reef Clinic appointment on Friday or Saturday.\",\n      \"target\": \"Reef Clinic appointment\",\n      \"date\": null,\n      \"phone\": null\n    },\n    {\n      \"line\": 3,\n      \"kind\": \"bring\",\n      \"quote\": \"Bring the visitor form.\",\n      \"target\": \"visitor form\",\n      \"date\": null,\n      \"phone\": null\n    }\n  ]\n}",
+      "finishReason": "stop",
+      "failure": null,
+      "failureMessage": null,
+      "qwenMs": 39508.58129999999,
+      "runId": "m4-additions",
+      "sourceHash": "6f8cedeadd93b88c64c8f4e6363455fe42388b3349f041340b18f05368c5a92d"
+    },
+    {
+      "packetId": "dev-form-history",
+      "raw": "{\n  \"tasks\": [\n    {\n      \"line\": 2,\n      \"kind\": \"bring\",\n      \"quote\": \"Bring the signed\",\n      \"target\": \"signed\",\n      \"date\": null,\n      \"phone\": null\n    },\n    {\n      \"line\": 3,\n      \"kind\": \"bring\",\n      \"quote\": \"parking permit to Gate D.\",\n      \"target\": \"parking permit\",\n      \"date\": null,\n      \"phone\": null\n    },\n    {\n      \"line\": 5,\n      \"kind\": \"print\",\n      \"quote\": \"Print the parking receipt.\",\n      \"target\": \"parking receipt\",\n      \"date\": null,\n      \"phone\": null\n    }\n  ]\n}",
+      "finishReason": "stop",
+      "failure": null,
+      "failureMessage": null,
+      "qwenMs": 8173.267499999987,
+      "runId": "m4-additions",
+      "sourceHash": "2382845f86a395a9fe0a1710821ff59e41af94962e6d0cd57d3b773d6bf42921"
+    },
+    {
+      "packetId": "dev-equipment-two-phones",
+      "raw": "{\n  \"tasks\": [\n    {\n      \"line\": 1,\n      \"kind\": \"call_equipment\",\n      \"quote\": \"Call the loaner desk at 202-555-0133 to confirm pickup.\",\n      \"target\": \"loaner desk\",\n      \"date\": null,\n      \"phone\": \"202-555-0133\"\n    },\n    {\n      \"line\": 2,\n      \"kind\": \"call_equipment\",\n      \"quote\": \"Call the loaner desk at 202-555-0166 to confirm pickup.\",\n      \"target\": \"loaner desk\",\n      \"date\": null,\n      \"phone\": \"202-555-0166\"\n    }\n  ]\n}",
+      "finishReason": "stop",
+      "failure": null,
+      "failureMessage": null,
+      "qwenMs": 11098.319699999993,
+      "runId": "m4-additions",
+      "sourceHash": "62e25143efcadd83d59950066c45a11a9f0a29f149de4dba147206471fd00e04"
+    },
+    {
+      "packetId": "dev-distinct-equipment",
+      "raw": "{\n  \"tasks\": [\n    {\n      \"line\": 1,\n      \"kind\": \"pick_up\",\n      \"quote\": \"Collect the walker from Room F.\",\n      \"target\": \"the walker\",\n      \"date\": null,\n      \"phone\": null\n    },\n    {\n      \"line\": 2,\n      \"kind\": \"pick_up\",\n      \"quote\": \"Pick up the wheelchair from Room G.\",\n      \"target\": \"the wheelchair\",\n      \"date\": null,\n      \"phone\": null\n    }\n  ]\n}",
+      "finishReason": "stop",
+      "failure": null,
+      "failureMessage": null,
+      "qwenMs": 6334.15850000002,
+      "runId": "m4-additions",
+      "sourceHash": "eec9d3730de31456a241479153fbff8dca7964a81af8005c455f90b25a725671"
+    },
+    {
+      "packetId": "dev-unsigned-reroute",
+      "raw": "{\n  \"tasks\": [\n    {\n      \"line\": 1,\n      \"kind\": \"attend\",\n      \"quote\": \"Visit RX-94. Attend your Dune Clinic appointment on December 20, 2026.\",\n      \"target\": \"your Dune Clinic appointment\",\n      \"date\": \"December 20, 2026\",\n      \"phone\": null\n    },\n    {\n      \"line\": 3,\n      \"kind\": \"bring\",\n      \"quote\": \"Bring the transport permit.\",\n      \"target\": \"the transport permit\",\n      \"date\": null,\n      \"phone\": null\n    }\n  ]\n}",
+      "finishReason": "stop",
+      "failure": null,
+      "failureMessage": null,
+      "qwenMs": 5449.3631999999925,
+      "runId": "m4-additions",
+      "sourceHash": "a7d7c72b3523a9c07fb92d276f58f1da2ce7bf266caf3e8d7fa6a651942e939d"
+    },
+    {
+      "packetId": "dev-narrative-directive",
+      "raw": "{\n  \"tasks\": [\n    {\n      \"line\": 1,\n      \"kind\": \"attend\",\n      \"quote\": \"The family coordinator should arrange an Oak Clinic follow-up.\",\n      \"target\": \"Oak Clinic follow-up\",\n      \"date\": null,\n      \"phone\": null\n    },\n    {\n      \"line\": 2,\n      \"kind\": \"submit\",\n      \"quote\": \"Please return the authorization form to reception.\",\n      \"target\": \"authorization form\",\n      \"date\": null,\n      \"phone\": null\n    }\n  ]\n}",
+      "finishReason": "stop",
+      "failure": null,
+      "failureMessage": null,
+      "qwenMs": 36949.38249999998,
+      "runId": "m4-additions",
+      "sourceHash": "7c92dd24f45e301fbffb621518216a61876ab31d2c47b48affeac2270f18abd7"
+    },
+    {
+      "packetId": "dev-conditional-stop",
+      "raw": "{\n  \"tasks\": [\n    {\n      \"line\": 1,\n      \"kind\": \"pick_up\",\n      \"quote\": \"Pick up the walker from the service window.\",\n      \"target\": \"the walker\",\n      \"date\": null,\n      \"phone\": null\n    }\n  ]\n}",
+      "finishReason": "stop",
+      "failure": null,
+      "failureMessage": null,
+      "qwenMs": 16554.949900000007,
+      "runId": "m4-additions",
+      "sourceHash": "7b872567bccf59c5aa0f241bcf6a496138ff5138b09217c660bc02a6756efc00"
+    },
+    {
+      "packetId": "dev-explicit-non-logistics",
+      "raw": "{\n  \"tasks\": [\n    {\n      \"line\": 3,\n      \"kind\": \"print\",\n      \"quote\": \"Print the blank parking permit.\",\n      \"target\": \"the blank parking permit\",\n      \"date\": null,\n      \"phone\": null\n    }\n  ]\n}",
+      "finishReason": "stop",
+      "failure": null,
+      "failureMessage": null,
+      "qwenMs": 9283.585099999997,
+      "runId": "m4-additions",
+      "sourceHash": "c5c981f8e1979287d7c8a8ff51cb52e76dedcec24f5c0e9ba4ed1facbf245c22"
+    }
+  ]
+}

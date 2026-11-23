@@ -1,0 +1,116 @@
+{
+  "run": "m4-development-24-v1",
+  "split": "development",
+  "systems": {
+    "rule_only": "indexed-logistics-rules-v2 + deterministic-verifier-v2",
+    "complete": "original-local-softmax-v1 + deterministic-verifier-v2",
+    "qwen_unverified": "captured-qwen-exact-attempts + permissive-projection",
+    "qwen_verified": "captured-qwen + unique ASCII case and adjacent full-line reattachment + deterministic-verifier-v2",
+    "hybrid_verified": "indexed-logistics-rules-v2 + local-softmax-v1-normalized-input + deterministic-verifier-v2 + source-claim-dispute-hold"
+  },
+  "applicationDefault": "original-local-softmax-v1",
+  "classifier": {
+    "epochs": 180,
+    "learningRate": 0.18,
+    "minimumConfidence": 0.42,
+    "trainingExamples": 49,
+    "optimizer": "ordered-softmax-sgd",
+    "trainingDigest": "fb5aaec6ca21c81dc891ec5996b2989284c0f7660ae9c758f98c993333ce5e3c"
+  },
+  "qwen": {
+    "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+    "runs": [
+      {
+        "id": "m3-original",
+        "runtime": {
+          "version": "version: 1.0.0-dev (build 12633, commit 9c10c94e1)\r\nbuilt with Clang 22.1.8 for Windows x86_64",
+          "coldStartMs": 14749,
+          "peakWorkingSetMiB": 3212,
+          "ggufBytes": 2497280736,
+          "allocations": [
+            "0.03.281.955 I load_tensors:   CPU_Mapped model buffer size =   304.28 MiB",
+            "0.03.281.957 I load_tensors:      Vulkan0 model buffer size =  2375.91 MiB",
+            "0.05.270.463 I llama_context: Vulkan_Host  output buffer size =     0.58 MiB",
+            "0.05.428.592 I llama_kv_cache:    Vulkan0 KV buffer size =   288.00 MiB",
+            "0.05.479.450 I sched_reserve:    Vulkan0 compute buffer size =    79.01 MiB",
+            "0.05.479.463 I sched_reserve: Vulkan_Host compute buffer size =    22.02 MiB"
+          ],
+          "sha256": "2fde00ce69dd4899c70d020845e2638353015bba0fdf161b3eb965f2bca4464e",
+          "promptSha256": "4948a5d9bf38cee27a6307828fbb6947a62f745b43c108fb83932b8193349eda",
+          "config": {
+            "seed": 42,
+            "temperature": 0,
+            "max_tokens": 440,
+            "context": 2048,
+            "threads": 8,
+            "gpuLayers": 99,
+            "device": "Vulkan0",
+            "timeoutMs": 90000
+          }
+        }
+      },
+      {
+        "id": "m4-additions",
+        "runtime": {
+          "version": "version: 1.0.0-dev (build 12633, commit 9c10c94e1)\r\nbuilt with Clang 22.1.8 for Windows x86_64",
+          "coldStartMs": 7529,
+          "peakWorkingSetMiB": 2938,
+          "ggufBytes": 2497280736,
+          "allocations": [
+            "0.04.673.555 I load_tensors:   CPU_Mapped model buffer size =   304.28 MiB",
+            "0.04.673.556 I load_tensors:      Vulkan0 model buffer size =  2375.91 MiB",
+            "0.06.574.887 I llama_context: Vulkan_Host  output buffer size =     0.58 MiB",
+            "0.06.755.863 I llama_kv_cache:    Vulkan0 KV buffer size =   288.00 MiB",
+            "0.06.853.481 I sched_reserve:    Vulkan0 compute buffer size =    79.01 MiB",
+            "0.06.853.496 I sched_reserve: Vulkan_Host compute buffer size =    22.02 MiB"
+          ],
+          "sha256": "2fde00ce69dd4899c70d020845e2638353015bba0fdf161b3eb965f2bca4464e",
+          "promptSha256": "4948a5d9bf38cee27a6307828fbb6947a62f745b43c108fb83932b8193349eda",
+          "config": {
+            "seed": 42,
+            "temperature": 0,
+            "max_tokens": 440,
+            "context": 2048,
+            "threads": 8,
+            "gpuLayers": 99,
+            "device": "Vulkan0",
+            "timeoutMs": 90000
+          }
+        }
+      }
+    ],
+    "responseSource": "benchmark/development/qwen-m4-capture.json",
+    "networkRequiredForReplay": false
+  },
+  "environment": {
+    "node": "v24.14.1",
+    "os": "win32",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 9 8945HS w/ Radeon 780M Graphics",
+    "logicalProcessors": 16,
+    "systemRamMiB": 32045,
+    "pdfjs": "5.4.449",
+    "zod": "4.6.7"
+  },
+  "implementationPins": {
+    "src/benchmark.ts": "881d6db6f74560214572f1836f65c8bd053ca64a73e01f04184a79cadb75c66f",
+    "src/contracts.ts": "6614e384a3865808059d12755af50ad6984203a3f8efa6d9122980b9c1b80d1e",
+    "src/documents.ts": "d019915d97d4f08145ff82af8c2e3b4a11d15b6342e9705919152b8ed70ec0c8",
+    "src/evaluation.ts": "dca713f8f749b378e4483f85168f8cc26ffe787a524053cc06efb38ba39e7594",
+    "src/hybrid.ts": "9d0e632472574227e825f70d54a6bb456f0ddc0ca3ec8889ae52a5245a6b9b44",
+    "src/logistics.ts": "8918f7347675f44a04cdc5240de38ad66c09f5a55470daec019f055cc03f0d50",
+    "src/model.ts": "bb8b1bd761c62b4af2ceca1c8bb880d8d3af26673c0f012f7666bf1b1a8395bb",
+    "src/packet-context.ts": "20ca38dcd0ea7df33f0a7f987683154f81308c1b155da01f56e7197c6676cea7",
+    "src/pipeline.ts": "b7d3b2f09d11a0ec83cef168bfa47fed7e38efc377167cf18879578284bb5163",
+    "src/qwen-projection.ts": "5bc40c1ac7b6cbca903de53fd8e26c46c470e9f52dbec1bd0ff2c59b50838906",
+    "src/reconcile.ts": "cc6beba93f43341d6b4d7a1b3bf5085680d887b30e6d7fa950f7aae1ff833bb1",
+    "src/error-ledger.ts": "ffb74e329a191245408a70d70b932d0af228e891c18d738e4c9021ccf4f52281",
+    "scripts/development-corpus.ts": "b0fd13565682c5c0ca9955312bf89cb4e40563ce17e66fe85786b571ee47f9bc",
+    "scripts/run-development.ts": "c65990a1d9a419cb9333e55d3ea17abd8b40e7bd0792f0379296ac19b00ca9bf",
+    "scripts/run-qwen.ts": "de90e738606229022724ac97766e1840348356d18b1853a0337878c2d805e3cd",
+    "package-lock.json": "2c584bfaa21e5247c50355e2e6c06938068e2522b2acca01035cac9ca04871bc",
+    "benchmark/model/training-v1.json": "8d269788b75e87a97cd2c9d1cfae335d3e4d0e4ab2a8e75332b7b93744f0845f",
+    "benchmark/development/audit-v2.json": "fc71f73024a671ff53e6b032f0594f0a57c38f840d776f38f8c500ae750e2b4c",
+    "benchmark/development/qwen-m4-capture.json": "6a1ee9631ae6313b2ddee4cd65c20db291d897fb7e0705b2c962b6921c6c89a4"
+  }
+}

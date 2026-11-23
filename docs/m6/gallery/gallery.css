@@ -1,0 +1,23 @@
+@font-face { font-family: 'DM Sans'; src: url('/fonts/dm-sans.woff2') format('woff2'); font-weight: 100 1000; font-display: swap; }
+@font-face { font-family: 'Instrument Serif'; src: url('/fonts/instrument-serif.woff2') format('woff2'); font-display: swap; }
+:root { color: #20322a; background: #f6f3eb; font: 16px/1.55 'DM Sans', system-ui, sans-serif; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: #1b4b3a; text-underline-offset: .23em; }
+a:focus-visible { outline: 2px solid #30756d; outline-offset: 4px; }
+.wrap { width: min(90%, 80rem); margin: auto; }
+header { border-bottom: 1px solid #d8ded2; background: #fffdf7; }
+.masthead { min-height: 4.3rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .5rem 1.2rem; padding-block: .9rem; }
+.intro { padding-block: clamp(2.25rem, 7vw, 5rem) clamp(1.75rem, 4.5vw, 3rem); }
+h1, h2, p, figure { margin: 0; }
+h1 { font: 400 clamp(3.5rem, 9vw, 6.2rem)/.98 'Instrument Serif', Georgia, serif; letter-spacing: -.015em; }
+.intro p { margin-top: .85rem; color: #4c6155; max-width: 40rem; font-size: 1.1rem; }
+.gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: 2rem 1.25rem; padding-bottom: 4rem; }
+figcaption { padding: 0 0 .65rem; }
+figcaption h2 { font-size: 1.15rem; }
+figcaption p { color: #4c6155; font-size: .96rem; }
+figure > a { display: block; border: 1px solid #d7ded2; border-radius: .65rem; overflow: hidden; background: #e9eee4; }
+figure > a:hover { border-color: #719183; }
+img { display: block; width: 100%; height: auto; }
+.mobile img { width: min(100%, 16.5rem); margin-inline: auto; }
+@media (max-width: 720px) { .gallery { grid-template-columns: 1fr; } }

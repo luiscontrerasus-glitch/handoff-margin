@@ -1,0 +1,736 @@
+{
+  "checked": [
+    "M4 development",
+    "exposed M5"
+  ],
+  "metadataCollisions": 0,
+  "exactByteCollisions": 0,
+  "score": "three-token Jaccard",
+  "manualThreshold": 0.45,
+  "packets": [
+    {
+      "id": "v2n-01",
+      "hash": "4d4afae2332194c13662ecaa4d16a3860b32beaf1f09963d57042d8d4f201288",
+      "nearest": [
+        {
+          "id": "m5-19",
+          "jaccard": 0.016129032258064516
+        },
+        {
+          "id": "m5-26",
+          "jaccard": 0.012195121951219513
+        },
+        {
+          "id": "stress-cancel",
+          "jaccard": 0
+        }
+      ],
+      "manualReview": false
+    },
+    {
+      "id": "v2n-02",
+      "hash": "2dc0d00faf02478dc1861bc13f574fbab204783c5466cd3b5575e647b8dad8bc",
+      "nearest": [
+        {
+          "id": "stress-cancel",
+          "jaccard": 0
+        },
+        {
+          "id": "stress-split-date",
+          "jaccard": 0
+        },
+        {
+          "id": "stress-issue-date",
+          "jaccard": 0
+        }
+      ],
+      "manualReview": false
+    },
+    {
+      "id": "v2n-03",
+      "hash": "b52d282ecc11b81847338829e917fac2bcbf17d2cc578c225303d4e6e5b47703",
+      "nearest": [
+        {
+          "id": "dev-clock-format",
+          "jaccard": 0.01818181818181818
+        },
+        {
+          "id": "stress-cancel",
+          "jaccard": 0
+        },
+        {
+          "id": "stress-split-date",
+          "jaccard": 0
+        }
+      ],
+      "manualReview": false
+    },
+    {
+      "id": "v2n-04",
+      "hash": "bd45ad10593d872d219a8b6410f59ba3382327d717bf7d5c67b7224205eb872b",
+      "nearest": [
+        {
+          "id": "dev-distinct-equipment",
+          "jaccard": 0.02631578947368421
+        },
+        {
+          "id": "m5-12",
+          "jaccard": 0.023809523809523808
+        },
+        {
+          "id": "dev-conditional-stop",
+          "jaccard": 0.023255813953488372
+        }
+      ],
+      "manualReview": false
+    },
+    {
+      "id": "v2n-05",
+      "hash": "8c4fb1c870577083b0e0d4a230800df1cfda3fd0c3da27592e3780b421b2193c",
+      "nearest": [
+        {
+          "id": "stress-cancel",
+          "jaccard": 0
+        },
+        {
+          "id": "stress-split-date",
+          "jaccard": 0
+        },
+        {
+          "id": "stress-issue-date",
+          "jaccard": 0
+        }
+      ],
+      "manualReview": false
+    },
+    {
+      "id": "v2n-06",
+      "hash": "0284b7bae134f76754a8a812a6729d160266f9ecf6bcc2e92227f6a4edf19408",
+      "nearest": [
+        {
+          "id": "m5-27",
+          "jaccard": 0.02040816326530612
+        },
+        {
+          "id": "stress-cancel",
+          "jaccard": 0
+        },
+        {
+          "id": "stress-split-date",
+          "jaccard": 0
+        }
+      ],
+      "manualReview": false
+    },
+    {
+      "id": "v2n-07",
+      "hash": "054f7a515d331812fb66fe4f81ce16764cdd23559de2affd5bb51ef8307e22ef",
+      "nearest": [
+        {
+          "id": "stress-cancel",
+          "jaccard": 0
+        },
+        {
+          "id": "stress-split-date",
+          "jaccard": 0
+        },
+        {
+          "id": "stress-issue-date",
+          "jaccard": 0
+        }
+      ],
+      "manualReview": false
+    },
+    {
+      "id": "v2n-08",
+      "hash": "9d43adc69e5e952c719341d2f087e4a04a09cbd20a3eb87b2e5e91b3a3dd8df1",
+      "nearest": [
+        {
+          "id": "stress-history",
+          "jaccard": 0.018518518518518517
+        },
+        {
+          "id": "stress-separated-visits",
+          "jaccard": 0.017857142857142856
+        },
+        {
+          "id": "stress-issue-date",
+          "jaccard": 0.016666666666666666
+        }
+      ],
+      "manualReview": false
+    },
+    {
+      "id": "v2n-09",
+      "hash": "6a11bdcd033065220f26a1dcfa43a532df7d1e3213c01af9be6bfa85f543e511",
+      "nearest": [
+        {
+          "id": "m5-25",
+          "jaccard": 0.030303030303030304
+        },
+        {
+          "id": "stress-history",
+          "jaccard": 0.021739130434782608
+        },
+        {
+          "id": "stress-separated-visits",
+          "jaccard": 0.020833333333333332
+        }
+      ],
+      "manualReview": false
+    },
+    {
+      "id": "v2n-10",
+      "hash": "fc680d39c8c352e3e83ae8c8d7322595fe7204929b09a0cea246eeba8e787821",
+      "nearest": [
+        {
+          "id": "dev-distinct-equipment",
+          "jaccard": 0.027777777777777776
+        },
+        {
+          "id": "m5-12",
+          "jaccard": 0.025
+        },
+        {
+          "id": "dev-conditional-stop",
+          "jaccard": 0.024390243902439025
+        }
+      ],
+      "manualReview": false
+    },
+    {
+      "id": "v2n-11",
+      "hash": "6db94f4328465213b4d3e5c319bf666f79a9940b4d46c1eac6d4784cbc1494fa",
+      "nearest": [
+        {
+          "id": "stress-named-links",
+          "jaccard": 0.02040816326530612
+        },
+        {
+          "id": "stress-cancel",
+          "jaccard": 0
+        },
+        {
+          "id": "stress-split-date",
+          "jaccard": 0
+        }
+      ],
+      "manualReview": false
+    },
+    {
+      "id": "v2n-12",
+      "hash": "45dddb89fde8134530b00fb414612d706ba4f435a84233e5a38748bdfb3fcc88",
+      "nearest": [
+        {
+          "id": "dev-travel-checkbox",
+          "jaccard": 0.017857142857142856
+        },
+        {
+          "id": "m5-02",
+          "jaccard": 0.01694915254237288
+        },
+        {
+          "id": "stress-cancel",
+          "jaccard": 0
+        }
+      ],
+      "manualReview": false
+    },
+    {
+      "id": "v2n-13",
+      "hash": "b0c14aed6b7954aa5dfb606ab5a713cc2751ec7c72b6c1d550853b423065a9d9",
+      "nearest": [
+        {
+          "id": "stress-cancel",
+          "jaccard": 0
+        },
+        {
+          "id": "stress-split-date",
+          "jaccard": 0
+        },
+        {
+          "id": "stress-issue-date",
+          "jaccard": 0
+        }
+      ],
+      "manualReview": false
+    },
+    {
+      "id": "v2n-14",
+      "hash": "cb1b17718ea3522650681296372d6a086edfd90e2bf47bc3aef44fda37f479a8",
+      "nearest": [
+        {
+          "id": "stress-cancel",
+          "jaccard": 0
+        },
+        {
+          "id": "stress-split-date",
+          "jaccard": 0
+        },
+        {
+          "id": "stress-issue-date",
+          "jaccard": 0
+        }
+      ],
+      "manualReview": false
+    },
+    {
+      "id": "v2n-15",
+      "hash": "73a26fa200b8c907bf9bc93e688b78657392dd76946fa022b9fdb90e83c33112",
+      "nearest": [
+        {
+          "id": "stress-prerequisites",
+          "jaccard": 0.014492753623188406
+        },
+        {
+          "id": "stress-cancel",
+          "jaccard": 0
+        },
+        {
+          "id": "stress-split-date",
+          "jaccard": 0
+        }
+      ],
+      "manualReview": false
+    },
+    {
+      "id": "v2n-16",
+      "hash": "7ab1490e02365c9d27b04de678a6333a46e0642284599a6c8642e8bf49be5b13",
+      "nearest": [
+        {
+          "id": "m5-06",
+          "jaccard": 0.015625
+        },
+        {
+          "id": "stress-cancel",
+          "jaccard": 0
+        },
+        {
+          "id": "stress-split-date",
+          "jaccard": 0
+        }
+      ],
+      "manualReview": false
+    }
+  ],
+  "documents": [
+    {
+      "id": "v2n-01/appointment-wire.txt",
+      "hash": "4d4afae2332194c13662ecaa4d16a3860b32beaf1f09963d57042d8d4f201288",
+      "nearest": [
+        {
+          "id": "m5-26/old-desk-cal.txt",
+          "jaccard": 0.017857142857142856
+        },
+        {
+          "id": "m5-19/signature-gate.txt",
+          "jaccard": 0.016129032258064516
+        },
+        {
+          "id": "stress-cancel/original.pdf",
+          "jaccard": 0
+        }
+      ],
+      "manualReview": false
+    },
+    {
+      "id": "v2n-02/ramp-action.txt",
+      "hash": "2f647ada102302f894b19572fafeca9ee8752e6b7025c52e1b61d99ff2438009",
+      "nearest": [
+        {
+          "id": "stress-cancel/original.pdf",
+          "jaccard": 0
+        },
+        {
+          "id": "stress-cancel/change.txt",
+          "jaccard": 0
+        },
+        {
+          "id": "stress-split-date/appointment.pdf",
+          "jaccard": 0
+        }
+      ],
+      "manualReview": false
+    },
+    {
+      "id": "v2n-02/desk-directory.txt",
+      "hash": "8eaba9f7476a80cf94bcbf3e4ae8b5d6317fcc45b4e8aec115c6e680a044954d",
+      "nearest": [
+        {
+          "id": "stress-cancel/original.pdf",
+          "jaccard": 0
+        },
+        {
+          "id": "stress-cancel/change.txt",
+          "jaccard": 0
+        },
+        {
+          "id": "stress-split-date/appointment.pdf",
+          "jaccard": 0
+        }
+      ],
+      "manualReview": false
+    },
+    {
+      "id": "v2n-03/two-route-times.pdf",
+      "hash": "b52d282ecc11b81847338829e917fac2bcbf17d2cc578c225303d4e6e5b47703",
+      "nearest": [
+        {
+          "id": "dev-clock-format/calendar.txt",
+          "jaccard": 0.02127659574468085
+        },
+        {
+          "id": "stress-cancel/original.pdf",
+          "jaccard": 0
+        },
+        {
+          "id": "stress-cancel/change.txt",
+          "jaccard": 0
+        }
+      ],
+      "manualReview": false
+    },
+    {
+      "id": "v2n-04/front-office-handover.txt",
+      "hash": "bd45ad10593d872d219a8b6410f59ba3382327d717bf7d5c67b7224205eb872b",
+      "nearest": [
+        {
+          "id": "dev-conditional-stop/supply-release.txt",
+          "jaccard": 0.030303030303030304
+        },
+        {
+          "id": "dev-distinct-equipment/returns.txt",
+          "jaccard": 0.02631578947368421
+        },
+        {
+          "id": "dev-conditional-stop/service-note.txt",
+          "jaccard": 0.02631578947368421
+        }
+      ],
+      "manualReview": false
+    },
+    {
+      "id": "v2n-05/alcove-card.txt",
+      "hash": "8c4fb1c870577083b0e0d4a230800df1cfda3fd0c3da27592e3780b421b2193c",
+      "nearest": [
+        {
+          "id": "stress-cancel/original.pdf",
+          "jaccard": 0
+        },
+        {
+          "id": "stress-cancel/change.txt",
+          "jaccard": 0
+        },
+        {
+          "id": "stress-split-date/appointment.pdf",
+          "jaccard": 0
+        }
+      ],
+      "manualReview": false
+    },
+    {
+      "id": "v2n-06/reverse-logistics.pdf",
+      "hash": "0284b7bae134f76754a8a812a6729d160266f9ecf6bcc2e92227f6a4edf19408",
+      "nearest": [
+        {
+          "id": "m5-27/runner-brief.txt",
+          "jaccard": 0.02040816326530612
+        },
+        {
+          "id": "stress-cancel/original.pdf",
+          "jaccard": 0
+        },
+        {
+          "id": "stress-cancel/change.txt",
+          "jaccard": 0
+        }
+      ],
+      "manualReview": false
+    },
+    {
+      "id": "v2n-07/handover-form.txt",
+      "hash": "676facb3c8cd69e1bbf18c7163759e3122943115e0429a0c9f7bc576aee445f0",
+      "nearest": [
+        {
+          "id": "stress-cancel/original.pdf",
+          "jaccard": 0
+        },
+        {
+          "id": "stress-cancel/change.txt",
+          "jaccard": 0
+        },
+        {
+          "id": "stress-split-date/appointment.pdf",
+          "jaccard": 0
+        }
+      ],
+      "manualReview": false
+    },
+    {
+      "id": "v2n-07/final-routing-note.txt",
+      "hash": "4825ff8ddb7eaa2af52ad0336a418523509e70a3dc993001d9d0f845d9d6ba7e",
+      "nearest": [
+        {
+          "id": "stress-cancel/original.pdf",
+          "jaccard": 0
+        },
+        {
+          "id": "stress-cancel/change.txt",
+          "jaccard": 0
+        },
+        {
+          "id": "stress-split-date/appointment.pdf",
+          "jaccard": 0
+        }
+      ],
+      "manualReview": false
+    },
+    {
+      "id": "v2n-08/boarding-sheet.txt",
+      "hash": "e2f4f8d29b098b037cc7bc2db9a6f71126efb2ecf46c65b7d84e95c8c48b6e56",
+      "nearest": [
+        {
+          "id": "stress-issue-date/sheet.txt",
+          "jaccard": 0.029411764705882353
+        },
+        {
+          "id": "stress-issue-date/later.txt",
+          "jaccard": 0.029411764705882353
+        },
+        {
+          "id": "m5-22/split-desk.pdf",
+          "jaccard": 0.029411764705882353
+        }
+      ],
+      "manualReview": false
+    },
+    {
+      "id": "v2n-08/time-amendment.pdf",
+      "hash": "937c9cffe1f511d8c182f5f14e758888dec8227cb037df86c2399a6aa563b223",
+      "nearest": [
+        {
+          "id": "stress-cancel/original.pdf",
+          "jaccard": 0
+        },
+        {
+          "id": "stress-cancel/change.txt",
+          "jaccard": 0
+        },
+        {
+          "id": "stress-split-date/appointment.pdf",
+          "jaccard": 0
+        }
+      ],
+      "manualReview": false
+    },
+    {
+      "id": "v2n-09/slot-bulletin.txt",
+      "hash": "6a11bdcd033065220f26a1dcfa43a532df7d1e3213c01af9be6bfa85f543e511",
+      "nearest": [
+        {
+          "id": "m5-25/desk-consolidation.txt",
+          "jaccard": 0.04
+        },
+        {
+          "id": "stress-issue-date/sheet.txt",
+          "jaccard": 0.022222222222222223
+        },
+        {
+          "id": "stress-issue-date/later.txt",
+          "jaccard": 0.022222222222222223
+        }
+      ],
+      "manualReview": false
+    },
+    {
+      "id": "v2n-10/equipment-tickets.pdf",
+      "hash": "fc680d39c8c352e3e83ae8c8d7322595fe7204929b09a0cea246eeba8e787821",
+      "nearest": [
+        {
+          "id": "dev-conditional-stop/supply-release.txt",
+          "jaccard": 0.03225806451612903
+        },
+        {
+          "id": "dev-distinct-equipment/returns.txt",
+          "jaccard": 0.027777777777777776
+        },
+        {
+          "id": "dev-conditional-stop/service-note.txt",
+          "jaccard": 0.027777777777777776
+        }
+      ],
+      "manualReview": false
+    },
+    {
+      "id": "v2n-11/borrower-help.txt",
+      "hash": "6db94f4328465213b4d3e5c319bf666f79a9940b4d46c1eac6d4784cbc1494fa",
+      "nearest": [
+        {
+          "id": "stress-named-links/details.txt",
+          "jaccard": 0.02857142857142857
+        },
+        {
+          "id": "stress-cancel/original.pdf",
+          "jaccard": 0
+        },
+        {
+          "id": "stress-cancel/change.txt",
+          "jaccard": 0
+        }
+      ],
+      "manualReview": false
+    },
+    {
+      "id": "v2n-12/original-ferry-brief.txt",
+      "hash": "f64f465af38d20aee8f188ef5e94482699c2c90763bd921f809292d4fef77727",
+      "nearest": [
+        {
+          "id": "stress-cancel/original.pdf",
+          "jaccard": 0
+        },
+        {
+          "id": "stress-cancel/change.txt",
+          "jaccard": 0
+        },
+        {
+          "id": "stress-split-date/appointment.pdf",
+          "jaccard": 0
+        }
+      ],
+      "manualReview": false
+    },
+    {
+      "id": "v2n-12/pier-urgent-word.pdf",
+      "hash": "de4d5b53e66fedc1fb274674e7f50cd230436f87a33bd65551accf9eb8923fc1",
+      "nearest": [
+        {
+          "id": "dev-travel-checkbox/ride-checklist.pdf",
+          "jaccard": 0.025
+        },
+        {
+          "id": "m5-02/transfer-log.txt",
+          "jaccard": 0.023255813953488372
+        },
+        {
+          "id": "stress-cancel/original.pdf",
+          "jaccard": 0
+        }
+      ],
+      "manualReview": false
+    },
+    {
+      "id": "v2n-13/intake-checkout.txt",
+      "hash": "1c810b7808af50d461d60392e258c85a759d33d51f1403a14abd5ae706924292",
+      "nearest": [
+        {
+          "id": "stress-cancel/original.pdf",
+          "jaccard": 0
+        },
+        {
+          "id": "stress-cancel/change.txt",
+          "jaccard": 0
+        },
+        {
+          "id": "stress-split-date/appointment.pdf",
+          "jaccard": 0
+        }
+      ],
+      "manualReview": false
+    },
+    {
+      "id": "v2n-13/counter-confirm.txt",
+      "hash": "49a4fe16c030daf0c1badc8481686bd4d04a28def1139c16b31b3ba347662d18",
+      "nearest": [
+        {
+          "id": "stress-cancel/original.pdf",
+          "jaccard": 0
+        },
+        {
+          "id": "stress-cancel/change.txt",
+          "jaccard": 0
+        },
+        {
+          "id": "stress-split-date/appointment.pdf",
+          "jaccard": 0
+        }
+      ],
+      "manualReview": false
+    },
+    {
+      "id": "v2n-14/adhesive-scheduling-note.pdf",
+      "hash": "cb1b17718ea3522650681296372d6a086edfd90e2bf47bc3aef44fda37f479a8",
+      "nearest": [
+        {
+          "id": "stress-cancel/original.pdf",
+          "jaccard": 0
+        },
+        {
+          "id": "stress-cancel/change.txt",
+          "jaccard": 0
+        },
+        {
+          "id": "stress-split-date/appointment.pdf",
+          "jaccard": 0
+        }
+      ],
+      "manualReview": false
+    },
+    {
+      "id": "v2n-15/ramp-card.txt",
+      "hash": "078047a459eccc230a231788dd42b96755b0262c4f78d9f8618c9075f2c50c18",
+      "nearest": [
+        {
+          "id": "stress-prerequisites/conditional.txt",
+          "jaccard": 0.022727272727272728
+        },
+        {
+          "id": "stress-cancel/original.pdf",
+          "jaccard": 0
+        },
+        {
+          "id": "stress-cancel/change.txt",
+          "jaccard": 0
+        }
+      ],
+      "manualReview": false
+    },
+    {
+      "id": "v2n-15/custody-register.txt",
+      "hash": "0f4754b0fc918881f42ad13e3ed09a58b59d3441fad1c6ab44ceab335de1df68",
+      "nearest": [
+        {
+          "id": "stress-cancel/original.pdf",
+          "jaccard": 0
+        },
+        {
+          "id": "stress-cancel/change.txt",
+          "jaccard": 0
+        },
+        {
+          "id": "stress-split-date/appointment.pdf",
+          "jaccard": 0
+        }
+      ],
+      "manualReview": false
+    },
+    {
+      "id": "v2n-16/job-output.pdf",
+      "hash": "7ab1490e02365c9d27b04de678a6333a46e0642284599a6c8642e8bf49be5b13",
+      "nearest": [
+        {
+          "id": "m5-06/lobby-kiosk.txt",
+          "jaccard": 0.015625
+        },
+        {
+          "id": "stress-cancel/original.pdf",
+          "jaccard": 0
+        },
+        {
+          "id": "stress-cancel/change.txt",
+          "jaccard": 0
+        }
+      ],
+      "manualReview": false
+    }
+  ]
+}

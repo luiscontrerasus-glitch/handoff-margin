@@ -1,0 +1,1713 @@
+[
+  {
+    "version": 1,
+    "packetId": "stress-cancel",
+    "split": "development",
+    "scenarioFamily": "cancellation-notice",
+    "templateFamily": "text-layer-checklist",
+    "sourceTemplateFamilies": [
+      "text-layer-checklist",
+      "short-visit-update"
+    ],
+    "review": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "tasks": [
+      {
+        "id": "clover",
+        "kind": "attend",
+        "entity": "Clover Clinic appointment",
+        "visitId": "C-21",
+        "expectedState": "cancelled",
+        "date": "2026-12-09",
+        "phone": null,
+        "location": null,
+        "evidence": [
+          {
+            "filename": "original.pdf",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 69,
+            "quote": "Visit C-21. Attend the Clover Clinic appointment on December 9, 2026."
+          }
+        ]
+      },
+      {
+        "id": "voucher",
+        "kind": "print",
+        "entity": "intake voucher",
+        "expectedState": "ready_for_review",
+        "date": null,
+        "phone": null,
+        "location": null,
+        "evidence": [
+          {
+            "filename": "original.pdf",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 25,
+            "quote": "Print the intake voucher."
+          }
+        ]
+      }
+    ],
+    "findings": [
+      {
+        "type": "cancellation",
+        "field": "cancellation",
+        "taskIds": [
+          "clover"
+        ],
+        "searchedScope": null,
+        "evidence": [
+          {
+            "filename": "change.txt",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 29,
+            "quote": "Visit C-21 has been canceled."
+          }
+        ]
+      }
+    ],
+    "excluded": [
+      {
+        "id": "cancellation-notice",
+        "reason": "A cancellation notice changes the existing visit status. It is not a new logistics task.",
+        "evidence": [
+          {
+            "filename": "change.txt",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 29,
+            "quote": "Visit C-21 has been canceled."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": 1,
+    "packetId": "stress-split-date",
+    "split": "development",
+    "scenarioFamily": "fragmented-field-layout",
+    "templateFamily": "text-layer-labeled-fields",
+    "sourceTemplateFamilies": [
+      "text-layer-labeled-fields"
+    ],
+    "review": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "tasks": [
+      {
+        "id": "ivy",
+        "kind": "attend",
+        "entity": "Ivy Clinic follow-up",
+        "visitId": "D-22",
+        "expectedState": "ready_for_review",
+        "date": "2026-12-11",
+        "phone": null,
+        "location": "East Hall",
+        "evidence": [
+          {
+            "filename": "appointment.pdf",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 44,
+            "quote": "Visit D-22. Attend the Ivy Clinic follow-up."
+          },
+          {
+            "filename": "appointment.pdf",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 18,
+            "quote": "Date: December 11,"
+          },
+          {
+            "filename": "appointment.pdf",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 4,
+            "quote": "2026"
+          },
+          {
+            "filename": "appointment.pdf",
+            "page": 1,
+            "line": 5,
+            "start": 0,
+            "end": 19,
+            "quote": "Location: East Hall"
+          }
+        ]
+      }
+    ],
+    "findings": [],
+    "excluded": []
+  },
+  {
+    "version": 1,
+    "packetId": "stress-issue-date",
+    "split": "development",
+    "scenarioFamily": "dated-but-uncorrected",
+    "templateFamily": "dated-visit-instruction",
+    "sourceTemplateFamilies": [
+      "dated-visit-instruction",
+      "inline-visit-instruction"
+    ],
+    "review": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "tasks": [
+      {
+        "id": "early",
+        "kind": "attend",
+        "entity": "Spruce Clinic follow-up",
+        "visitId": "F-23",
+        "expectedState": "needs_clarification",
+        "date": "2026-12-10",
+        "phone": null,
+        "location": null,
+        "evidence": [
+          {
+            "filename": "sheet.txt",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 68,
+            "quote": "Visit F-23. Attend the Spruce Clinic follow-up on December 10, 2026."
+          }
+        ]
+      },
+      {
+        "id": "late",
+        "kind": "attend",
+        "entity": "Spruce Clinic follow-up",
+        "visitId": "F-23",
+        "expectedState": "needs_clarification",
+        "date": "2026-12-13",
+        "phone": null,
+        "location": null,
+        "evidence": [
+          {
+            "filename": "later.txt",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 68,
+            "quote": "Visit F-23. Attend the Spruce Clinic follow-up on December 13, 2026."
+          }
+        ]
+      }
+    ],
+    "findings": [
+      {
+        "type": "contradiction",
+        "field": "date",
+        "taskIds": [
+          "early",
+          "late"
+        ],
+        "searchedScope": null,
+        "evidence": []
+      }
+    ],
+    "excluded": []
+  },
+  {
+    "version": 1,
+    "packetId": "stress-locations",
+    "split": "development",
+    "scenarioFamily": "inline-alternating-rooms",
+    "templateFamily": "inline-visit-instruction",
+    "sourceTemplateFamilies": [
+      "inline-visit-instruction"
+    ],
+    "review": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "tasks": [
+      {
+        "id": "room-a",
+        "kind": "attend",
+        "entity": "Aspen Clinic appointment",
+        "visitId": "L-24",
+        "expectedState": "needs_clarification",
+        "date": "2026-12-10",
+        "phone": null,
+        "location": "Room A",
+        "evidence": [
+          {
+            "filename": "check-in.txt",
+            "page": 1,
+            "line": 1,
+            "start": 0,
+            "end": 79,
+            "quote": "Visit L-24. Attend the Aspen Clinic appointment at Room A on December 10, 2026."
+          }
+        ]
+      },
+      {
+        "id": "room-b",
+        "kind": "attend",
+        "entity": "Aspen Clinic appointment",
+        "visitId": "L-24",
+        "expectedState": "needs_clarification",
+        "date": "2026-12-10",
+        "phone": null,
+        "location": "Room B",
+        "evidence": [
+          {
+            "filename": "check-in.txt",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 79,
+            "quote": "Visit L-24. Attend the Aspen Clinic appointment at Room B on December 10, 2026."
+          }
+        ]
+      }
+    ],
+    "findings": [
+      {
+        "type": "contradiction",
+        "field": "location",
+        "taskIds": [
+          "room-a",
+          "room-b"
+        ],
+        "searchedScope": null,
+        "evidence": []
+      }
+    ],
+    "excluded": []
+  },
+  {
+    "version": 1,
+    "packetId": "stress-prerequisites",
+    "split": "development",
+    "scenarioFamily": "prefix-and-suffix-conditions",
+    "templateFamily": "conditional-action-list",
+    "sourceTemplateFamilies": [
+      "conditional-action-list"
+    ],
+    "review": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "tasks": [
+      {
+        "id": "form",
+        "kind": "bring",
+        "entity": "loan form",
+        "expectedState": "needs_clarification",
+        "date": null,
+        "phone": null,
+        "location": null,
+        "evidence": [
+          {
+            "filename": "conditional.txt",
+            "page": 1,
+            "line": 1,
+            "start": 0,
+            "end": 58,
+            "quote": "Only if the desk confirms the pickup, bring the loan form."
+          }
+        ]
+      },
+      {
+        "id": "wheelchair",
+        "kind": "pick_up",
+        "entity": "wheelchair",
+        "expectedState": "needs_clarification",
+        "date": null,
+        "phone": null,
+        "location": null,
+        "evidence": [
+          {
+            "filename": "conditional.txt",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 62,
+            "quote": "Collect the wheelchair unless the desk calls to cancel pickup."
+          }
+        ]
+      },
+      {
+        "id": "voucher",
+        "kind": "print",
+        "entity": "delivery voucher",
+        "expectedState": "ready_for_review",
+        "date": null,
+        "phone": null,
+        "location": null,
+        "evidence": [
+          {
+            "filename": "conditional.txt",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 27,
+            "quote": "Print the delivery voucher."
+          }
+        ]
+      }
+    ],
+    "findings": [
+      {
+        "type": "ambiguity",
+        "field": "condition",
+        "taskIds": [
+          "form"
+        ],
+        "searchedScope": null,
+        "evidence": []
+      },
+      {
+        "type": "ambiguity",
+        "field": "condition",
+        "taskIds": [
+          "wheelchair"
+        ],
+        "searchedScope": null,
+        "evidence": []
+      }
+    ],
+    "excluded": []
+  },
+  {
+    "version": 1,
+    "packetId": "stress-paraphrase",
+    "split": "development",
+    "scenarioFamily": "unseen-logistics-verbs",
+    "templateFamily": "unlabelled-logistics-list",
+    "sourceTemplateFamilies": [
+      "unlabelled-logistics-list",
+      "inline-visit-instruction"
+    ],
+    "review": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "tasks": [
+      {
+        "id": "iris",
+        "kind": "attend",
+        "entity": "Iris Clinic appointment",
+        "visitId": "P-25",
+        "expectedState": "ready_for_review",
+        "date": "2026-12-12",
+        "phone": null,
+        "location": null,
+        "evidence": [
+          {
+            "filename": "directions.txt",
+            "page": 1,
+            "line": 1,
+            "start": 0,
+            "end": 67,
+            "quote": "Visit P-25. Go to the Iris Clinic appointment on December 12, 2026."
+          }
+        ]
+      },
+      {
+        "id": "parking",
+        "kind": "bring",
+        "entity": "parking voucher",
+        "expectedState": "ready_for_review",
+        "date": null,
+        "phone": null,
+        "location": "Reception",
+        "evidence": [
+          {
+            "filename": "directions.txt",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 44,
+            "quote": "Take along the parking voucher to Reception."
+          }
+        ]
+      },
+      {
+        "id": "email",
+        "kind": "submit",
+        "entity": "travel authorization form",
+        "expectedState": "ready_for_review",
+        "date": null,
+        "phone": null,
+        "location": "the office",
+        "evidence": [
+          {
+            "filename": "directions.txt",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 57,
+            "quote": "Please email the travel authorization form to the office."
+          }
+        ]
+      }
+    ],
+    "findings": [],
+    "excluded": []
+  },
+  {
+    "version": 1,
+    "packetId": "stress-bullets",
+    "split": "development",
+    "scenarioFamily": "numbered-paperwork-pdf",
+    "templateFamily": "text-layer-checklist",
+    "sourceTemplateFamilies": [
+      "text-layer-checklist",
+      "numbered-action-list"
+    ],
+    "review": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "tasks": [
+      {
+        "id": "print",
+        "kind": "print",
+        "entity": "transit permit",
+        "expectedState": "ready_for_review",
+        "date": null,
+        "phone": null,
+        "location": null,
+        "evidence": [
+          {
+            "filename": "numbered.pdf",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 32,
+            "quote": "1. Print out the transit permit."
+          }
+        ]
+      },
+      {
+        "id": "bring",
+        "kind": "bring",
+        "entity": "visitor voucher",
+        "expectedState": "ready_for_review",
+        "date": null,
+        "phone": null,
+        "location": "Gate C",
+        "evidence": [
+          {
+            "filename": "numbered.pdf",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 39,
+            "quote": "2. Bring the visitor voucher to Gate C."
+          }
+        ]
+      },
+      {
+        "id": "submit",
+        "kind": "submit",
+        "entity": "transport form",
+        "expectedState": "ready_for_review",
+        "date": null,
+        "phone": null,
+        "location": "Reception",
+        "evidence": [
+          {
+            "filename": "numbered.pdf",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 42,
+            "quote": "3. Submit the transport form to Reception."
+          }
+        ]
+      }
+    ],
+    "findings": [],
+    "excluded": []
+  },
+  {
+    "version": 1,
+    "packetId": "stress-history",
+    "split": "development",
+    "scenarioFamily": "archived-section-followed-by-current",
+    "templateFamily": "history-and-current-headings",
+    "sourceTemplateFamilies": [
+      "history-and-current-headings"
+    ],
+    "review": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "tasks": [
+      {
+        "id": "permit",
+        "kind": "print",
+        "entity": "transport permit",
+        "expectedState": "ready_for_review",
+        "date": null,
+        "phone": null,
+        "location": null,
+        "evidence": [
+          {
+            "filename": "instructions.txt",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 27,
+            "quote": "Print the transport permit."
+          }
+        ]
+      }
+    ],
+    "findings": [],
+    "excluded": [
+      {
+        "id": "historical",
+        "reason": "Instruction appears under previous visits",
+        "evidence": [
+          {
+            "filename": "instructions.txt",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 54,
+            "quote": "Attend the Hill Clinic follow-up on November 19, 2026."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": 1,
+    "packetId": "stress-replacement",
+    "split": "development",
+    "scenarioFamily": "explicit-replaces-statement",
+    "templateFamily": "inline-visit-instruction",
+    "sourceTemplateFamilies": [
+      "inline-visit-instruction",
+      "short-visit-update"
+    ],
+    "review": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "tasks": [
+      {
+        "id": "old",
+        "kind": "attend",
+        "entity": "Prairie Clinic appointment",
+        "visitId": "R-29",
+        "expectedState": "superseded",
+        "date": "2026-12-12",
+        "phone": null,
+        "location": null,
+        "evidence": [
+          {
+            "filename": "first.txt",
+            "page": 1,
+            "line": 1,
+            "start": 0,
+            "end": 71,
+            "quote": "Visit R-29. Attend the Prairie Clinic appointment on December 12, 2026."
+          }
+        ]
+      },
+      {
+        "id": "new",
+        "kind": "attend",
+        "entity": "Prairie Clinic appointment",
+        "visitId": "R-29",
+        "expectedState": "ready_for_review",
+        "date": "2026-12-14",
+        "phone": null,
+        "location": null,
+        "evidence": [
+          {
+            "filename": "correction.txt",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 71,
+            "quote": "Visit R-29. Attend the Prairie Clinic appointment on December 14, 2026."
+          }
+        ]
+      }
+    ],
+    "findings": [
+      {
+        "type": "supersession",
+        "field": "supersession",
+        "taskIds": [
+          "old"
+        ],
+        "searchedScope": null,
+        "evidence": [
+          {
+            "filename": "correction.txt",
+            "page": 1,
+            "line": 1,
+            "start": 0,
+            "end": 72,
+            "quote": "Correction for visit R-29: December 14, 2026 replaces December 12, 2026."
+          }
+        ]
+      }
+    ],
+    "excluded": [
+      {
+        "id": "correction-notice",
+        "reason": "The correction notice establishes precedence but does not issue a separate attendance task.",
+        "evidence": [
+          {
+            "filename": "correction.txt",
+            "page": 1,
+            "line": 1,
+            "start": 0,
+            "end": 72,
+            "quote": "Correction for visit R-29: December 14, 2026 replaces December 12, 2026."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": 1,
+    "packetId": "stress-contact-owner",
+    "split": "development",
+    "scenarioFamily": "department-contact-mismatch",
+    "templateFamily": "unlabelled-logistics-list",
+    "sourceTemplateFamilies": [
+      "unlabelled-logistics-list",
+      "contact-reference-sheet"
+    ],
+    "review": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "tasks": [
+      {
+        "id": "desk",
+        "kind": "call_equipment",
+        "entity": "mobility equipment desk",
+        "expectedState": "needs_clarification",
+        "date": null,
+        "phone": null,
+        "location": null,
+        "evidence": [
+          {
+            "filename": "action.txt",
+            "page": 1,
+            "line": 1,
+            "start": 0,
+            "end": 89,
+            "quote": "Call the mobility equipment desk using the number in the contact box to arrange delivery."
+          }
+        ]
+      }
+    ],
+    "findings": [
+      {
+        "type": "missing_detail",
+        "field": "phone",
+        "taskIds": [
+          "desk"
+        ],
+        "searchedScope": "All documents in the synthetic packet.",
+        "evidence": []
+      }
+    ],
+    "excluded": []
+  },
+  {
+    "version": 1,
+    "packetId": "stress-named-links",
+    "split": "development",
+    "scenarioFamily": "separate-detail-sheet",
+    "templateFamily": "inline-visit-instruction",
+    "sourceTemplateFamilies": [
+      "inline-visit-instruction",
+      "contact-reference-sheet"
+    ],
+    "review": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "tasks": [
+      {
+        "id": "visit",
+        "kind": "attend",
+        "entity": "Vale Clinic appointment",
+        "visitId": "D-31",
+        "expectedState": "ready_for_review",
+        "date": "2026-12-16",
+        "phone": null,
+        "location": null,
+        "evidence": [
+          {
+            "filename": "action.txt",
+            "page": 1,
+            "line": 1,
+            "start": 0,
+            "end": 47,
+            "quote": "Visit D-31. Attend the Vale Clinic appointment."
+          },
+          {
+            "filename": "details.txt",
+            "page": 1,
+            "line": 1,
+            "start": 0,
+            "end": 34,
+            "quote": "Visit D-31 date: December 16, 2026"
+          }
+        ]
+      },
+      {
+        "id": "desk",
+        "kind": "call_equipment",
+        "entity": "loaner desk",
+        "expectedState": "ready_for_review",
+        "date": null,
+        "phone": "2025550182",
+        "location": null,
+        "evidence": [
+          {
+            "filename": "action.txt",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 39,
+            "quote": "Call the loaner desk to confirm pickup."
+          },
+          {
+            "filename": "details.txt",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 33,
+            "quote": "Loaner desk phone: (202) 555-0182"
+          }
+        ]
+      }
+    ],
+    "findings": [],
+    "excluded": []
+  },
+  {
+    "version": 1,
+    "packetId": "stress-wrapped-verb",
+    "split": "development",
+    "scenarioFamily": "multiline-action-without-field-labels",
+    "templateFamily": "text-layer-wrapped-instruction",
+    "sourceTemplateFamilies": [
+      "text-layer-wrapped-instruction"
+    ],
+    "review": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "tasks": [
+      {
+        "id": "bring",
+        "kind": "bring",
+        "entity": "signed transport form",
+        "expectedState": "ready_for_review",
+        "date": null,
+        "phone": null,
+        "location": "the front desk",
+        "evidence": [
+          {
+            "filename": "wrapped.pdf",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 16,
+            "quote": "Bring the signed"
+          },
+          {
+            "filename": "wrapped.pdf",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 33,
+            "quote": "transport form to the front desk."
+          }
+        ]
+      },
+      {
+        "id": "print",
+        "kind": "print",
+        "entity": "loan receipt",
+        "expectedState": "ready_for_review",
+        "date": null,
+        "phone": null,
+        "location": null,
+        "evidence": [
+          {
+            "filename": "wrapped.pdf",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 23,
+            "quote": "Print the loan receipt."
+          }
+        ]
+      }
+    ],
+    "findings": [],
+    "excluded": []
+  },
+  {
+    "version": 1,
+    "packetId": "stress-colloquial-cancel",
+    "split": "development",
+    "scenarioFamily": "unstructured-cancellation-phrase",
+    "templateFamily": "inline-visit-instruction",
+    "sourceTemplateFamilies": [
+      "inline-visit-instruction",
+      "short-visit-update"
+    ],
+    "review": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "tasks": [
+      {
+        "id": "mesa",
+        "kind": "attend",
+        "entity": "Mesa Clinic appointment",
+        "visitId": "C-33",
+        "expectedState": "cancelled",
+        "date": "2026-12-19",
+        "phone": null,
+        "location": null,
+        "evidence": [
+          {
+            "filename": "opening.txt",
+            "page": 1,
+            "line": 1,
+            "start": 0,
+            "end": 68,
+            "quote": "Visit C-33. Attend the Mesa Clinic appointment on December 19, 2026."
+          }
+        ]
+      }
+    ],
+    "findings": [
+      {
+        "type": "cancellation",
+        "field": "cancellation",
+        "taskIds": [
+          "mesa"
+        ],
+        "searchedScope": null,
+        "evidence": [
+          {
+            "filename": "front-desk-note.txt",
+            "page": 1,
+            "line": 1,
+            "start": 0,
+            "end": 39,
+            "quote": "Your appointment for visit C-33 is off."
+          }
+        ]
+      }
+    ],
+    "excluded": [
+      {
+        "id": "cancellation-notice",
+        "reason": "The update is evidence of cancellation, not an actionable instruction.",
+        "evidence": [
+          {
+            "filename": "front-desk-note.txt",
+            "page": 1,
+            "line": 1,
+            "start": 0,
+            "end": 39,
+            "quote": "Your appointment for visit C-33 is off."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": 1,
+    "packetId": "stress-separated-visits",
+    "split": "development",
+    "scenarioFamily": "two-bookings-same-clinic",
+    "templateFamily": "inline-visit-instruction",
+    "sourceTemplateFamilies": [
+      "inline-visit-instruction"
+    ],
+    "review": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "tasks": [
+      {
+        "id": "one",
+        "kind": "attend",
+        "entity": "Coast Clinic follow-up",
+        "visitId": "B-34",
+        "expectedState": "ready_for_review",
+        "date": "2026-12-17",
+        "phone": null,
+        "location": null,
+        "evidence": [
+          {
+            "filename": "upcoming.txt",
+            "page": 1,
+            "line": 1,
+            "start": 0,
+            "end": 67,
+            "quote": "Visit B-34. Attend the Coast Clinic follow-up on December 17, 2026."
+          }
+        ]
+      },
+      {
+        "id": "two",
+        "kind": "attend",
+        "entity": "Coast Clinic follow-up",
+        "visitId": "B-35",
+        "expectedState": "ready_for_review",
+        "date": "2026-12-21",
+        "phone": null,
+        "location": null,
+        "evidence": [
+          {
+            "filename": "upcoming.txt",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 67,
+            "quote": "Visit B-35. Attend the Coast Clinic follow-up on December 21, 2026."
+          }
+        ]
+      }
+    ],
+    "findings": [],
+    "excluded": []
+  },
+  {
+    "version": 1,
+    "packetId": "dev-travel-checkbox",
+    "split": "development",
+    "scenarioFamily": "travel-voucher-checklist",
+    "templateFamily": "text-layer-checklist",
+    "sourceTemplateFamilies": [
+      "text-layer-checklist",
+      "numbered-action-list"
+    ],
+    "review": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "tasks": [
+      {
+        "id": "ride",
+        "kind": "bring",
+        "entity": "transit voucher",
+        "expectedState": "ready_for_review",
+        "date": null,
+        "phone": null,
+        "location": "Gate A",
+        "evidence": [
+          {
+            "filename": "ride-checklist.pdf",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 39,
+            "quote": "1. Bring the transit voucher to Gate A."
+          }
+        ]
+      },
+      {
+        "id": "permit",
+        "kind": "print",
+        "entity": "ride permit",
+        "expectedState": "ready_for_review",
+        "date": null,
+        "phone": null,
+        "location": null,
+        "evidence": [
+          {
+            "filename": "ride-checklist.pdf",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 52,
+            "quote": "2. Print a copy of the ride permit for your records."
+          }
+        ]
+      }
+    ],
+    "findings": [],
+    "excluded": []
+  },
+  {
+    "version": 1,
+    "packetId": "dev-clock-format",
+    "split": "development",
+    "scenarioFamily": "appointment-with-equivalent-clocks",
+    "templateFamily": "inline-visit-instruction",
+    "sourceTemplateFamilies": [
+      "inline-visit-instruction"
+    ],
+    "review": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "tasks": [
+      {
+        "id": "visit",
+        "kind": "attend",
+        "entity": "Walnut Clinic appointment",
+        "visitId": "CX-12",
+        "expectedState": "ready_for_review",
+        "date": "2026-12-18",
+        "phone": null,
+        "location": null,
+        "time": "14:00",
+        "evidence": [
+          {
+            "filename": "calendar.txt",
+            "page": 1,
+            "line": 1,
+            "start": 0,
+            "end": 79,
+            "quote": "Visit CX-12. Attend the Walnut Clinic appointment on December 18, 2026 at 2 PM."
+          },
+          {
+            "filename": "friendly-note.txt",
+            "page": 1,
+            "line": 1,
+            "start": 0,
+            "end": 79,
+            "quote": "Visit CX-12. Go to the Walnut Clinic appointment on December 18, 2026 at 14:00."
+          }
+        ],
+        "actionEvidence": [
+          {
+            "filename": "calendar.txt",
+            "page": 1,
+            "line": 1,
+            "start": 0,
+            "end": 79,
+            "quote": "Visit CX-12. Attend the Walnut Clinic appointment on December 18, 2026 at 2 PM."
+          },
+          {
+            "filename": "friendly-note.txt",
+            "page": 1,
+            "line": 1,
+            "start": 0,
+            "end": 79,
+            "quote": "Visit CX-12. Go to the Walnut Clinic appointment on December 18, 2026 at 14:00."
+          }
+        ],
+        "allEvidenceRequired": false
+      }
+    ],
+    "findings": [],
+    "excluded": []
+  },
+  {
+    "version": 1,
+    "packetId": "dev-ambiguous-dates",
+    "split": "development",
+    "scenarioFamily": "volunteer-front-desk-date-alternatives",
+    "templateFamily": "unlabelled-logistics-list",
+    "sourceTemplateFamilies": [
+      "unlabelled-logistics-list"
+    ],
+    "review": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "tasks": [
+      {
+        "id": "visit",
+        "kind": "attend",
+        "entity": "Reef Clinic appointment",
+        "expectedState": "needs_clarification",
+        "date": null,
+        "phone": null,
+        "location": null,
+        "evidence": [
+          {
+            "filename": "draft.txt",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 57,
+            "quote": "Attend the Reef Clinic appointment on Friday or Saturday."
+          }
+        ]
+      },
+      {
+        "id": "paper",
+        "kind": "bring",
+        "entity": "visitor form",
+        "expectedState": "ready_for_review",
+        "date": null,
+        "phone": null,
+        "location": null,
+        "evidence": [
+          {
+            "filename": "draft.txt",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 23,
+            "quote": "Bring the visitor form."
+          }
+        ]
+      }
+    ],
+    "findings": [
+      {
+        "type": "ambiguity",
+        "field": "date",
+        "taskIds": [
+          "visit"
+        ],
+        "searchedScope": null,
+        "evidence": []
+      }
+    ],
+    "excluded": []
+  },
+  {
+    "version": 1,
+    "packetId": "dev-form-history",
+    "split": "development",
+    "scenarioFamily": "condition-after-a-wrapped-paperwork-line",
+    "templateFamily": "text-layer-wrapped-instruction",
+    "sourceTemplateFamilies": [
+      "text-layer-wrapped-instruction",
+      "text-layer-labeled-fields"
+    ],
+    "review": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "tasks": [
+      {
+        "id": "permit",
+        "kind": "bring",
+        "entity": "signed parking permit",
+        "expectedState": "needs_clarification",
+        "date": null,
+        "phone": null,
+        "location": "Gate D",
+        "evidence": [
+          {
+            "filename": "transport.pdf",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 16,
+            "quote": "Bring the signed"
+          },
+          {
+            "filename": "transport.pdf",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 25,
+            "quote": "parking permit to Gate D."
+          },
+          {
+            "filename": "transport.pdf",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 54,
+            "quote": "Condition: The garage has issued a replacement permit."
+          }
+        ]
+      },
+      {
+        "id": "receipt",
+        "kind": "print",
+        "entity": "parking receipt",
+        "expectedState": "ready_for_review",
+        "date": null,
+        "phone": null,
+        "location": null,
+        "evidence": [
+          {
+            "filename": "transport.pdf",
+            "page": 1,
+            "line": 5,
+            "start": 0,
+            "end": 26,
+            "quote": "Print the parking receipt."
+          }
+        ]
+      }
+    ],
+    "findings": [
+      {
+        "type": "ambiguity",
+        "field": "condition",
+        "taskIds": [
+          "permit"
+        ],
+        "searchedScope": null,
+        "evidence": [
+          {
+            "filename": "transport.pdf",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 54,
+            "quote": "Condition: The garage has issued a replacement permit."
+          }
+        ]
+      }
+    ],
+    "excluded": []
+  },
+  {
+    "version": 1,
+    "packetId": "dev-equipment-two-phones",
+    "split": "development",
+    "scenarioFamily": "same-desk-with-two-explicit-numbers",
+    "templateFamily": "unlabelled-logistics-list",
+    "sourceTemplateFamilies": [
+      "unlabelled-logistics-list"
+    ],
+    "review": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "tasks": [
+      {
+        "id": "a",
+        "kind": "call_equipment",
+        "entity": "loaner desk",
+        "expectedState": "needs_clarification",
+        "date": null,
+        "phone": "2025550133",
+        "location": null,
+        "evidence": [
+          {
+            "filename": "loan-slip.txt",
+            "page": 1,
+            "line": 1,
+            "start": 0,
+            "end": 55,
+            "quote": "Call the loaner desk at 202-555-0133 to confirm pickup."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "kind": "call_equipment",
+        "entity": "loaner desk",
+        "expectedState": "needs_clarification",
+        "date": null,
+        "phone": "2025550166",
+        "location": null,
+        "evidence": [
+          {
+            "filename": "dispatch-note.txt",
+            "page": 1,
+            "line": 1,
+            "start": 0,
+            "end": 55,
+            "quote": "Call the loaner desk at 202-555-0166 to confirm pickup."
+          }
+        ]
+      }
+    ],
+    "findings": [
+      {
+        "type": "contradiction",
+        "field": "phone",
+        "taskIds": [
+          "a",
+          "b"
+        ],
+        "searchedScope": null,
+        "evidence": []
+      }
+    ],
+    "excluded": []
+  },
+  {
+    "version": 1,
+    "packetId": "dev-distinct-equipment",
+    "split": "development",
+    "scenarioFamily": "two-borrowed-items-different-destinations",
+    "templateFamily": "unlabelled-logistics-list",
+    "sourceTemplateFamilies": [
+      "unlabelled-logistics-list"
+    ],
+    "review": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "tasks": [
+      {
+        "id": "walker",
+        "kind": "pick_up",
+        "entity": "walker",
+        "expectedState": "ready_for_review",
+        "date": null,
+        "phone": null,
+        "location": "Room F",
+        "evidence": [
+          {
+            "filename": "returns.txt",
+            "page": 1,
+            "line": 1,
+            "start": 0,
+            "end": 31,
+            "quote": "Collect the walker from Room F."
+          }
+        ]
+      },
+      {
+        "id": "chair",
+        "kind": "pick_up",
+        "entity": "wheelchair",
+        "expectedState": "ready_for_review",
+        "date": null,
+        "phone": null,
+        "location": "Room G",
+        "evidence": [
+          {
+            "filename": "returns.txt",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 35,
+            "quote": "Pick up the wheelchair from Room G."
+          }
+        ]
+      }
+    ],
+    "findings": [],
+    "excluded": []
+  },
+  {
+    "version": 1,
+    "packetId": "dev-unsigned-reroute",
+    "split": "development",
+    "scenarioFamily": "separate-reception-note-without-confirmation",
+    "templateFamily": "inline-visit-instruction",
+    "sourceTemplateFamilies": [
+      "inline-visit-instruction",
+      "unlabelled-logistics-list"
+    ],
+    "review": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "tasks": [
+      {
+        "id": "visit",
+        "kind": "attend",
+        "entity": "Dune Clinic appointment",
+        "visitId": "RX-94",
+        "expectedState": "needs_clarification",
+        "date": "2026-12-20",
+        "phone": null,
+        "location": null,
+        "evidence": [
+          {
+            "filename": "visitor-instructions.txt",
+            "page": 1,
+            "line": 1,
+            "start": 0,
+            "end": 70,
+            "quote": "Visit RX-94. Attend your Dune Clinic appointment on December 20, 2026."
+          }
+        ]
+      },
+      {
+        "id": "permit",
+        "kind": "bring",
+        "entity": "transport permit",
+        "expectedState": "ready_for_review",
+        "date": null,
+        "phone": null,
+        "location": null,
+        "evidence": [
+          {
+            "filename": "visitor-instructions.txt",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 27,
+            "quote": "Bring the transport permit."
+          }
+        ]
+      }
+    ],
+    "findings": [
+      {
+        "type": "missing_detail",
+        "field": "location",
+        "taskIds": [
+          "visit"
+        ],
+        "searchedScope": "All documents in the synthetic packet.",
+        "evidence": [
+          {
+            "filename": "visitor-instructions.txt",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 13,
+            "quote": "Location: TBA"
+          }
+        ]
+      }
+    ],
+    "excluded": []
+  },
+  {
+    "version": 1,
+    "packetId": "dev-narrative-directive",
+    "split": "development",
+    "scenarioFamily": "written-in-third-person",
+    "templateFamily": "coordinator-prose-note",
+    "sourceTemplateFamilies": [
+      "coordinator-prose-note"
+    ],
+    "review": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "tasks": [
+      {
+        "id": "book",
+        "kind": "schedule",
+        "entity": "Oak Clinic follow-up",
+        "expectedState": "ready_for_review",
+        "date": null,
+        "phone": null,
+        "location": null,
+        "evidence": [
+          {
+            "filename": "coordinator-note.txt",
+            "page": 1,
+            "line": 1,
+            "start": 0,
+            "end": 62,
+            "quote": "The family coordinator should arrange an Oak Clinic follow-up."
+          }
+        ]
+      },
+      {
+        "id": "form",
+        "kind": "submit",
+        "entity": "authorization form",
+        "expectedState": "ready_for_review",
+        "date": null,
+        "phone": null,
+        "location": "reception",
+        "evidence": [
+          {
+            "filename": "coordinator-note.txt",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 50,
+            "quote": "Please return the authorization form to reception."
+          }
+        ]
+      }
+    ],
+    "findings": [],
+    "excluded": []
+  },
+  {
+    "version": 1,
+    "packetId": "dev-conditional-stop",
+    "split": "development",
+    "scenarioFamily": "pickup-paired-with-a-conditional-prohibition",
+    "templateFamily": "unlabelled-logistics-list",
+    "sourceTemplateFamilies": [
+      "unlabelled-logistics-list",
+      "conditional-action-list"
+    ],
+    "review": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "tasks": [
+      {
+        "id": "walker",
+        "kind": "pick_up",
+        "entity": "walker",
+        "expectedState": "needs_clarification",
+        "date": null,
+        "phone": null,
+        "location": "service window",
+        "evidence": [
+          {
+            "filename": "supply-release.txt",
+            "page": 1,
+            "line": 1,
+            "start": 0,
+            "end": 43,
+            "quote": "Pick up the walker from the service window."
+          }
+        ]
+      }
+    ],
+    "findings": [
+      {
+        "type": "ambiguity",
+        "field": "authority",
+        "taskIds": [
+          "walker"
+        ],
+        "searchedScope": null,
+        "evidence": [
+          {
+            "filename": "service-note.txt",
+            "page": 1,
+            "line": 1,
+            "start": 0,
+            "end": 77,
+            "quote": "Do not pick up the walker unless the service window confirms the reservation."
+          }
+        ]
+      }
+    ],
+    "excluded": [
+      {
+        "id": "conditional-prohibition",
+        "reason": "The prohibition restricts the original pickup. It is not a second positive pickup task.",
+        "evidence": [
+          {
+            "filename": "service-note.txt",
+            "page": 1,
+            "line": 1,
+            "start": 0,
+            "end": 77,
+            "quote": "Do not pick up the walker unless the service window confirms the reservation."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": 1,
+    "packetId": "dev-explicit-non-logistics",
+    "split": "development",
+    "scenarioFamily": "clinical-content-next-to-a-form-request",
+    "templateFamily": "unlabelled-logistics-list",
+    "sourceTemplateFamilies": [
+      "unlabelled-logistics-list"
+    ],
+    "review": {
+      "status": "provisional",
+      "origin": "developer_reviewed_synthetic",
+      "annotators": [],
+      "decisions": []
+    },
+    "tasks": [
+      {
+        "id": "print",
+        "kind": "print",
+        "entity": "blank parking permit",
+        "expectedState": "ready_for_review",
+        "date": null,
+        "phone": null,
+        "location": null,
+        "evidence": [
+          {
+            "filename": "scope-example.txt",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 31,
+            "quote": "Print the blank parking permit."
+          }
+        ]
+      }
+    ],
+    "findings": [],
+    "excluded": [
+      {
+        "id": "out-of-scope",
+        "reason": "This line concerns clinical medication discussion",
+        "evidence": [
+          {
+            "filename": "scope-example.txt",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 39,
+            "quote": "Discuss medication with your care team."
+          }
+        ]
+      }
+    ]
+  }
+]

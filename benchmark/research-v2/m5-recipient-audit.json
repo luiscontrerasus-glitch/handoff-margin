@@ -1,0 +1,8 @@
+[
+  {"packetId":"m5-05","taskId":"consent","recipient":"the access desk","rationale":"The conditional submission states the access desk as its explicit endpoint."},
+  {"packetId":"m5-06","taskId":"receipt","recipient":"the kiosk attendant","rationale":"The delivery imperative names the recipient in the action span."},
+  {"packetId":"m5-09","taskId":"inventory","recipient":"the stock desk","rationale":"The return instruction names the stock desk even though the callback is pending."},
+  {"packetId":"m5-13","taskId":"voucher","recipient":"Permit Dispatch","rationale":"The forwarding instruction explicitly names Permit Dispatch."},
+  {"packetId":"m5-19","taskId":"affidavit","recipient":"the River Desk","rationale":"The applicable destination is stated even while the prerequisite is unresolved."},
+  {"packetId":"m5-28","taskId":"signed-stub","recipient":"the Morrow Office inbox","rationale":"The source explicitly names the submission inbox."}
+]

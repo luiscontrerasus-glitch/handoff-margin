@@ -1,0 +1,4 @@
+DIRECTORY EXTRACT / FOR THE SAME CALLBACK
+Routing field  : rental bench line
+Published phone: 202-555-0143
+Dispatch note: use this active number for the rental bench callback. Both copies are current.

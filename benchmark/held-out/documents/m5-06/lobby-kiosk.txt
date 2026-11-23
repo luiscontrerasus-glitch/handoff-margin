@@ -1,0 +1,5 @@
+╔═ LOBBY KIOSK COPY ═╗
+A  ›  Get a hard copy of the lobby pass.
+B  ›  Deliver the signer receipt to the kiosk attendant.
+C  ›  An escort token was collected yesterday.
+╚════════════════════╝

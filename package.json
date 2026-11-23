@@ -1,0 +1,39 @@
+{
+  "name": "carerelay",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "check": "node scripts/check-fixtures.mjs",
+    "typecheck": "tsc",
+    "test": "node --test tests/*.test.ts",
+    "test:browser": "node --test tests/browser/*.test.ts",
+    "extract": "node scripts/extract.ts",
+    "benchmark:check": "node scripts/check-benchmark.ts",
+    "benchmark:replay": "node scripts/replay.ts",
+    "benchmark:stress": "node scripts/run-stress.ts",
+    "benchmark:score": "node scripts/score.ts",
+    "benchmark:qwen": "node scripts/run-qwen.ts",
+    "benchmark:development": "node scripts/run-development.ts",
+    "benchmark:verify-development": "node scripts/verify-development.ts",
+    "benchmark:held-out": "node scripts/run-held-out.ts",
+    "benchmark:verify-held-out": "node scripts/run-held-out.ts verify",
+    "benchmark:audit-m5": "node scripts/m5-loss-audit.ts",
+    "benchmark:research-v2": "node scripts/research-v2-study.ts",
+    "benchmark:research-v3": "node scripts/research-v3-study.ts",
+    "preview:review": "node scripts/review-preview.ts",
+    "preview:demo": "node scripts/preview-demo.ts"
+  },
+  "dependencies": {
+    "pdfjs-dist": "5.4.449",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "playwright": "1.65.1",
+    "typescript": "5.9.3"
+  }
+}

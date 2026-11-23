@@ -1,0 +1,299 @@
+{
+  "prior": {
+    "unit": "ms",
+    "node": "v24.14.1",
+    "peakWorkingSetMiB": 150.25390625,
+    "packets": [
+      {
+        "id": "v2n-01",
+        "parseMs": 0.7739999999994325,
+        "frozenRulesMs": 38.95840000000317,
+        "frozenClassifierMs": 4.3800999999803025,
+        "frozenQwenVerifyMs": 2.1823999999905936,
+        "qwenMs": 8598.006999999998,
+        "qwenFailure": null,
+        "v2RulesMs": 2.2739000000001397,
+        "v2HybridVerificationMs": 13.155999999988126,
+        "withoutCompletenessMs": 1.2998000000079628
+      },
+      {
+        "id": "v2n-02",
+        "parseMs": 0.09509999999863794,
+        "frozenRulesMs": 1.0793999999877997,
+        "frozenClassifierMs": 0.32110000000102445,
+        "frozenQwenVerifyMs": 0.3608000000240281,
+        "qwenMs": 8959.686699999998,
+        "qwenFailure": null,
+        "v2RulesMs": 0.23140000001876615,
+        "v2HybridVerificationMs": 1.7263000000093598,
+        "withoutCompletenessMs": 0.2858000000123866
+      },
+      {
+        "id": "v2n-03",
+        "parseMs": 751.0339999999997,
+        "frozenRulesMs": 5.4024999999965075,
+        "frozenClassifierMs": 4.507099999987986,
+        "frozenQwenVerifyMs": 4.221799999999348,
+        "qwenMs": 16646.433900000004,
+        "qwenFailure": null,
+        "v2RulesMs": 2.8148999999975786,
+        "v2HybridVerificationMs": 3.2955000000074506,
+        "withoutCompletenessMs": 3.197100000019418
+      },
+      {
+        "id": "v2n-04",
+        "parseMs": 0.07349999999860302,
+        "frozenRulesMs": 0.7106999999959953,
+        "frozenClassifierMs": 0.5317999999970198,
+        "frozenQwenVerifyMs": 0.24440000002505258,
+        "qwenMs": 12123.168900000004,
+        "qwenFailure": null,
+        "v2RulesMs": 0.3338999999978114,
+        "v2HybridVerificationMs": 0.684899999992922,
+        "withoutCompletenessMs": 0.8016000000061467
+      },
+      {
+        "id": "v2n-05",
+        "parseMs": 0.252200000000812,
+        "frozenRulesMs": 8.44560000000638,
+        "frozenClassifierMs": 0.739899999985937,
+        "frozenQwenVerifyMs": 0.27350000001024455,
+        "qwenMs": 7098.297000000006,
+        "qwenFailure": null,
+        "v2RulesMs": 0.17949999999837019,
+        "v2HybridVerificationMs": 3.3332999999984168,
+        "withoutCompletenessMs": 0.21309999999357387
+      },
+      {
+        "id": "v2n-06",
+        "parseMs": 15.572100000001228,
+        "frozenRulesMs": 0.2761000000173226,
+        "frozenClassifierMs": 0.3371000000042841,
+        "frozenQwenVerifyMs": 0.1698999999789521,
+        "qwenMs": 6650.4742000000115,
+        "qwenFailure": null,
+        "v2RulesMs": 0.10169999999925494,
+        "v2HybridVerificationMs": 0.21890000000712462,
+        "withoutCompletenessMs": 0.14629999999306165
+      },
+      {
+        "id": "v2n-07",
+        "parseMs": 0.1007000000008702,
+        "frozenRulesMs": 0.22690000000875443,
+        "frozenClassifierMs": 0.9453999999968801,
+        "frozenQwenVerifyMs": 0.24699999997392297,
+        "qwenMs": 16757.6642,
+        "qwenFailure": null,
+        "v2RulesMs": 0.146100000012666,
+        "v2HybridVerificationMs": 0.40899999998509884,
+        "withoutCompletenessMs": 0.18540000001667067
+      },
+      {
+        "id": "v2n-08",
+        "parseMs": 7.29910000000018,
+        "frozenRulesMs": 2.0628000000142492,
+        "frozenClassifierMs": 1.575699999986682,
+        "frozenQwenVerifyMs": 0.9804999999760184,
+        "qwenMs": 28717.5818,
+        "qwenFailure": null,
+        "v2RulesMs": 0.8760000000183936,
+        "v2HybridVerificationMs": 1.427899999980582,
+        "withoutCompletenessMs": 1.1472000000067055
+      },
+      {
+        "id": "v2n-09",
+        "parseMs": 0.07669999999961874,
+        "frozenRulesMs": 3.724099999992177,
+        "frozenClassifierMs": 1.7318999999843072,
+        "frozenQwenVerifyMs": 0.9957999999751337,
+        "qwenMs": 33914.417799999996,
+        "qwenFailure": null,
+        "v2RulesMs": 0.4958000000042375,
+        "v2HybridVerificationMs": 1.4732000000076368,
+        "withoutCompletenessMs": 0.4818999999843072
+      },
+      {
+        "id": "v2n-10",
+        "parseMs": 7.277399999999034,
+        "frozenRulesMs": 0.13630000001285225,
+        "frozenClassifierMs": 0.23920000001089647,
+        "frozenQwenVerifyMs": 0.07019999995827675,
+        "qwenMs": 13635.37599999999,
+        "qwenFailure": null,
+        "v2RulesMs": 0.21630000000004657,
+        "v2HybridVerificationMs": 0.25260000000707805,
+        "withoutCompletenessMs": 0.21919999999227002
+      },
+      {
+        "id": "v2n-11",
+        "parseMs": 0.04100000000107684,
+        "frozenRulesMs": 0.1434000000008382,
+        "frozenClassifierMs": 0.2111999999906402,
+        "frozenQwenVerifyMs": 0.46990000002551824,
+        "qwenMs": 6214.011200000008,
+        "qwenFailure": null,
+        "v2RulesMs": 0.21600000001490116,
+        "v2HybridVerificationMs": 0.42819999999483116,
+        "withoutCompletenessMs": 0.2872999999963213
+      },
+      {
+        "id": "v2n-12",
+        "parseMs": 6.929300000001604,
+        "frozenRulesMs": 2.212999999988824,
+        "frozenClassifierMs": 1.505700000008801,
+        "frozenQwenVerifyMs": 1.2805999999982305,
+        "qwenMs": 7645.128800000006,
+        "qwenFailure": null,
+        "v2RulesMs": 0.40770000001066364,
+        "v2HybridVerificationMs": 0.7778000000107568,
+        "withoutCompletenessMs": 0.5996999999915715
+      },
+      {
+        "id": "v2n-13",
+        "parseMs": 0.0727999999999156,
+        "frozenRulesMs": 0.27309999999124557,
+        "frozenClassifierMs": 0.8628000000026077,
+        "frozenQwenVerifyMs": 0.17129999998724088,
+        "qwenMs": 9460.4332,
+        "qwenFailure": null,
+        "v2RulesMs": 0.20130000001518056,
+        "v2HybridVerificationMs": 0.32680000000982545,
+        "withoutCompletenessMs": 0.2529999999969732
+      },
+      {
+        "id": "v2n-14",
+        "parseMs": 6.315300000000207,
+        "frozenRulesMs": 0.6522000000113621,
+        "frozenClassifierMs": 0.5437000000092667,
+        "frozenQwenVerifyMs": 0.22240000002784654,
+        "qwenMs": 7095.371600000013,
+        "qwenFailure": null,
+        "v2RulesMs": 0.15080000000307336,
+        "v2HybridVerificationMs": 0.31859999999869615,
+        "withoutCompletenessMs": 0.27059999998891726
+      },
+      {
+        "id": "v2n-15",
+        "parseMs": 0.06759999999849242,
+        "frozenRulesMs": 0.5007000000041444,
+        "frozenClassifierMs": 0.3864999999932479,
+        "frozenQwenVerifyMs": 0.1810000000114087,
+        "qwenMs": 13423.13010000001,
+        "qwenFailure": null,
+        "v2RulesMs": 0.17019999999320135,
+        "v2HybridVerificationMs": 0.3812000000034459,
+        "withoutCompletenessMs": 0.18739999999525025
+      },
+      {
+        "id": "v2n-16",
+        "parseMs": 6.676499999999578,
+        "frozenRulesMs": 0.21959999998216517,
+        "frozenClassifierMs": 0.21599999998579733,
+        "frozenQwenVerifyMs": 0.09419999996316619,
+        "qwenMs": 733.6536999999953,
+        "qwenFailure": null,
+        "v2RulesMs": 0.03940000000875443,
+        "v2HybridVerificationMs": 0.09479999999166466,
+        "withoutCompletenessMs": 0.08239999998477288
+      }
+    ]
+  },
+  "packets": [
+    {
+      "id": "v2n-01",
+      "v3RulesMs": 60.76800000000003,
+      "v3HybridMs": 6.211399999999912,
+      "qwenMs": 8598.006999999998
+    },
+    {
+      "id": "v2n-02",
+      "v3RulesMs": 2.265199999999936,
+      "v3HybridMs": 1.0394000000000005,
+      "qwenMs": 8959.686699999998
+    },
+    {
+      "id": "v2n-03",
+      "v3RulesMs": 6.610500000000002,
+      "v3HybridMs": 5.105299999999943,
+      "qwenMs": 16646.433900000004
+    },
+    {
+      "id": "v2n-04",
+      "v3RulesMs": 1.0856999999999744,
+      "v3HybridMs": 0.8617000000000417,
+      "qwenMs": 12123.168900000004
+    },
+    {
+      "id": "v2n-05",
+      "v3RulesMs": 6.484200000000101,
+      "v3HybridMs": 1.040300000000002,
+      "qwenMs": 7098.297000000006
+    },
+    {
+      "id": "v2n-06",
+      "v3RulesMs": 1.067199999999957,
+      "v3HybridMs": 0.9918999999999869,
+      "qwenMs": 6650.4742000000115
+    },
+    {
+      "id": "v2n-07",
+      "v3RulesMs": 0.554300000000012,
+      "v3HybridMs": 0.5643000000000029,
+      "qwenMs": 16757.6642
+    },
+    {
+      "id": "v2n-08",
+      "v3RulesMs": 4.7724000000000615,
+      "v3HybridMs": 2.6462000000000216,
+      "qwenMs": 28717.5818
+    },
+    {
+      "id": "v2n-09",
+      "v3RulesMs": 3.376600000000053,
+      "v3HybridMs": 3.383100000000013,
+      "qwenMs": 33914.417799999996
+    },
+    {
+      "id": "v2n-10",
+      "v3RulesMs": 0.6968999999999141,
+      "v3HybridMs": 0.7590000000000146,
+      "qwenMs": 13635.37599999999
+    },
+    {
+      "id": "v2n-11",
+      "v3RulesMs": 0.6063000000000329,
+      "v3HybridMs": 0.9775999999999385,
+      "qwenMs": 6214.011200000008
+    },
+    {
+      "id": "v2n-12",
+      "v3RulesMs": 3.8619999999999663,
+      "v3HybridMs": 3.730799999999931,
+      "qwenMs": 7645.128800000006
+    },
+    {
+      "id": "v2n-13",
+      "v3RulesMs": 0.9954000000000178,
+      "v3HybridMs": 0.9347000000000207,
+      "qwenMs": 9460.4332
+    },
+    {
+      "id": "v2n-14",
+      "v3RulesMs": 0.7105999999999995,
+      "v3HybridMs": 0.7929000000000315,
+      "qwenMs": 7095.371600000013
+    },
+    {
+      "id": "v2n-15",
+      "v3RulesMs": 1.3917999999999893,
+      "v3HybridMs": 1.5510000000000446,
+      "qwenMs": 13423.13010000001
+    },
+    {
+      "id": "v2n-16",
+      "v3RulesMs": 0.23070000000006985,
+      "v3HybridMs": 0.22529999999994743,
+      "qwenMs": 733.6536999999953
+    }
+  ]
+}

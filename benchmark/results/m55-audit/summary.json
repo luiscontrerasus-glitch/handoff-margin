@@ -1,0 +1,150 @@
+{
+  "stage": "post-hoc failure investigation",
+  "originalRun": "m5-held-out-30-v1",
+  "systems": [
+    {
+      "system": "rule_only",
+      "gold": 52,
+      "goldReady": 35,
+      "readyBreakdown": {
+        "date_time_or_contact_association": 4,
+        "extraction_omission": 29,
+        "retained_or_correctly_withheld": 1,
+        "cancellation_or_supersession_scope": 1
+      },
+      "allBreakdown": {
+        "date_time_or_contact_association": 4,
+        "extraction_omission": 38,
+        "cancellation_or_supersession_scope": 5,
+        "retained_or_correctly_withheld": 5
+      },
+      "alternateMatchingDiagnostic": {
+        "matched": 14,
+        "oneToOneProposed": 14,
+        "readyProposed": 6,
+        "retained": 1,
+        "strict": 7,
+        "wrongEligible": 4
+      }
+    },
+    {
+      "system": "complete",
+      "gold": 52,
+      "goldReady": 35,
+      "readyBreakdown": {
+        "date_time_or_contact_association": 4,
+        "verification_rejected_matching_proposal": 13,
+        "extraction_omission": 15,
+        "retained_or_correctly_withheld": 1,
+        "cancellation_or_supersession_scope": 1,
+        "incorrect_task_classification": 1
+      },
+      "allBreakdown": {
+        "date_time_or_contact_association": 4,
+        "verification_rejected_matching_proposal": 17,
+        "extraction_omission": 20,
+        "cancellation_or_supersession_scope": 5,
+        "retained_or_correctly_withheld": 5,
+        "incorrect_task_classification": 1
+      },
+      "alternateMatchingDiagnostic": {
+        "matched": 14,
+        "oneToOneProposed": 31,
+        "readyProposed": 19,
+        "retained": 1,
+        "strict": 7,
+        "wrongEligible": 4
+      }
+    },
+    {
+      "system": "qwen_unverified",
+      "gold": 52,
+      "goldReady": 35,
+      "readyBreakdown": {
+        "date_time_or_contact_association": 5,
+        "retained_or_correctly_withheld": 17,
+        "incorrect_task_classification": 5,
+        "broken_field_or_source_link": 4,
+        "task_identity_or_entity_normalization": 3,
+        "extraction_omission": 1
+      },
+      "allBreakdown": {
+        "date_time_or_contact_association": 5,
+        "retained_or_correctly_withheld": 17,
+        "incorrect_task_classification": 5,
+        "conditional_language": 4,
+        "cancellation_or_supersession_scope": 4,
+        "broken_field_or_source_link": 8,
+        "extraction_omission": 3,
+        "eligibility_classification": 3,
+        "task_identity_or_entity_normalization": 3
+      },
+      "alternateMatchingDiagnostic": {
+        "matched": 41,
+        "oneToOneProposed": 43,
+        "readyProposed": 28,
+        "retained": 17,
+        "strict": 22,
+        "wrongEligible": 33
+      }
+    },
+    {
+      "system": "qwen_verified",
+      "gold": 52,
+      "goldReady": 35,
+      "readyBreakdown": {
+        "date_time_or_contact_association": 4,
+        "verification_rejected_matching_proposal": 22,
+        "incorrect_task_classification": 5,
+        "retained_or_correctly_withheld": 1,
+        "cancellation_or_supersession_scope": 1,
+        "extraction_omission": 2
+      },
+      "allBreakdown": {
+        "date_time_or_contact_association": 4,
+        "verification_rejected_matching_proposal": 29,
+        "incorrect_task_classification": 5,
+        "cancellation_or_supersession_scope": 5,
+        "extraction_omission": 4,
+        "retained_or_correctly_withheld": 5
+      },
+      "alternateMatchingDiagnostic": {
+        "matched": 14,
+        "oneToOneProposed": 43,
+        "readyProposed": 28,
+        "retained": 1,
+        "strict": 7,
+        "wrongEligible": 4
+      }
+    },
+    {
+      "system": "hybrid_verified",
+      "gold": 52,
+      "goldReady": 35,
+      "readyBreakdown": {
+        "date_time_or_contact_association": 4,
+        "verification_rejected_matching_proposal": 16,
+        "extraction_omission": 12,
+        "retained_or_correctly_withheld": 1,
+        "cancellation_or_supersession_scope": 1,
+        "incorrect_task_classification": 1
+      },
+      "allBreakdown": {
+        "date_time_or_contact_association": 4,
+        "verification_rejected_matching_proposal": 21,
+        "extraction_omission": 16,
+        "cancellation_or_supersession_scope": 5,
+        "retained_or_correctly_withheld": 5,
+        "incorrect_task_classification": 1
+      },
+      "alternateMatchingDiagnostic": {
+        "matched": 14,
+        "oneToOneProposed": 35,
+        "readyProposed": 22,
+        "retained": 1,
+        "strict": 7,
+        "wrongEligible": 4
+      }
+    }
+  ]
+}

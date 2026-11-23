@@ -1,0 +1,34 @@
+{
+  "classification.json": {
+    "sha256": "b150c126d23d27dbdea1b7380c2be7fe8db42c6f87e68a3f0d3b0d9c5f244468",
+    "bytes": 148
+  },
+  "errors.jsonl": {
+    "sha256": "270b80bd8f19115354fdb2c05ac67a37433280a55596d9e4e4135f81d313fb26",
+    "bytes": 824252
+  },
+  "field-proofs.json": {
+    "sha256": "94d0803db6ecedbafb0beb88d7a1a558e010d810746e72b5540359480e035dad",
+    "bytes": 56435
+  },
+  "labels.json": {
+    "sha256": "d16a07d0f46ee6e6409af2842b484e6ed1258afebcf4dbaabc181929f4f2cc39",
+    "bytes": 63834
+  },
+  "metrics.json": {
+    "sha256": "6cfa626079ddceb93ad9cf31f38ee8d71928f4acbec247439f5d834de036eb31",
+    "bytes": 393363
+  },
+  "predictions.json": {
+    "sha256": "6e93f4f882ddb266744d937a52bc0bc47920668bb18943881602bda0e9b2af96",
+    "bytes": 549872
+  },
+  "recipient-sensitivity.json": {
+    "sha256": "ec9fe4c4a99c1d95a2edbe1f1dcbff5fb149a62e1c35c7e99c1de7847c723106",
+    "bytes": 14605
+  },
+  "runtime.json": {
+    "sha256": "4655eb6a36cc54e3f57a19fa8b2bfa177584fbf7c5a813526b6059b60ce52e56",
+    "bytes": 8236
+  }
+}

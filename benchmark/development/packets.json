@@ -1,0 +1,82 @@
+[
+  {
+    "id": "dev-travel-checkbox",
+    "family": "travel-voucher-checklist",
+    "documents": [{"filename": "ride-checklist.pdf", "lines": ["Fictional ride desk checklist", "1. Bring the transit voucher to Gate A.", "2. Print a copy of the ride permit for your records."]}],
+    "tasks": [["ride", "bring", "transit voucher", "ready_for_review", null, null, "Gate A", [[0, 2]]], ["permit", "print", "ride permit", "ready_for_review", null, null, null, [[0, 3]]]],
+    "findings": []
+  },
+  {
+    "id": "dev-clock-format",
+    "family": "appointment-with-equivalent-clocks",
+    "documents": [
+      {"filename": "calendar.txt", "lines": ["Visit CX-12. Attend the Walnut Clinic appointment on December 18, 2026 at 2 PM."]},
+      {"filename": "friendly-note.txt", "lines": ["Visit CX-12. Go to the Walnut Clinic appointment on December 18, 2026 at 14:00."]}
+    ],
+    "tasks": [["visit", "attend", "Walnut Clinic appointment", "ready_for_review", "2026-12-18", null, null, [[0, 1], [1, 1]]]],
+    "findings": []
+  },
+  {
+    "id": "dev-ambiguous-dates",
+    "family": "volunteer-front-desk-date-alternatives",
+    "documents": [{"filename": "draft.txt", "lines": ["Synthetic front desk note", "Attend the Reef Clinic appointment on Friday or Saturday.", "Bring the visitor form."]}],
+    "tasks": [["visit", "attend", "Reef Clinic appointment", "needs_clarification", null, null, null, [[0, 2]]], ["paper", "bring", "visitor form", "ready_for_review", null, null, null, [[0, 3]]]],
+    "findings": [["ambiguity", "condition", ["visit"], []], ["ambiguity", "date", ["visit"], []]]
+  },
+  {
+    "id": "dev-form-history",
+    "family": "condition-after-a-wrapped-paperwork-line",
+    "documents": [{"filename": "transport.pdf", "lines": ["Fictional family pickup note", "Bring the signed", "parking permit to Gate D.", "Condition: The garage has issued a replacement permit.", "Print the parking receipt."]}],
+    "tasks": [["permit", "bring", "signed parking permit", "needs_clarification", null, null, "Gate D", [[0, 2], [0, 3], [0, 4]]], ["receipt", "print", "parking receipt", "ready_for_review", null, null, null, [[0, 5]]]],
+    "findings": [["ambiguity", "condition", ["permit"], [[0, 4]]]]
+  },
+  {
+    "id": "dev-equipment-two-phones",
+    "family": "same-desk-with-two-explicit-numbers",
+    "documents": [
+      {"filename": "loan-slip.txt", "lines": ["Call the loaner desk at 202-555-0133 to confirm pickup."]},
+      {"filename": "dispatch-note.txt", "lines": ["Call the loaner desk at 202-555-0166 to confirm pickup."]}
+    ],
+    "tasks": [["a", "call_equipment", "loaner desk", "needs_clarification", null, "2025550133", null, [[0, 1]]], ["b", "call_equipment", "loaner desk", "needs_clarification", null, "2025550166", null, [[1, 1]]]],
+    "findings": [["contradiction", "phone", ["a", "b"], []]]
+  },
+  {
+    "id": "dev-distinct-equipment",
+    "family": "two-borrowed-items-different-destinations",
+    "documents": [{"filename": "returns.txt", "lines": ["Collect the walker from Room F.", "Pick up the wheelchair from Room G."]}],
+    "tasks": [["walker", "pick_up", "walker", "ready_for_review", null, null, "Room F", [[0, 1]]], ["chair", "pick_up", "wheelchair", "ready_for_review", null, null, "Room G", [[0, 2]]]],
+    "findings": []
+  },
+  {
+    "id": "dev-unsigned-reroute",
+    "family": "separate-reception-note-without-confirmation",
+    "documents": [{"filename": "visitor-instructions.txt", "lines": ["Visit RX-94. Attend your Dune Clinic appointment on December 20, 2026.", "Location: TBA", "Bring the transport permit."]}],
+    "tasks": [["visit", "attend", "Dune Clinic appointment", "needs_clarification", "2026-12-20", null, null, [[0, 1]]], ["permit", "bring", "transport permit", "ready_for_review", null, null, null, [[0, 3]]]],
+    "findings": [["missing_detail", "location", ["visit"], [[0, 2]]]]
+  },
+  {
+    "id": "dev-narrative-directive",
+    "family": "written-in-third-person",
+    "documents": [{"filename": "coordinator-note.txt", "lines": ["The family coordinator should arrange an Oak Clinic follow-up.", "Please return the authorization form to reception."]}],
+    "tasks": [["book", "schedule", "Oak Clinic follow-up", "ready_for_review", null, null, null, [[0, 1]]], ["form", "submit", "authorization form", "ready_for_review", null, null, "reception", [[0, 2]]]],
+    "findings": []
+  },
+  {
+    "id": "dev-conditional-stop",
+    "family": "pickup-paired-with-a-conditional-prohibition",
+    "documents": [
+      {"filename": "supply-release.txt", "lines": ["Pick up the walker from the service window."]},
+      {"filename": "service-note.txt", "lines": ["Do not pick up the walker unless the service window confirms the reservation."]}
+    ],
+    "tasks": [["walker", "pick_up", "walker", "needs_clarification", null, null, "service window", [[0, 1]]]],
+    "findings": [["ambiguity", "authority", ["walker"], [[1, 1]]]]
+  },
+  {
+    "id": "dev-explicit-non-logistics",
+    "family": "clinical-content-next-to-a-form-request",
+    "documents": [{"filename": "scope-example.txt", "lines": ["Fictional excluded clinical material", "Discuss medication with your care team.", "Print the blank parking permit."]}],
+    "tasks": [["print", "print", "blank parking permit", "ready_for_review", null, null, null, [[0, 3]]]],
+    "excluded": [["out-of-scope", "This line concerns clinical medication discussion", [[0, 2]]]],
+    "findings": []
+  }
+]

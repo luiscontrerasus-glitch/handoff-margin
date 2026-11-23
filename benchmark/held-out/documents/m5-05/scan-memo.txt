@@ -1,0 +1,3 @@
+Badge desk response
+If the badge reader is back online, email the ID consent sheet to the access desk.
+This message does not confirm that the reader is online.

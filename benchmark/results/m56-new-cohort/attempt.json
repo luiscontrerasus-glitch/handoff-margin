@@ -1,0 +1,12 @@
+{
+  "captureAttempt": 1,
+  "formalScoreAttempt": 1,
+  "startedAt": "2026-11-23T02:19:02.372Z",
+  "sourceAndLabelSeal": {
+    "seal.json": {
+      "sha256": "402b06e0ffe8194d11814119b79d2e88ccfa6555f8ea51414c3e39ed03cd9983",
+      "bytes": 5141
+    }
+  },
+  "requestsPerPacket": 1
+}

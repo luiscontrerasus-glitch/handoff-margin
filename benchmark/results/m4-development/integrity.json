@@ -1,0 +1,34 @@
+{
+  "configuration.json": {
+    "bytes": 5852,
+    "sha256": "ba298048e3bdd7ab924fd7986be85ffab685f47c08189b2a624f21e64198c8ca"
+  },
+  "corpus.json": {
+    "bytes": 20544,
+    "sha256": "e7d60d4577c926f1da2be041074df8361448ae4ac25d18b8d249ef8539e41068"
+  },
+  "labels.json": {
+    "bytes": 43053,
+    "sha256": "1bceb5e040b56d137ebd2ad7b279d42c04e055cf727be2fe7aab03217ddf0f1e"
+  },
+  "predictions.json": {
+    "bytes": 425483,
+    "sha256": "e383ce40e431e4289254dfe5d5aa1b147c40859c60899f3ee403de5310515fa3"
+  },
+  "metrics.json": {
+    "bytes": 197697,
+    "sha256": "dbd6f97e25af1a805e855426512a1c8d53cb320fad3bc3fd5fd5658bde539a4c"
+  },
+  "errors.jsonl": {
+    "bytes": 145367,
+    "sha256": "6c2e6561ba2df7e1a1ee37193462def7f15a8b56fa956942dfb598e8626a2987"
+  },
+  "runtime.json": {
+    "bytes": 15942,
+    "sha256": "56d69d774a9acb8a9a10eceaeefa76f0b15b27ef2232c6409c9f0756221684de"
+  },
+  "quote-reattachments.json": {
+    "bytes": 510,
+    "sha256": "1583b30a7d8cb7ce592b8b7d3a3a94ef5d4774b6be3606ae5ac89c5a15912484"
+  }
+}

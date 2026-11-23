@@ -1,0 +1,22 @@
+[
+  {
+    "id": "smoke-appointments",
+    "documents": [
+      {"filename": "discharge.pdf", "lines": ["Synthetic discharge logistics", "Visit N-17. Attend your North Clinic follow-up on November 27, 2026.", "Print a copy of the visit summary for your records."]},
+      {"filename": "scheduling.txt", "lines": ["Synthetic clinic scheduling note", "Visit N-17. Attend your North Clinic follow-up on November 29, 2026."]}
+    ]
+  },
+  {
+    "id": "smoke-equipment",
+    "documents": [
+      {"filename": "equipment.txt", "lines": ["Synthetic equipment note", "Call the equipment desk using the number in the contact box to arrange pickup.", "Equipment desk phone:", "Bring the signed authorization form to West Clinic."]},
+      {"filename": "pickup.pdf", "lines": ["Synthetic pickup instructions", "Collect the walker from the side lobby.", "Bring the signed authorization form to West Clinic."]}
+    ]
+  },
+  {
+    "id": "smoke-uncertainty",
+    "documents": [
+      {"filename": "follow-up.txt", "lines": ["Synthetic follow-up instructions", "Attend your Lake Clinic appointment.", "Attend your Ridge Clinic follow-up on Friday.", "Previous visits:", "Attend your Harbor Clinic appointment on December 2, 2026."]}
+    ]
+  }
+]

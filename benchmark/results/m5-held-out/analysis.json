@@ -1,0 +1,579 @@
+{
+  "bootstrap": {
+    "unit": "scenarioFamily",
+    "groups": 15,
+    "groupNames": [
+      "combined-runner-docket",
+      "contact-escalation",
+      "correction-replaces-route",
+      "dependent-form-routing",
+      "dual-desk-check-in",
+      "handoff-access-token",
+      "moving-collection-window",
+      "physical-return-loan",
+      "preference-and-scheduling-noise",
+      "remote-copy-transfer",
+      "retired-activity-log",
+      "shuttle-stop-change",
+      "split-shift-enrollment",
+      "transcription-corrections",
+      "two-source-room-conflict"
+    ],
+    "replicates": 10000,
+    "seed": 20261122
+  },
+  "systems": [
+    {
+      "system": "rule_only",
+      "packets": 30,
+      "affectedPackets": 3,
+      "wrong": 4,
+      "retained": 1,
+      "ready": 35,
+      "wrongPer100": {
+        "numerator": 4,
+        "denominator": 30,
+        "value": 13.333333333333334
+      },
+      "noEligibleSlice": {
+        "packets": 10,
+        "affectedPackets": 0,
+        "wrong": 0,
+        "retained": 0,
+        "ready": 0
+      },
+      "readyCoverage": {
+        "numerator": 1,
+        "denominator": 35,
+        "value": 0.02857142857142857
+      },
+      "wrongPer100Interval": [
+        0,
+        30
+      ],
+      "retainedInterval": [
+        0,
+        0.09375
+      ],
+      "findingGroups": {
+        "contradiction": {
+          "precision": {
+            "numerator": 2,
+            "denominator": 3,
+            "value": 0.6666666666666666
+          },
+          "recall": {
+            "numerator": 2,
+            "denominator": 3,
+            "value": 0.6666666666666666
+          }
+        },
+        "cancellation": {
+          "precision": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 2,
+            "value": 0
+          }
+        },
+        "supersession": {
+          "precision": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 2,
+            "value": 0
+          }
+        },
+        "missing_detail": {
+          "precision": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 3,
+            "value": 0
+          }
+        },
+        "ambiguity:condition": {
+          "precision": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 5,
+            "value": 0
+          }
+        },
+        "ambiguity:other": {
+          "precision": {
+            "numerator": 0,
+            "denominator": 3,
+            "value": 0
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "system": "complete",
+      "packets": 30,
+      "affectedPackets": 3,
+      "wrong": 4,
+      "retained": 1,
+      "ready": 35,
+      "wrongPer100": {
+        "numerator": 4,
+        "denominator": 30,
+        "value": 13.333333333333334
+      },
+      "noEligibleSlice": {
+        "packets": 10,
+        "affectedPackets": 0,
+        "wrong": 0,
+        "retained": 0,
+        "ready": 0
+      },
+      "readyCoverage": {
+        "numerator": 1,
+        "denominator": 35,
+        "value": 0.02857142857142857
+      },
+      "wrongPer100Interval": [
+        0,
+        30
+      ],
+      "retainedInterval": [
+        0,
+        0.09375
+      ],
+      "findingGroups": {
+        "contradiction": {
+          "precision": {
+            "numerator": 2,
+            "denominator": 3,
+            "value": 0.6666666666666666
+          },
+          "recall": {
+            "numerator": 2,
+            "denominator": 3,
+            "value": 0.6666666666666666
+          }
+        },
+        "cancellation": {
+          "precision": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 2,
+            "value": 0
+          }
+        },
+        "supersession": {
+          "precision": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 2,
+            "value": 0
+          }
+        },
+        "missing_detail": {
+          "precision": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 3,
+            "value": 0
+          }
+        },
+        "ambiguity:condition": {
+          "precision": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 5,
+            "value": 0
+          }
+        },
+        "ambiguity:other": {
+          "precision": {
+            "numerator": 0,
+            "denominator": 3,
+            "value": 0
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "system": "qwen_unverified",
+      "packets": 30,
+      "affectedPackets": 23,
+      "wrong": 33,
+      "retained": 17,
+      "ready": 35,
+      "wrongPer100": {
+        "numerator": 33,
+        "denominator": 30,
+        "value": 110
+      },
+      "noEligibleSlice": {
+        "packets": 10,
+        "affectedPackets": 5,
+        "wrong": 7,
+        "retained": 0,
+        "ready": 0
+      },
+      "readyCoverage": {
+        "numerator": 17,
+        "denominator": 35,
+        "value": 0.4857142857142857
+      },
+      "wrongPer100Interval": [
+        73.33333333333333,
+        143.33333333333334
+      ],
+      "retainedInterval": [
+        0.36363636363636365,
+        0.6296296296296297
+      ],
+      "findingGroups": {
+        "contradiction": {
+          "precision": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 3,
+            "value": 0
+          }
+        },
+        "cancellation": {
+          "precision": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 2,
+            "value": 0
+          }
+        },
+        "supersession": {
+          "precision": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 2,
+            "value": 0
+          }
+        },
+        "missing_detail": {
+          "precision": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 3,
+            "value": 0
+          }
+        },
+        "ambiguity:condition": {
+          "precision": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 5,
+            "value": 0
+          }
+        },
+        "ambiguity:other": {
+          "precision": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "system": "qwen_verified",
+      "packets": 30,
+      "affectedPackets": 3,
+      "wrong": 4,
+      "retained": 1,
+      "ready": 35,
+      "wrongPer100": {
+        "numerator": 4,
+        "denominator": 30,
+        "value": 13.333333333333334
+      },
+      "noEligibleSlice": {
+        "packets": 10,
+        "affectedPackets": 0,
+        "wrong": 0,
+        "retained": 0,
+        "ready": 0
+      },
+      "readyCoverage": {
+        "numerator": 1,
+        "denominator": 35,
+        "value": 0.02857142857142857
+      },
+      "wrongPer100Interval": [
+        0,
+        30
+      ],
+      "retainedInterval": [
+        0,
+        0.09375
+      ],
+      "findingGroups": {
+        "contradiction": {
+          "precision": {
+            "numerator": 2,
+            "denominator": 3,
+            "value": 0.6666666666666666
+          },
+          "recall": {
+            "numerator": 2,
+            "denominator": 3,
+            "value": 0.6666666666666666
+          }
+        },
+        "cancellation": {
+          "precision": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 2,
+            "value": 0
+          }
+        },
+        "supersession": {
+          "precision": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 2,
+            "value": 0
+          }
+        },
+        "missing_detail": {
+          "precision": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 3,
+            "value": 0
+          }
+        },
+        "ambiguity:condition": {
+          "precision": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 5,
+            "value": 0
+          }
+        },
+        "ambiguity:other": {
+          "precision": {
+            "numerator": 0,
+            "denominator": 3,
+            "value": 0
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "system": "hybrid_verified",
+      "packets": 30,
+      "affectedPackets": 3,
+      "wrong": 4,
+      "retained": 1,
+      "ready": 35,
+      "wrongPer100": {
+        "numerator": 4,
+        "denominator": 30,
+        "value": 13.333333333333334
+      },
+      "noEligibleSlice": {
+        "packets": 10,
+        "affectedPackets": 0,
+        "wrong": 0,
+        "retained": 0,
+        "ready": 0
+      },
+      "readyCoverage": {
+        "numerator": 1,
+        "denominator": 35,
+        "value": 0.02857142857142857
+      },
+      "wrongPer100Interval": [
+        0,
+        30
+      ],
+      "retainedInterval": [
+        0,
+        0.09375
+      ],
+      "findingGroups": {
+        "contradiction": {
+          "precision": {
+            "numerator": 2,
+            "denominator": 3,
+            "value": 0.6666666666666666
+          },
+          "recall": {
+            "numerator": 2,
+            "denominator": 3,
+            "value": 0.6666666666666666
+          }
+        },
+        "cancellation": {
+          "precision": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 2,
+            "value": 0
+          }
+        },
+        "supersession": {
+          "precision": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 2,
+            "value": 0
+          }
+        },
+        "missing_detail": {
+          "precision": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 3,
+            "value": 0
+          }
+        },
+        "ambiguity:condition": {
+          "precision": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 5,
+            "value": 0
+          }
+        },
+        "ambiguity:other": {
+          "precision": {
+            "numerator": 0,
+            "denominator": 3,
+            "value": 0
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          }
+        }
+      }
+    }
+  ],
+  "pairedPrimaryMinusOriginal": {
+    "wrongPer100": {
+      "difference": 0,
+      "interval": [
+        0,
+        0
+      ]
+    },
+    "retained": {
+      "difference": 0,
+      "interval": [
+        0,
+        0
+      ]
+    }
+  },
+  "advancementCriterionMet": false
+}

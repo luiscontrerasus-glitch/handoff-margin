@@ -1,0 +1,2045 @@
+[
+  {
+    "id": "m5-01",
+    "fields": [
+      {
+        "taskId": "f12c80883abf9c568edc",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "2f79dc89fe383cffa55ca4e8262d33b37d1b51e4ee1796d86acc0a0273a5d93a",
+            "page": 1,
+            "line": 5,
+            "start": 0,
+            "end": 52,
+            "quote": "Attend the Willow Desk follow-up on January 8, 2027."
+          }
+        ],
+        "fields": [
+          {
+            "key": "date",
+            "value": "2027-01-08",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "2f79dc89fe383cffa55ca4e8262d33b37d1b51e4ee1796d86acc0a0273a5d93a",
+                "page": 1,
+                "line": 5,
+                "start": 0,
+                "end": 52,
+                "quote": "Attend the Willow Desk follow-up on January 8, 2027."
+              }
+            ]
+          },
+          {
+            "key": "location",
+            "value": "Pavilion B",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "2f79dc89fe383cffa55ca4e8262d33b37d1b51e4ee1796d86acc0a0273a5d93a",
+                "page": 1,
+                "line": 6,
+                "start": 0,
+                "end": 21,
+                "quote": "Location: Pavilion B."
+              }
+            ]
+          },
+          {
+            "key": "time",
+            "value": "09:20",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "2f79dc89fe383cffa55ca4e8262d33b37d1b51e4ee1796d86acc0a0273a5d93a",
+                "page": 1,
+                "line": 7,
+                "start": 0,
+                "end": 12,
+                "quote": "Time: 09:20."
+              }
+            ]
+          }
+        ],
+        "contributors": [
+          "rules",
+          "qwen"
+        ]
+      },
+      {
+        "taskId": "6e0bd5b7cba90319a052",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "2f79dc89fe383cffa55ca4e8262d33b37d1b51e4ee1796d86acc0a0273a5d93a",
+            "page": 2,
+            "line": 4,
+            "start": 0,
+            "end": 30,
+            "quote": "Bring the shuttle access slip."
+          }
+        ],
+        "fields": [],
+        "contributors": [
+          "rules",
+          "qwen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m5-02",
+    "fields": []
+  },
+  {
+    "id": "m5-03",
+    "fields": [
+      {
+        "taskId": "3123e9db5bdf2d16a364",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "537163701472a02f7427cd1aff75b8640e4deb13d3f45dcb58cc468bfe4c2cba",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 36,
+            "quote": "Arrange a follow-up with Cedar Desk."
+          }
+        ],
+        "fields": [
+          {
+            "key": "phone",
+            "value": "202-555-0121",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "537163701472a02f7427cd1aff75b8640e4deb13d3f45dcb58cc468bfe4c2cba",
+                "page": 1,
+                "line": 5,
+                "start": 0,
+                "end": 22,
+                "quote": "Contact: 202-555-0121."
+              }
+            ]
+          }
+        ],
+        "contributors": [
+          "rules"
+        ]
+      },
+      {
+        "taskId": "ecba682acd718c5ae211",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "537163701472a02f7427cd1aff75b8640e4deb13d3f45dcb58cc468bfe4c2cba",
+            "page": 1,
+            "line": 6,
+            "start": 0,
+            "end": 22,
+            "quote": "Print the family pass."
+          }
+        ],
+        "fields": [],
+        "contributors": [
+          "rules",
+          "qwen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m5-04",
+    "fields": []
+  },
+  {
+    "id": "m5-05",
+    "fields": [
+      {
+        "taskId": "9278c114fbffca2d744d",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "b1b94fb1bf2e2f4b09acfec40a4f4d91a50e62e1164eea8efd35159f20c0017b",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 34,
+            "quote": "01) Print out the temporary badge."
+          }
+        ],
+        "fields": [],
+        "contributors": [
+          "rules",
+          "qwen"
+        ]
+      },
+      {
+        "taskId": "336cf660b07a3ecf814e",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "b1b94fb1bf2e2f4b09acfec40a4f4d91a50e62e1164eea8efd35159f20c0017b",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 27,
+            "quote": "02) Bring the badge sleeve."
+          }
+        ],
+        "fields": [],
+        "contributors": [
+          "rules",
+          "qwen"
+        ]
+      },
+      {
+        "taskId": "fa9906e52e88fa0e70f2",
+        "action": [
+          {
+            "documentId": "document-2",
+            "digest": "f8023e646ae8a9085ed59500740b38488736c788f6408d3a866f8d335a687e90",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 82,
+            "quote": "If the badge reader is back online, email the ID consent sheet to the access desk."
+          }
+        ],
+        "fields": [
+          {
+            "key": "location",
+            "value": "the access desk",
+            "evidence": [
+              {
+                "documentId": "document-2",
+                "digest": "f8023e646ae8a9085ed59500740b38488736c788f6408d3a866f8d335a687e90",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 82,
+                "quote": "If the badge reader is back online, email the ID consent sheet to the access desk."
+              }
+            ]
+          }
+        ],
+        "contributors": [
+          "rules",
+          "qwen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m5-06",
+    "fields": [
+      {
+        "taskId": "856baab8be3f3308b8d3",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "0e7eca92f93168020bf4dfc4f4d87fe22a7c1fa8654b6a9b4a8d074d379f4ffb",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 40,
+            "quote": "A  ›  Get a hard copy of the lobby pass."
+          }
+        ],
+        "fields": [],
+        "contributors": [
+          "qwen"
+        ]
+      },
+      {
+        "taskId": "97def9df640eb341672a",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "0e7eca92f93168020bf4dfc4f4d87fe22a7c1fa8654b6a9b4a8d074d379f4ffb",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 56,
+            "quote": "B  ›  Deliver the signer receipt to the kiosk attendant."
+          }
+        ],
+        "fields": [
+          {
+            "key": "location",
+            "value": "the kiosk attendant",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "0e7eca92f93168020bf4dfc4f4d87fe22a7c1fa8654b6a9b4a8d074d379f4ffb",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 56,
+                "quote": "B  ›  Deliver the signer receipt to the kiosk attendant."
+              }
+            ]
+          }
+        ],
+        "contributors": [
+          "rules"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m5-07",
+    "fields": [
+      {
+        "taskId": "4c64d70aec3db6ab2fac",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "47aaf8cb3136dd51544e720cca29f378960989a58f1c8649b4aae0f44ea69eb3",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 67,
+            "quote": "Visit OAK-27. Attend the Oak Counter follow-up on February 3, 2027."
+          }
+        ],
+        "fields": [
+          {
+            "key": "date",
+            "value": "2027-02-03",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "47aaf8cb3136dd51544e720cca29f378960989a58f1c8649b4aae0f44ea69eb3",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 67,
+                "quote": "Visit OAK-27. Attend the Oak Counter follow-up on February 3, 2027."
+              }
+            ]
+          },
+          {
+            "key": "location",
+            "value": "East Gallery",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "47aaf8cb3136dd51544e720cca29f378960989a58f1c8649b4aae0f44ea69eb3",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 23,
+                "quote": "Location: East Gallery."
+              }
+            ]
+          }
+        ],
+        "contributors": [
+          "rules",
+          "qwen"
+        ]
+      },
+      {
+        "taskId": "6b392386146501bbcb21",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "47aaf8cb3136dd51544e720cca29f378960989a58f1c8649b4aae0f44ea69eb3",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 32,
+            "quote": "Print the replacement dock pass."
+          }
+        ],
+        "fields": [],
+        "contributors": [
+          "rules",
+          "qwen"
+        ]
+      },
+      {
+        "taskId": "d6f270f891ed6702ec62",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "47aaf8cb3136dd51544e720cca29f378960989a58f1c8649b4aae0f44ea69eb3",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 67,
+            "quote": "Visit OAK-27. Attend the Oak Counter follow-up on February 3, 2027."
+          }
+        ],
+        "fields": [
+          {
+            "key": "location",
+            "value": "East Gallery",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "47aaf8cb3136dd51544e720cca29f378960989a58f1c8649b4aae0f44ea69eb3",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 23,
+                "quote": "Location: East Gallery."
+              }
+            ]
+          },
+          {
+            "key": "date",
+            "value": "2027-02-05",
+            "evidence": [
+              {
+                "documentId": "document-2",
+                "digest": "d7708367fce3f44744f4719e3d73227b76e5c8e1372f95dafd6053e631f1b69d",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 75,
+                "quote": "Visit OAK-27. Correction: The Oak Counter follow-up is on February 5, 2027."
+              }
+            ]
+          }
+        ],
+        "contributors": [
+          "rules",
+          "scoped_replacement"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m5-08",
+    "fields": [
+      {
+        "taskId": "68f0cd3f6dc840be502c",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "d56d2f36907025a4376193c6e071e4a0fa77a0dbab9781c972df6552fa7edd09",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 66,
+            "quote": "Visit LAKE-18. Attend the Lake Hall follow-up on February 9, 2027."
+          }
+        ],
+        "fields": [
+          {
+            "key": "date",
+            "value": "2027-02-09",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "d56d2f36907025a4376193c6e071e4a0fa77a0dbab9781c972df6552fa7edd09",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 66,
+                "quote": "Visit LAKE-18. Attend the Lake Hall follow-up on February 9, 2027."
+              }
+            ]
+          },
+          {
+            "key": "location",
+            "value": "Level 2 Desk",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "d56d2f36907025a4376193c6e071e4a0fa77a0dbab9781c972df6552fa7edd09",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 23,
+                "quote": "Location: Level 2 Desk."
+              }
+            ]
+          }
+        ],
+        "contributors": [
+          "rules",
+          "qwen"
+        ]
+      },
+      {
+        "taskId": "c963152e76df8bf329d0",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "d56d2f36907025a4376193c6e071e4a0fa77a0dbab9781c972df6552fa7edd09",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 67,
+            "quote": "Visit LAKE-19. Attend the Lake Hall follow-up on February 12, 2027."
+          }
+        ],
+        "fields": [
+          {
+            "key": "date",
+            "value": "2027-02-12",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "d56d2f36907025a4376193c6e071e4a0fa77a0dbab9781c972df6552fa7edd09",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 67,
+                "quote": "Visit LAKE-19. Attend the Lake Hall follow-up on February 12, 2027."
+              }
+            ]
+          },
+          {
+            "key": "location",
+            "value": "Gate F",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "d56d2f36907025a4376193c6e071e4a0fa77a0dbab9781c972df6552fa7edd09",
+                "page": 1,
+                "line": 5,
+                "start": 0,
+                "end": 17,
+                "quote": "Location: Gate F."
+              }
+            ]
+          },
+          {
+            "key": "time",
+            "value": "10:40",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "d56d2f36907025a4376193c6e071e4a0fa77a0dbab9781c972df6552fa7edd09",
+                "page": 1,
+                "line": 6,
+                "start": 0,
+                "end": 12,
+                "quote": "Time: 10:40."
+              }
+            ]
+          }
+        ],
+        "contributors": [
+          "rules",
+          "qwen"
+        ]
+      },
+      {
+        "taskId": "f6579bd3e4c8beb9986a",
+        "action": [
+          {
+            "documentId": "document-2",
+            "digest": "83192f3d17f9a6e68ce41f9f289fd956d4cc9bf35fa97e1214b5dc965ad1a85e",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 24,
+            "quote": "Print the callback slip."
+          }
+        ],
+        "fields": [],
+        "contributors": [
+          "rules",
+          "qwen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m5-09",
+    "fields": [
+      {
+        "taskId": "5df25d1a41903ed581ab",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "01b6c69db941419e434e0e5caf31581081c8d3ab826aa7a85e66e27a65a3690a",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 25,
+            "quote": "Bring the turn-in docket."
+          }
+        ],
+        "fields": [],
+        "contributors": [
+          "rules",
+          "qwen"
+        ]
+      },
+      {
+        "taskId": "d666d1ed1578d1c4ce5a",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "01b6c69db941419e434e0e5caf31581081c8d3ab826aa7a85e66e27a65a3690a",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 76,
+            "quote": "If the depot calls first, return the loan inventory sheet to the stock desk."
+          }
+        ],
+        "fields": [
+          {
+            "key": "location",
+            "value": "the stock desk",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "01b6c69db941419e434e0e5caf31581081c8d3ab826aa7a85e66e27a65a3690a",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 76,
+                "quote": "If the depot calls first, return the loan inventory sheet to the stock desk."
+              }
+            ]
+          }
+        ],
+        "contributors": [
+          "rules"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m5-10",
+    "fields": [
+      {
+        "taskId": "f2e68e0e3e94675c50b9",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "c37f56263dcba2c10a7189a1653072c277218ed44b77cc14d34095804f562d87",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 24,
+            "quote": "Pick up the loaner tray."
+          }
+        ],
+        "fields": [
+          {
+            "key": "location",
+            "value": "Store 4",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "c37f56263dcba2c10a7189a1653072c277218ed44b77cc14d34095804f562d87",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 18,
+                "quote": "Location: Store 4."
+              }
+            ]
+          }
+        ],
+        "contributors": [
+          "rules",
+          "qwen"
+        ]
+      },
+      {
+        "taskId": "6be8847546b8a3d7aecb",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "c37f56263dcba2c10a7189a1653072c277218ed44b77cc14d34095804f562d87",
+            "page": 1,
+            "line": 5,
+            "start": 0,
+            "end": 43,
+            "quote": "Call the tray service line at 202-555-0131."
+          }
+        ],
+        "fields": [
+          {
+            "key": "phone",
+            "value": "202-555-0131",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "c37f56263dcba2c10a7189a1653072c277218ed44b77cc14d34095804f562d87",
+                "page": 1,
+                "line": 5,
+                "start": 0,
+                "end": 43,
+                "quote": "Call the tray service line at 202-555-0131."
+              }
+            ]
+          }
+        ],
+        "contributors": [
+          "rules",
+          "qwen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m5-11",
+    "fields": [
+      {
+        "taskId": "d8d5e2da1786ba27abff",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "43a231d4ead93451bc7a194a8774afebc1875970fd72dfbcf075a02fcf83046d",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 37,
+            "quote": "Collect the transfer cart from Bay 3."
+          }
+        ],
+        "fields": [
+          {
+            "key": "location",
+            "value": "Bay 3",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "43a231d4ead93451bc7a194a8774afebc1875970fd72dfbcf075a02fcf83046d",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 37,
+                "quote": "Collect the transfer cart from Bay 3."
+              }
+            ]
+          }
+        ],
+        "contributors": [
+          "rules"
+        ]
+      },
+      {
+        "taskId": "882464783efcd4133f50",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "43a231d4ead93451bc7a194a8774afebc1875970fd72dfbcf075a02fcf83046d",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 26,
+            "quote": "Bring the collection stub."
+          }
+        ],
+        "fields": [],
+        "contributors": [
+          "rules",
+          "qwen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m5-12",
+    "fields": [
+      {
+        "taskId": "0797ce57e2697a0e6e23",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "528bc58398c5acad7e365ba6b094c02e9ca2e4dae1272d5dfd2ff7442118d03d",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 25,
+            "quote": "Pick up the folding cart."
+          }
+        ],
+        "fields": [],
+        "contributors": [
+          "rules",
+          "qwen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m5-13",
+    "fields": [
+      {
+        "taskId": "1ff46c9f4db69ee31246",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "a9e123fbf4b3aa9393d0d81670d1c2c3e2aba46c36a5387d589c5edc5568d4d1",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 62,
+            "quote": "Forward the countersigned voucher by email to Permit Dispatch."
+          }
+        ],
+        "fields": [
+          {
+            "key": "location",
+            "value": "Permit Dispatch",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "a9e123fbf4b3aa9393d0d81670d1c2c3e2aba46c36a5387d589c5edc5568d4d1",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 62,
+                "quote": "Forward the countersigned voucher by email to Permit Dispatch."
+              }
+            ]
+          }
+        ],
+        "contributors": [
+          "qwen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m5-14",
+    "fields": [
+      {
+        "taskId": "4787e1e0506832213a45",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "bce72a1927c418bf2310d1b7b250d48418cd54def62ca1f6b004eb502e746192",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 31,
+            "quote": "Email the escort authorization."
+          }
+        ],
+        "fields": [],
+        "contributors": [
+          "rules"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m5-15",
+    "fields": [
+      {
+        "taskId": "059c87fc3c065b0dc0be",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "cd79d8b8564b06969b462580c4ac7b7a154b9014013a3763ca831e9069d7cfdc",
+            "page": 1,
+            "line": 6,
+            "start": 0,
+            "end": 58,
+            "quote": "Please check in for that follow-up at Pine Hall West Desk."
+          },
+          {
+            "documentId": "document-1",
+            "digest": "cd79d8b8564b06969b462580c4ac7b7a154b9014013a3763ca831e9069d7cfdc",
+            "page": 1,
+            "line": 5,
+            "start": 0,
+            "end": 44,
+            "quote": "The Pine Hall follow-up is on March 4, 2027."
+          }
+        ],
+        "fields": [
+          {
+            "key": "date",
+            "value": "2027-03-04",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "cd79d8b8564b06969b462580c4ac7b7a154b9014013a3763ca831e9069d7cfdc",
+                "page": 1,
+                "line": 6,
+                "start": 0,
+                "end": 58,
+                "quote": "Please check in for that follow-up at Pine Hall West Desk."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "cd79d8b8564b06969b462580c4ac7b7a154b9014013a3763ca831e9069d7cfdc",
+                "page": 1,
+                "line": 5,
+                "start": 0,
+                "end": 44,
+                "quote": "The Pine Hall follow-up is on March 4, 2027."
+              }
+            ]
+          },
+          {
+            "key": "location",
+            "value": "Pine Hall West Desk",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "cd79d8b8564b06969b462580c4ac7b7a154b9014013a3763ca831e9069d7cfdc",
+                "page": 1,
+                "line": 6,
+                "start": 0,
+                "end": 58,
+                "quote": "Please check in for that follow-up at Pine Hall West Desk."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "cd79d8b8564b06969b462580c4ac7b7a154b9014013a3763ca831e9069d7cfdc",
+                "page": 1,
+                "line": 5,
+                "start": 0,
+                "end": 44,
+                "quote": "The Pine Hall follow-up is on March 4, 2027."
+              }
+            ]
+          }
+        ],
+        "contributors": [
+          "rules"
+        ]
+      },
+      {
+        "taskId": "1582186549adbf875901",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "cd79d8b8564b06969b462580c4ac7b7a154b9014013a3763ca831e9069d7cfdc",
+            "page": 1,
+            "line": 7,
+            "start": 0,
+            "end": 27,
+            "quote": "Print the access clearance."
+          }
+        ],
+        "fields": [],
+        "contributors": [
+          "rules",
+          "qwen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m5-16",
+    "fields": [
+      {
+        "taskId": "ca2d3bf15036183c2698",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "409267ca466f7be047639fcce3749979b2468ea456ec7949670b18004404c12e",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 63,
+            "quote": "Visit ELM-31. Attend the Elm Lobby follow-up on March 11, 2027."
+          }
+        ],
+        "fields": [
+          {
+            "key": "date",
+            "value": "2027-03-11",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "409267ca466f7be047639fcce3749979b2468ea456ec7949670b18004404c12e",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 63,
+                "quote": "Visit ELM-31. Attend the Elm Lobby follow-up on March 11, 2027."
+              }
+            ]
+          },
+          {
+            "key": "location",
+            "value": "Side Office",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "409267ca466f7be047639fcce3749979b2468ea456ec7949670b18004404c12e",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 22,
+                "quote": "Location: Side Office."
+              }
+            ]
+          },
+          {
+            "key": "time",
+            "value": "10:30",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "409267ca466f7be047639fcce3749979b2468ea456ec7949670b18004404c12e",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 12,
+                "quote": "Time: 10:30."
+              }
+            ]
+          }
+        ],
+        "contributors": [
+          "rules",
+          "qwen"
+        ]
+      },
+      {
+        "taskId": "f9cfa361debfb6f85445",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "409267ca466f7be047639fcce3749979b2468ea456ec7949670b18004404c12e",
+            "page": 1,
+            "line": 5,
+            "start": 0,
+            "end": 63,
+            "quote": "Visit ELM-32. Attend the Elm Lobby follow-up on March 12, 2027."
+          }
+        ],
+        "fields": [
+          {
+            "key": "date",
+            "value": "2027-03-12",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "409267ca466f7be047639fcce3749979b2468ea456ec7949670b18004404c12e",
+                "page": 1,
+                "line": 5,
+                "start": 0,
+                "end": 63,
+                "quote": "Visit ELM-32. Attend the Elm Lobby follow-up on March 12, 2027."
+              }
+            ]
+          },
+          {
+            "key": "location",
+            "value": "Service Vestibule",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "409267ca466f7be047639fcce3749979b2468ea456ec7949670b18004404c12e",
+                "page": 1,
+                "line": 6,
+                "start": 0,
+                "end": 28,
+                "quote": "Location: Service Vestibule."
+              }
+            ]
+          },
+          {
+            "key": "time",
+            "value": "15:40",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "409267ca466f7be047639fcce3749979b2468ea456ec7949670b18004404c12e",
+                "page": 1,
+                "line": 7,
+                "start": 0,
+                "end": 12,
+                "quote": "Time: 15:40."
+              }
+            ]
+          }
+        ],
+        "contributors": [
+          "rules",
+          "qwen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m5-17",
+    "fields": [
+      {
+        "taskId": "3f8a315d903562eb91f1",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "fc1dc48b15e121a500811bfa08aef47dbe7d47a0b88b052eaca636ccd07b7d4f",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 33,
+            "quote": "Phone the monitor service office."
+          }
+        ],
+        "fields": [],
+        "contributors": [
+          "rules",
+          "qwen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m5-18",
+    "fields": [
+      {
+        "taskId": "d03dcc9e4b083465d717",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "91fd64500493974bb8531a649d28ec9d4882ac45b6c4158c9e050a90fe2f58f2",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 43,
+            "quote": "Call the rental bench line at 202-555-0142."
+          }
+        ],
+        "fields": [
+          {
+            "key": "phone",
+            "value": "202-555-0142",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "91fd64500493974bb8531a649d28ec9d4882ac45b6c4158c9e050a90fe2f58f2",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 43,
+                "quote": "Call the rental bench line at 202-555-0142."
+              }
+            ]
+          },
+          {
+            "key": "phone",
+            "value": "202-555-0143",
+            "evidence": [
+              {
+                "documentId": "document-2",
+                "digest": "65bd129689351d3343600dac0275c5db1e1b27ab5dea86c7c96882307841f00e",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 34,
+                "quote": "Routing field  : rental bench line"
+              },
+              {
+                "documentId": "document-2",
+                "digest": "65bd129689351d3343600dac0275c5db1e1b27ab5dea86c7c96882307841f00e",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 29,
+                "quote": "Published phone: 202-555-0143"
+              }
+            ]
+          }
+        ],
+        "contributors": [
+          "rules",
+          "qwen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m5-19",
+    "fields": [
+      {
+        "taskId": "ec6b7262d9c4a19ba532",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "b50c1d243ca60ac358e4ce99b849a6ea1c75f29a7d1ea3c9a39fcee90b75ebf9",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 50,
+            "quote": "    Submit the travel affidavit to the River Desk."
+          },
+          {
+            "documentId": "document-1",
+            "digest": "b50c1d243ca60ac358e4ce99b849a6ea1c75f29a7d1ea3c9a39fcee90b75ebf9",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 30,
+            "quote": "If the witness line is signed:"
+          }
+        ],
+        "fields": [
+          {
+            "key": "location",
+            "value": "the River Desk",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "b50c1d243ca60ac358e4ce99b849a6ea1c75f29a7d1ea3c9a39fcee90b75ebf9",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 50,
+                "quote": "    Submit the travel affidavit to the River Desk."
+              },
+              {
+                "documentId": "document-1",
+                "digest": "b50c1d243ca60ac358e4ce99b849a6ea1c75f29a7d1ea3c9a39fcee90b75ebf9",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 30,
+                "quote": "If the witness line is signed:"
+              }
+            ]
+          }
+        ],
+        "contributors": [
+          "rules"
+        ]
+      },
+      {
+        "taskId": "a837e2115b31194d8c5a",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "b50c1d243ca60ac358e4ce99b849a6ea1c75f29a7d1ea3c9a39fcee90b75ebf9",
+            "page": 1,
+            "line": 5,
+            "start": 0,
+            "end": 23,
+            "quote": "Bring the stamped copy."
+          }
+        ],
+        "fields": [],
+        "contributors": [
+          "rules",
+          "qwen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m5-20",
+    "fields": [
+      {
+        "taskId": "ca67f1a9d7ff0e268540",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "1be6aa70be82d33f1d666fce17f9108ec6bf0f82b3af5c200f53ba6a2ee3abf5",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 81,
+            "quote": "Once the release envelope has actually arrived, take the filing receipt with you."
+          }
+        ],
+        "fields": [],
+        "contributors": [
+          "rules",
+          "qwen"
+        ]
+      },
+      {
+        "taskId": "0b01ca145639fbb6bfc7",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "1be6aa70be82d33f1d666fce17f9108ec6bf0f82b3af5c200f53ba6a2ee3abf5",
+            "page": 1,
+            "line": 6,
+            "start": 0,
+            "end": 33,
+            "quote": "Print the roster acknowledgement."
+          }
+        ],
+        "fields": [],
+        "contributors": [
+          "rules",
+          "qwen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m5-21",
+    "fields": [
+      {
+        "taskId": "bbd568b85a2f61653170",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "f26fecb0e8f539f021f7490d3d6b4fd7d19f8fa5c3037591826b03634c8bad28",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 65,
+            "quote": "Visit BIRCH-8. Attend the Birch Room follow-up on March 19, 2027."
+          }
+        ],
+        "fields": [
+          {
+            "key": "date",
+            "value": "2027-03-19",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "f26fecb0e8f539f021f7490d3d6b4fd7d19f8fa5c3037591826b03634c8bad28",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 65,
+                "quote": "Visit BIRCH-8. Attend the Birch Room follow-up on March 19, 2027."
+              }
+            ]
+          },
+          {
+            "key": "location",
+            "value": "Annex 1",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "f26fecb0e8f539f021f7490d3d6b4fd7d19f8fa5c3037591826b03634c8bad28",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 18,
+                "quote": "Location: Annex 1."
+              }
+            ]
+          }
+        ],
+        "contributors": [
+          "rules",
+          "qwen"
+        ]
+      },
+      {
+        "taskId": "62414643acf429d8a3d2",
+        "action": [
+          {
+            "documentId": "document-2",
+            "digest": "0cf1fb98825482b76f536374485a5637b2f69e888b0ae27a1a4c05472f11c00a",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 65,
+            "quote": "Visit BIRCH-8. Attend the Birch Room follow-up on March 19, 2027."
+          }
+        ],
+        "fields": [
+          {
+            "key": "date",
+            "value": "2027-03-19",
+            "evidence": [
+              {
+                "documentId": "document-2",
+                "digest": "0cf1fb98825482b76f536374485a5637b2f69e888b0ae27a1a4c05472f11c00a",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 65,
+                "quote": "Visit BIRCH-8. Attend the Birch Room follow-up on March 19, 2027."
+              }
+            ]
+          },
+          {
+            "key": "location",
+            "value": "Annex 5",
+            "evidence": [
+              {
+                "documentId": "document-2",
+                "digest": "0cf1fb98825482b76f536374485a5637b2f69e888b0ae27a1a4c05472f11c00a",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 18,
+                "quote": "Location: Annex 5."
+              }
+            ]
+          }
+        ],
+        "contributors": [
+          "rules",
+          "qwen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m5-22",
+    "fields": [
+      {
+        "taskId": "456e5a7580c6f9af6198",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "88c378f359357a47b05ada3368aa8ccc2856eb4da687b0e0ccf585396ca6722e",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 63,
+            "quote": "Visit FERN-8. Attend the Fern Desk follow-up on March 22, 2027."
+          }
+        ],
+        "fields": [
+          {
+            "key": "date",
+            "value": "2027-03-22",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "88c378f359357a47b05ada3368aa8ccc2856eb4da687b0e0ccf585396ca6722e",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 63,
+                "quote": "Visit FERN-8. Attend the Fern Desk follow-up on March 22, 2027."
+              }
+            ]
+          },
+          {
+            "key": "location",
+            "value": "Mezzanine",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "88c378f359357a47b05ada3368aa8ccc2856eb4da687b0e0ccf585396ca6722e",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 20,
+                "quote": "Location: Mezzanine."
+              }
+            ]
+          }
+        ],
+        "contributors": [
+          "rules",
+          "qwen"
+        ]
+      },
+      {
+        "taskId": "a06b3e89922e5efe71da",
+        "action": [
+          {
+            "documentId": "document-2",
+            "digest": "2dbc657913cadd1434d4d77850653eefd5083e7a0e2c8a679194aa292835e92b",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 63,
+            "quote": "Visit FERN-8. Attend the Fern Desk follow-up on March 23, 2027."
+          }
+        ],
+        "fields": [
+          {
+            "key": "date",
+            "value": "2027-03-23",
+            "evidence": [
+              {
+                "documentId": "document-2",
+                "digest": "2dbc657913cadd1434d4d77850653eefd5083e7a0e2c8a679194aa292835e92b",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 63,
+                "quote": "Visit FERN-8. Attend the Fern Desk follow-up on March 23, 2027."
+              }
+            ]
+          },
+          {
+            "key": "location",
+            "value": "Mezzanine",
+            "evidence": [
+              {
+                "documentId": "document-2",
+                "digest": "2dbc657913cadd1434d4d77850653eefd5083e7a0e2c8a679194aa292835e92b",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 20,
+                "quote": "Location: Mezzanine."
+              }
+            ]
+          }
+        ],
+        "contributors": [
+          "rules",
+          "qwen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m5-23",
+    "fields": []
+  },
+  {
+    "id": "m5-24",
+    "fields": []
+  },
+  {
+    "id": "m5-25",
+    "fields": [
+      {
+        "taskId": "642178b66d1e66c85060",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "452b225210e6f559feda556d9d28d83ab9a8e924660878b6a6d0270829d8a7f3",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 67,
+            "quote": "Visit MAPLE-72. Attend the Maple Office follow-up on April 2, 2027."
+          }
+        ],
+        "fields": [
+          {
+            "key": "date",
+            "value": "2027-04-02",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "452b225210e6f559feda556d9d28d83ab9a8e924660878b6a6d0270829d8a7f3",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 67,
+                "quote": "Visit MAPLE-72. Attend the Maple Office follow-up on April 2, 2027."
+              }
+            ]
+          },
+          {
+            "key": "location",
+            "value": "Tower Hall",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "452b225210e6f559feda556d9d28d83ab9a8e924660878b6a6d0270829d8a7f3",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 21,
+                "quote": "Location: Tower Hall."
+              }
+            ]
+          },
+          {
+            "key": "time",
+            "value": "09:10",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "452b225210e6f559feda556d9d28d83ab9a8e924660878b6a6d0270829d8a7f3",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 12,
+                "quote": "Time: 09:10."
+              }
+            ]
+          }
+        ],
+        "contributors": [
+          "rules",
+          "qwen"
+        ]
+      },
+      {
+        "taskId": "e966ddff64eca8f77b68",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "452b225210e6f559feda556d9d28d83ab9a8e924660878b6a6d0270829d8a7f3",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 67,
+            "quote": "Visit MAPLE-72. Attend the Maple Office follow-up on April 2, 2027."
+          }
+        ],
+        "fields": [
+          {
+            "key": "date",
+            "value": "2027-04-02",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "452b225210e6f559feda556d9d28d83ab9a8e924660878b6a6d0270829d8a7f3",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 67,
+                "quote": "Visit MAPLE-72. Attend the Maple Office follow-up on April 2, 2027."
+              }
+            ]
+          },
+          {
+            "key": "time",
+            "value": "09:10",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "452b225210e6f559feda556d9d28d83ab9a8e924660878b6a6d0270829d8a7f3",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 12,
+                "quote": "Time: 09:10."
+              }
+            ]
+          },
+          {
+            "key": "location",
+            "value": "Green Atrium",
+            "evidence": [
+              {
+                "documentId": "document-2",
+                "digest": "d028476787ea630175eecdb845750cb1fc7430ed895866ff227624e955757b38",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 51,
+                "quote": "Visit MAPLE-72. Correction: Location: Green Atrium."
+              }
+            ]
+          }
+        ],
+        "contributors": [
+          "rules",
+          "scoped_replacement"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m5-26",
+    "fields": [
+      {
+        "taskId": "2766e1c1b7b4f9e7c8a3",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "bcba8a87f46ed51d32d1eafcc2933c0a5a8d0a3eea6ab04217c9643817fdec20",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 62,
+            "quote": "Visit DUNE-1. Attend the Dune Desk follow-up on April 6, 2027."
+          }
+        ],
+        "fields": [
+          {
+            "key": "date",
+            "value": "2027-04-06",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "bcba8a87f46ed51d32d1eafcc2933c0a5a8d0a3eea6ab04217c9643817fdec20",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 62,
+                "quote": "Visit DUNE-1. Attend the Dune Desk follow-up on April 6, 2027."
+              }
+            ]
+          },
+          {
+            "key": "location",
+            "value": "Dune Center",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "bcba8a87f46ed51d32d1eafcc2933c0a5a8d0a3eea6ab04217c9643817fdec20",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 22,
+                "quote": "Location: Dune Center."
+              }
+            ]
+          },
+          {
+            "key": "time",
+            "value": "11:00",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "bcba8a87f46ed51d32d1eafcc2933c0a5a8d0a3eea6ab04217c9643817fdec20",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 12,
+                "quote": "Time: 11:00."
+              }
+            ]
+          }
+        ],
+        "contributors": [
+          "rules",
+          "qwen"
+        ]
+      },
+      {
+        "taskId": "871fe3cec7e308f75023",
+        "action": [
+          {
+            "documentId": "document-2",
+            "digest": "1f363cdf59dcc921df3b1306d7097c0970833448121a65f9110a6a2e3163ce01",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 62,
+            "quote": "Visit DUNE-1. Attend the Dune Desk follow-up on April 7, 2027."
+          }
+        ],
+        "fields": [
+          {
+            "key": "date",
+            "value": "2027-04-07",
+            "evidence": [
+              {
+                "documentId": "document-2",
+                "digest": "1f363cdf59dcc921df3b1306d7097c0970833448121a65f9110a6a2e3163ce01",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 62,
+                "quote": "Visit DUNE-1. Attend the Dune Desk follow-up on April 7, 2027."
+              }
+            ]
+          },
+          {
+            "key": "location",
+            "value": "Dune Center",
+            "evidence": [
+              {
+                "documentId": "document-2",
+                "digest": "1f363cdf59dcc921df3b1306d7097c0970833448121a65f9110a6a2e3163ce01",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 22,
+                "quote": "Location: Dune Center."
+              }
+            ]
+          },
+          {
+            "key": "time",
+            "value": "11:00",
+            "evidence": [
+              {
+                "documentId": "document-2",
+                "digest": "1f363cdf59dcc921df3b1306d7097c0970833448121a65f9110a6a2e3163ce01",
+                "page": 1,
+                "line": 5,
+                "start": 0,
+                "end": 12,
+                "quote": "Time: 11:00."
+              }
+            ]
+          }
+        ],
+        "contributors": [
+          "rules",
+          "qwen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m5-27",
+    "fields": [
+      {
+        "taskId": "4387c18d077133190daa",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "e97000013699169b727a0667d28b162bed142b95681776a753185b428cd0ab9c",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 48,
+            "quote": "Print the exit receipt and bring it to Rye Desk."
+          }
+        ],
+        "fields": [],
+        "contributors": [
+          "rules"
+        ]
+      },
+      {
+        "taskId": "e153a146e6eaf6d6662c",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "e97000013699169b727a0667d28b162bed142b95681776a753185b428cd0ab9c",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 48,
+            "quote": "Print the exit receipt and bring it to Rye Desk."
+          }
+        ],
+        "fields": [
+          {
+            "key": "location",
+            "value": "Rye Desk",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "e97000013699169b727a0667d28b162bed142b95681776a753185b428cd0ab9c",
+                "page": 1,
+                "line": 2,
+                "start": 0,
+                "end": 48,
+                "quote": "Print the exit receipt and bring it to Rye Desk."
+              }
+            ]
+          }
+        ],
+        "contributors": [
+          "rules",
+          "qwen"
+        ]
+      },
+      {
+        "taskId": "9b8fc1cd0a2eeac7ee88",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "e97000013699169b727a0667d28b162bed142b95681776a753185b428cd0ab9c",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 38,
+            "quote": "Please book a follow-up with Rye Desk."
+          }
+        ],
+        "fields": [
+          {
+            "key": "phone",
+            "value": "202-555-0154",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "e97000013699169b727a0667d28b162bed142b95681776a753185b428cd0ab9c",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 22,
+                "quote": "Contact: 202-555-0154."
+              }
+            ]
+          }
+        ],
+        "contributors": [
+          "rules"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m5-28",
+    "fields": [
+      {
+        "taskId": "99a68f0d3afb780dfeed",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "903d7c3ffdbffbdf7bb3327930777c299086ea1a856c9ad320d59f3334168cf7",
+            "page": 1,
+            "line": 2,
+            "start": 0,
+            "end": 43,
+            "quote": "I. Make a paper copy of the transfer tally."
+          }
+        ],
+        "fields": [],
+        "contributors": [
+          "rules",
+          "qwen"
+        ]
+      },
+      {
+        "taskId": "194743d4f1b7d473a636",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "903d7c3ffdbffbdf7bb3327930777c299086ea1a856c9ad320d59f3334168cf7",
+            "page": 1,
+            "line": 3,
+            "start": 0,
+            "end": 51,
+            "quote": "II. Put the signed stub in the Morrow Office inbox."
+          }
+        ],
+        "fields": [
+          {
+            "key": "location",
+            "value": "the Morrow Office inbox",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "903d7c3ffdbffbdf7bb3327930777c299086ea1a856c9ad320d59f3334168cf7",
+                "page": 1,
+                "line": 3,
+                "start": 0,
+                "end": 51,
+                "quote": "II. Put the signed stub in the Morrow Office inbox."
+              }
+            ]
+          }
+        ],
+        "contributors": [
+          "qwen"
+        ]
+      },
+      {
+        "taskId": "10b413c76e7332b23a4f",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "903d7c3ffdbffbdf7bb3327930777c299086ea1a856c9ad320d59f3334168cf7",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 69,
+            "quote": "III. If the hatch is unlocked, pick up the equipment tote at Hatch C."
+          }
+        ],
+        "fields": [
+          {
+            "key": "location",
+            "value": "Hatch C",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "903d7c3ffdbffbdf7bb3327930777c299086ea1a856c9ad320d59f3334168cf7",
+                "page": 1,
+                "line": 4,
+                "start": 0,
+                "end": 69,
+                "quote": "III. If the hatch is unlocked, pick up the equipment tote at Hatch C."
+              }
+            ]
+          }
+        ],
+        "contributors": [
+          "rules",
+          "qwen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m5-29",
+    "fields": []
+  },
+  {
+    "id": "m5-30",
+    "fields": [
+      {
+        "taskId": "f027e304ad6288be63c6",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "e3fd5d90832631d12943397a52d7bfadbbfc7bd5468ca6ff78df8771b00527cc",
+            "page": 1,
+            "line": 4,
+            "start": 0,
+            "end": 42,
+            "quote": "put the signed inventory form in your bag."
+          }
+        ],
+        "fields": [],
+        "contributors": [
+          "rules"
+        ]
+      },
+      {
+        "taskId": "49cc533f72178f4a9743",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "e3fd5d90832631d12943397a52d7bfadbbfc7bd5468ca6ff78df8771b00527cc",
+            "page": 1,
+            "line": 5,
+            "start": 0,
+            "end": 24,
+            "quote": "02 Bring the copy cover."
+          }
+        ],
+        "fields": [],
+        "contributors": [
+          "rules",
+          "qwen"
+        ]
+      },
+      {
+        "taskId": "161d99feeffd64403657",
+        "action": [
+          {
+            "documentId": "document-1",
+            "digest": "e3fd5d90832631d12943397a52d7bfadbbfc7bd5468ca6ff78df8771b00527cc",
+            "page": 1,
+            "line": 6,
+            "start": 0,
+            "end": 14,
+            "quote": "03 Please call"
+          },
+          {
+            "documentId": "document-1",
+            "digest": "e3fd5d90832631d12943397a52d7bfadbbfc7bd5468ca6ff78df8771b00527cc",
+            "page": 1,
+            "line": 7,
+            "start": 0,
+            "end": 37,
+            "quote": "the loan return desk at 202-555-0168."
+          }
+        ],
+        "fields": [
+          {
+            "key": "phone",
+            "value": "202-555-0168",
+            "evidence": [
+              {
+                "documentId": "document-1",
+                "digest": "e3fd5d90832631d12943397a52d7bfadbbfc7bd5468ca6ff78df8771b00527cc",
+                "page": 1,
+                "line": 6,
+                "start": 0,
+                "end": 14,
+                "quote": "03 Please call"
+              },
+              {
+                "documentId": "document-1",
+                "digest": "e3fd5d90832631d12943397a52d7bfadbbfc7bd5468ca6ff78df8771b00527cc",
+                "page": 1,
+                "line": 7,
+                "start": 0,
+                "end": 37,
+                "quote": "the loan return desk at 202-555-0168."
+              }
+            ]
+          }
+        ],
+        "contributors": [
+          "rules"
+        ]
+      }
+    ]
+  }
+]

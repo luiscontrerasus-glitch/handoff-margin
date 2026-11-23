@@ -1,0 +1,976 @@
+[
+  {
+    "id": "v3n-01",
+    "documents": [
+      {
+        "id": "document-1",
+        "digest": "aa85b854f7c49cc9c4195510f8375c9585d1e6fbd0a3273e684d8223708d7403",
+        "filename": "ward-calendar.pdf",
+        "format": "pdf",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "FAMILY RIDER COPY / UNIT 4"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Visit LD-87. Attend the Caspian Atrium follow-up on October 8, 2027."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "Site: Arcade Three."
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": "Bring the stamped parking certificate."
+          }
+        ]
+      },
+      {
+        "id": "document-2",
+        "digest": "0f294d6aad437252dada4e5caac83052ffc8da403b8de18585afe236c996175e",
+        "filename": "dispatch-dial.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "CLOCK CONFIRMATION - FILE TOGETHER"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Visit LD-87. Reporting time: 7:35 AM."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "Dispatch records an unrelated driver change."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v3n-02",
+    "documents": [
+      {
+        "id": "document-1",
+        "digest": "0ac4fa16d28f471efc0525f9b042efa5b8a97bbfeb0d0a6eef9ac7a160640e92",
+        "filename": "double-window.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "LOW WATER RECEPTION / WEEKLY WINDOWS"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Visit LW-32. Attend the Low Water Office follow-up on October 10, 2027."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "Location: Brown Arcade."
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": "Visit LW-33. Attend the Low Water Office follow-up on October 17, 2027."
+          },
+          {
+            "page": 1,
+            "line": 5,
+            "text": "Location: Reed Arcade."
+          },
+          {
+            "page": 1,
+            "line": 6,
+            "text": "Print the ride reconciliation slip."
+          }
+        ]
+      },
+      {
+        "id": "document-2",
+        "digest": "4d5a81e7558f72560dcb3a8e3499fe89b27c045dcd8a9e40e90135240cd679bd",
+        "filename": "cancellation-signal.pdf",
+        "format": "pdf",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "VOICE BULLETIN"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "The Low Water Office follow-up has been cancelled."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "This bulletin does not list a date or a booking number."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v3n-03",
+    "documents": [
+      {
+        "id": "document-1",
+        "digest": "a424334ce5b817074872f9f31f819f4c760cc6df6ed4345844c6f50c7fb7b4e3",
+        "filename": "timed-calendar.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "KITE LAB   /   OUTPATIENT DESK"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Visit KT-81. Attend the Kestrel Theater appointment on October 12, 2027 at 2:10 PM."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "Location: Willows Lobby."
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": "Visit KT-82. Attend the Kestrel Theater appointment on October 13, 2027 at 10:10 AM."
+          },
+          {
+            "page": 1,
+            "line": 5,
+            "text": "Location: Upper Hall."
+          }
+        ]
+      },
+      {
+        "id": "document-2",
+        "digest": "ec42eb51e3b276ddc5b757c1f2a2a2e38dadfc0ab3b0c070d1f34b039f64cb99",
+        "filename": "date-named-message.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "TRANSFER DESK / DISPATCH COMMENT"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "A scheduling note states that the Kestrel Theater appointment on October 12, 2027 was cancelled."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "The October 13 entry stays on the schedule."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v3n-04",
+    "documents": [
+      {
+        "id": "document-1",
+        "digest": "d7524c57c153ce22f10d476d9e0b1fe34a04062882e3be4a8da911b565e73946",
+        "filename": "original-handoff.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "CONSIGNMENT BILL / HOUSEHOLD DESK"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Request CN-47."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "Deliver the vehicle authorization to Brick Cage."
+          }
+        ]
+      },
+      {
+        "id": "document-2",
+        "digest": "2e850f3a0c5af8715556f927b84c6ce510f421db5f22795dc673b7953591c7b7",
+        "filename": "amendment-bill.pdf",
+        "format": "pdf",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "AMENDMENT FORM / AFFECTS THE DESTINATION ONLY"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Request CN-47. Correction: Destination changes from Brick Cage to White Gallery."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "Ground floor route remains available."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v3n-05",
+    "documents": [
+      {
+        "id": "document-1",
+        "digest": "932a28557d5e4e746ffb5fc59e29aeeba5ec701172c1af51125df99697210e55",
+        "filename": "dual-consignment.pdf",
+        "format": "pdf",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "INDEPENDENT REQUEST CARDS"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Reference TL-42. Submit the household transit document to Pearl Ramp."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "Reference TL-47. Submit the household transit document to Lake Counter."
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": "Both requests use the standard document title."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v3n-06",
+    "documents": [
+      {
+        "id": "document-1",
+        "digest": "8ac7d1f3adc12861ebf50ee129101e1b63c47f8f723e8e7990c9274e53b63e93",
+        "filename": "equipment-ring.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "LOAN CALLBACK REQUEST"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Reference RC-51."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "Phone the return equipment counter."
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": "Contact number: 202-555-0106."
+          }
+        ]
+      },
+      {
+        "id": "document-2",
+        "digest": "f589ac11b5e30978d76e607ce6b6ab446a2632f6bf89586c2fb85e7e5689d5cb",
+        "filename": "desk-directory-sheets.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "CONTACT REGISTER / CURRENT EDITION"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Reference RC-51. Callback number: 202-555-0107."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "Neither number is labeled as a replacement."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v3n-07",
+    "documents": [
+      {
+        "id": "document-1",
+        "digest": "7f15b05bfb9b00bcc7e0aa48d20b6368e2d5f20ef65811c8e0a00833273fd2d5",
+        "filename": "reservation-register.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "REGISTRY RESULT > HOLD SLOT"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Request EV-95 applies to the following collection."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "Collect the small transfer stand."
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": "Print the household movement stub."
+          }
+        ]
+      },
+      {
+        "id": "document-2",
+        "digest": "55827f6766a44bdc9169e6a1ff53b15c2755b283274b2fbbc3f6bb2e7f5c7a2c",
+        "filename": "later-allocation.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "ALLOCATIONS / FAMILY COPY"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Request EV-95. Collection point: will be posted."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "The allotted bay field on the original ticket is blank."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v3n-08",
+    "documents": [
+      {
+        "id": "document-1",
+        "digest": "c214c1687c630772139dfbb8fe1304a4ca169e830a8b5dd1c4d256dd509059d3",
+        "filename": "two-release-dockets.pdf",
+        "format": "pdf",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "GEAR COLLECTION / TWO SEPARATE BOOKINGS"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Reference BG-19. Pick up the padded transfer sling from Copper Window only if authorization is granted."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "Reference BG-21. Retrieve the reacher from Onyx Cage only if authorization is granted."
+          }
+        ]
+      },
+      {
+        "id": "document-2",
+        "digest": "96a6623c758f9b1295f7f0dd33fdc27c4a8b98c6b26fda60c54785f90f67f670",
+        "filename": "release-sidecar.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "CLEARANCE EXPORT FOR HOUSEHOLD"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Record BG-19."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "Authorization status: granted."
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": ""
+          },
+          {
+            "page": 1,
+            "line": 5,
+            "text": "Record BG-21."
+          },
+          {
+            "page": 1,
+            "line": 6,
+            "text": "Authorization status: pending."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v3n-09",
+    "documents": [
+      {
+        "id": "document-1",
+        "digest": "51744406754cda34384360bdf501844428fca6f6433c63383a241e60ceeb3f76",
+        "filename": "dispatch-note.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "PAPER ROUTE / COORDINATOR COPY"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Reference YR-60. Bring the community pass only if clearance is signed and approval is confirmed."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "Print the outer travel label."
+          }
+        ]
+      },
+      {
+        "id": "document-2",
+        "digest": "3223cc78080abc4bc0e714bf8217f5c7997239b9ec9831bf54e29b8ae1b36b85",
+        "filename": "desk-check.pdf",
+        "format": "pdf",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "CHECKPOINT STATUS AS OF 09:00"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Record YR-60."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "Clearance status: signed."
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": "Approval is still outstanding."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v3n-10",
+    "documents": [
+      {
+        "id": "document-1",
+        "digest": "8bacd278ab2c27b16014d1d54c4ca61b85135aa6a2d2fe24644bb8fd204bfcf0",
+        "filename": "porter-drop.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "PAPERS FOR THE HOUSEHOLD REPRESENTATIVE"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Reference DT-88. Return the signed transport affidavit to Alder Intake after the release is received."
+          }
+        ]
+      },
+      {
+        "id": "document-2",
+        "digest": "092ffe69dd17e38f6132179ceebeac166baad30a59a327daba3ed14e87912e1f",
+        "filename": "office-confirm.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "OFFICE RESPONSE"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Record DT-88. Release status: received."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "The confirmed release applies to the return instruction."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v3n-11",
+    "documents": [
+      {
+        "id": "document-1",
+        "digest": "503df0ebb1208bc389f70ea39fbd00f053dc7f9e4e82b28223adb64455571e66",
+        "filename": "meeting-brief.pdf",
+        "format": "pdf",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "COORDINATOR COPY / EVENING VISIT"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Visit CJ-59. Attend the Mariner Hall appointment on November 4, 2027."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "Location: Silver Turnstile."
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": "Slot time: 10:15."
+          },
+          {
+            "page": 1,
+            "line": 5,
+            "text": "Print the paper transit permit."
+          }
+        ]
+      },
+      {
+        "id": "document-2",
+        "digest": "731c003b1fbcd80bc4ac7fcf05d169451c19ec10eef8017b6e363409c6f57a39",
+        "filename": "second-clock-slip.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "VISIT CLOCK EXPORT"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Visit CJ-59. Reporting time: 10:45."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "The visit clock remains open for confirmation."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v3n-12",
+    "documents": [
+      {
+        "id": "document-1",
+        "digest": "03b0886b73d54709fe2ecad8933eee442e4f9f56de19014f2d7c43c602fc883c",
+        "filename": "contact-sheet.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "VISIT CARD / LODGE DISTRICT"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Visit EA-52. Attend the Alder Court follow-up."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "Date: November 6, 2027."
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": "Arrival time: 8:25 AM."
+          },
+          {
+            "page": 1,
+            "line": 5,
+            "text": "Venue: Row D."
+          }
+        ]
+      },
+      {
+        "id": "document-2",
+        "digest": "cb80bafa314e3355b27eee72b8e29152b5d7dc2ec00fa145a09880a6de277792",
+        "filename": "scheduler-ledger.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "SCHEDULER READOUT"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Visit EA-52. Visit date: November 8, 2027."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "These printouts have equal status."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v3n-13",
+    "documents": [
+      {
+        "id": "document-1",
+        "digest": "6d88e879990c74f49cc40ca633103749ab8fee1cc253027becc25f1c20d1a328",
+        "filename": "signer-route.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "FRONT DESK TRANSFER PACKET"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Reference TS-24."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "Deliver the signed support letter."
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": "Recipient: Oak Passage."
+          },
+          {
+            "page": 1,
+            "line": 5,
+            "text": "Bring the marked copy."
+          }
+        ]
+      },
+      {
+        "id": "document-2",
+        "digest": "e5c2bb352c55c079fcb87e69ed3755c458157307625919d809b9b15c40fedaf8",
+        "filename": "receiver-ledger.pdf",
+        "format": "pdf",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "RECEIVING RECORD / PRIORITY IS UNSPECIFIED"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Reference TS-24. Delivery destination: Copper Hall."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "The listed routing note uses the same reference as the household transfer."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v3n-14",
+    "documents": [
+      {
+        "id": "document-1",
+        "digest": "6f300f9549f4bdfbf092c915552ab89349d246f6ae20149975d6e6c1e76a734e",
+        "filename": "household-taking-list.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "FAMILY MESSAGE / HANDED TO THE DRIVER"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Please make sure the signed Ridge access authorization is in your bag."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "Ring the loaner storage desk on 202-555-0191."
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": "Drivers already carry their own access slips."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v3n-15",
+    "documents": [
+      {
+        "id": "document-1",
+        "digest": "eb78a8d9d9b3c77546814078bc14e636b845c53c15f9a32c5f1030c92890c888",
+        "filename": "dual-role-dispatch.pdf",
+        "format": "pdf",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "EQUIPMENT BAY / TWO ACTIVE TEAMS"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "FACILITY STAFF TASKS:"
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "Print the operator identification sheet."
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": "The household is not responsible for the staff checklist."
+          },
+          {
+            "page": 1,
+            "line": 5,
+            "text": "HOUSEHOLD TASKS:"
+          },
+          {
+            "page": 1,
+            "line": 6,
+            "text": "Print out the crossing voucher."
+          },
+          {
+            "page": 1,
+            "line": 7,
+            "text": "Hand in the ferry support document to the Blue Counter."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v3n-16",
+    "documents": [
+      {
+        "id": "document-1",
+        "digest": "0124aa775f6ac31d6bc9374484b3fcf2f023c85fc9e5d2b6e985f52fc9b15bdc",
+        "filename": "approximate-clock-card.pdf",
+        "format": "pdf",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "TOWN CLINIC FAMILY CHECKLIST"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Visit LP-21. Attend the Sand Garden appointment on November 20, 2027 at about 3 PM."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "Site: Cedar Gate."
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": "Bring the interim escort packet."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v3n-17",
+    "documents": [
+      {
+        "id": "document-1",
+        "digest": "a4d7b009abad5733d0125b866161e37bcbc2733d36b4f70536a8b8c816809503",
+        "filename": "site-stub.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "APPOINTMENT CARD / HOUSEHOLD"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Visit HB-55. Attend the Anchor Loft follow-up on November 24, 2027."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "Site: Glass Desk."
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": "Time: 09:50."
+          }
+        ]
+      },
+      {
+        "id": "document-2",
+        "digest": "13ec69d4de8bd239074ab6af84e514d5fbb7f4d5c1c98c68ca11c757bc6b8c94",
+        "filename": "equal-corrections.pdf",
+        "format": "pdf",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "UNRANKED UPDATES / BOTH MARKED CURRENT"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Visit HB-55. Correction: Site changes from Glass Desk to Brass Bay."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "Visit HB-55. Amendment: Site changes from Glass Desk to Wood Gate."
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": "Print the portable access form."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v3n-18",
+    "documents": [
+      {
+        "id": "document-1",
+        "digest": "9bee3e68516cc18df81110a503ac3c5faad9869d9cdaf14ba2246da4f102d97c",
+        "filename": "contact-address-poster.txt",
+        "format": "text",
+        "pages": 1,
+        "lines": [
+          {
+            "page": 1,
+            "line": 1,
+            "text": "REFERENCE CARD—FYI"
+          },
+          {
+            "page": 1,
+            "line": 2,
+            "text": "Community transport hours: 08:30–14:30."
+          },
+          {
+            "page": 1,
+            "line": 3,
+            "text": "Parking records office telephone: 202-555-0162."
+          },
+          {
+            "page": 1,
+            "line": 4,
+            "text": "An old example names the west passage as the return site."
+          },
+          {
+            "page": 1,
+            "line": 5,
+            "text": "This card lists service contacts only."
+          }
+        ]
+      }
+    ]
+  }
+]

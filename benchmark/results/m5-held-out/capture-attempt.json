@@ -1,0 +1,13 @@
+{
+  "run": "m5-held-out-30-v1",
+  "attempt": 2,
+  "startedAt": "2026-11-22T22:56:12.641Z",
+  "algorithmSourceCommit": "78528925dbb5be514e8576bf0caa60903207269b",
+  "sourceAndLabelSeal": {
+    "seal.json": {
+      "sha256": "4feb8087ca3d53fe4ecb81ff05035128669ad573e766598833e2049687091022",
+      "bytes": 1398
+    }
+  },
+  "qwenRequestsPerReadablePacket": 1
+}

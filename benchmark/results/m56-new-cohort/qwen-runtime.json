@@ -1,0 +1,26 @@
+{
+  "version": "version: 1.0.0-dev (build 12633, commit 9c10c94e1)\r\nbuilt with Clang 22.1.8 for Windows x86_64",
+  "coldStartMs": 4567,
+  "peakWorkingSetMiB": 3741,
+  "ggufBytes": 2497280736,
+  "allocations": [
+    "0.02.474.321 I load_tensors:   CPU_Mapped model buffer size =   304.28 MiB",
+    "0.02.474.323 I load_tensors:      Vulkan0 model buffer size =  2375.91 MiB",
+    "0.03.996.966 I llama_context: Vulkan_Host  output buffer size =     0.58 MiB",
+    "0.04.102.181 I llama_kv_cache:    Vulkan0 KV buffer size =   288.00 MiB",
+    "0.04.132.335 I sched_reserve:    Vulkan0 compute buffer size =    79.01 MiB",
+    "0.04.132.346 I sched_reserve: Vulkan_Host compute buffer size =    22.02 MiB"
+  ],
+  "sha256": "2fde00ce69dd4899c70d020845e2638353015bba0fdf161b3eb965f2bca4464e",
+  "config": {
+    "seed": 42,
+    "temperature": 0,
+    "max_tokens": 440,
+    "context": 2048,
+    "threads": 8,
+    "gpuLayers": 99,
+    "device": "Vulkan0",
+    "timeoutMs": 90000
+  },
+  "promptSha256": "4948a5d9bf38cee27a6307828fbb6947a62f745b43c108fb83932b8193349eda"
+}

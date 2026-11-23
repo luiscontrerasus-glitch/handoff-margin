@@ -1,0 +1,230 @@
+[
+  {
+    "id": "v2n-01",
+    "scenarioFamily": "arrival-field-before-action",
+    "documents": [
+      {
+        "filename": "appointment-wire.txt",
+        "template": "arrival-first-machine-slip",
+        "sha256": "f4d347404e36be0011a7f98e22e20b8197a55513d24a7faba48ac578e5125f5f",
+        "base64": "fiBDSEVDSy1JTiBDT1BZIC8gRkFNSUxZIFJPVVRFIH4NClZpc2l0IFJILTQyLiBBcnJpdmFsIHRpbWU6IDM6MDUgcC5tLg0KT2ZmaWNlIGNvcHkgY29kZSA2MCAvIGtlZXAgZm9yIHJlY29yZHMNClZpc2l0IFJILTQyLiBBdHRlbmQgdGhlIEFtYmVyIFBpZXIgYXBwb2ludG1lbnQgb24gSnVseSA2LCAyMDI3Lg0KTG9jYXRpb246IFBhcmNlbCBIYWxsLg0KQnJpbmcgdGhlIHN0YW1wZWQgZ2F0ZSBjZXJ0aWZpY2F0ZS4="
+      }
+    ]
+  },
+  {
+    "id": "v2n-02",
+    "scenarioFamily": "separate-reference-directory",
+    "documents": [
+      {
+        "filename": "ramp-action.txt",
+        "template": "side-pocket-action-note",
+        "sha256": "8d81074a3778e82b7e4c1d7046271c8d3ae982f2ea15a06c2cd9eb956ba800f8",
+        "base64": "SE9VU0VIT0xEIExPQU4gQUNUSU9OClBob25lIHRoZSBCbGFjayBSYW5nZSBlcXVpcG1lbnQgY291bnRlci4KQSBidWlsZGluZyBwb3J0ZXIgaGFzIHRoZSB3aGVlbGNoYWlyIGFscmVhZHku"
+      },
+      {
+        "filename": "desk-directory.txt",
+        "template": "explicit-owner-directory-export",
+        "sha256": "6f3e438c598b0b546d161f769fa2a1d419f5aa3c49c9d2a1de58a1ca5fb76464",
+        "base64": "RkFNSUxZIENPTlRBQ1QgRElSRUNUT1JZCkNvbnRhY3QgZm9yIEJsYWNrIFJhbmdlIGVxdWlwbWVudCBjb3VudGVyOiAyMDItNTU1LTAxNzEuCkJvaWxlciBtYWludGVuYW5jZSBvZmZpY2U6IDIwMi01NTUtMDE3Mi4="
+      }
+    ]
+  },
+  {
+    "id": "v2n-03",
+    "scenarioFamily": "same-date-incompatible-clock",
+    "documents": [
+      {
+        "filename": "two-route-times.pdf",
+        "template": "side-by-side-time-docket",
+        "sha256": "ab9517cf72f96a62c51c1d33f975bcb5bfb649e6254edd61aae00d600cb6c6a6",
+        "base64": "JVBERi0xLjQKMSAwIG9iago8PCAvVHlwZSAvQ2F0YWxvZyAvUGFnZXMgMiAwIFIgPj4KZW5kb2JqCjIgMCBvYmoKPDwgL1R5cGUgL1BhZ2VzIC9Db3VudCAxIC9LaWRzIFszIDAgUl0gPj4KZW5kb2JqCjMgMCBvYmoKPDwgL1R5cGUgL1BhZ2UgL1BhcmVudCAyIDAgUiAvTWVkaWFCb3ggWzAgMCA2MTIgNzkyXSAvUmVzb3VyY2VzIDw8IC9Gb250IDw8IC9GMSA0IDAgUiA+PiA+PiAvQ29udGVudHMgNSAwIFIgPj4KZW5kb2JqCjQgMCBvYmoKPDwgL1R5cGUgL0ZvbnQgL1N1YnR5cGUgL1R5cGUxIC9CYXNlRm9udCAvSGVsdmV0aWNhID4+CmVuZG9iago1IDAgb2JqCjw8IC9MZW5ndGggNDIwID4+CnN0cmVhbQpCVCAvRjEgMTEgVGYgMTQgVEwgNTQgNzUwIFRkCihDT05GSVJNIEJFRk9SRSBSSURFIEJPT0tJTkcpIFRqIFQqCihWaXNpdCBRVUFZLTcuIEF0dGVuZCB0aGUgVGFycmFnb24gU3VpdGUgYXBwb2ludG1lbnQgb24gSnVseSAxMCwgMjAyNyBhdCA5IEFNLikgVGogVCoKKExvY2F0aW9uOiBFYXN0IEFyY2FkZS4pIFRqIFQqCihWaXNpdCBRVUFZLTcuIEF0dGVuZCB0aGUgVGFycmFnb24gU3VpdGUgYXBwb2ludG1lbnQgb24gSnVseSAxMCwgMjAyNyBhdCAxMSBBTS4pIFRqIFQqCihMb2NhdGlvbjogRWFzdCBBcmNhZGUuKSBUaiBUKgooVmlzaXQgUVVBWS05LiBBdHRlbmQgdGhlIFRhcnJhZ29uIFN1aXRlIGFwcG9pbnRtZW50IG9uIEp1bHkgMTUsIDIwMjcgYXQgMiBQTS4pIFRqIFQqCihMb2NhdGlvbjogRWFzdCBBcmNhZGUuKSBUaiBUKgpFVAplbmRzdHJlYW0KZW5kb2JqCnhyZWYKMCA2CjAwMDAwMDAwMDAgNjU1MzUgZiAKMDAwMDAwMDAwOSAwMDAwMCBuIAowMDAwMDAwMDU4IDAwMDAwIG4gCjAwMDAwMDAxMTUgMDAwMDAgbiAKMDAwMDAwMDI0MSAwMDAwMCBuIAowMDAwMDAwMzExIDAwMDAwIG4gCnRyYWlsZXIKPDwgL1NpemUgNiAvUm9vdCAxIDAgUiA+PgpzdGFydHhyZWYKNzgxCiUlRU9GCg=="
+      }
+    ]
+  },
+  {
+    "id": "v2n-04",
+    "scenarioFamily": "archived-receipt-followed-by-active-return",
+    "documents": [
+      {
+        "filename": "front-office-handover.txt",
+        "template": "dated-shift-archive-sheet",
+        "sha256": "7dc77f52ab9f121991e4d17d93be88316fd4a3248f401c62ca4fb77ea7bb7861",
+        "base64": "UHJldmlvdXMgc2hpZnQ6ClByaW50IHRoZSBleHBpcmVkIGJpY3ljbGUgc2hlZCBhdXRob3JpemF0aW9uLgpQaWNrIHVwIHRoZSBwb3J0YWJsZSByYW1wIGZyb20gdGhlIGJhc2VtZW50LgpDdXJyZW50IGVycmFuZHM6ClByaW50IHRoZSBiaWN5Y2xlIGxvY2tlciBwZXJtaXQuClJldHVybiB0aGUgbG9ja2VyIHJlY29yZCB0byBEb2Nrc2lkZSBXaW5kb3cu"
+      }
+    ]
+  },
+  {
+    "id": "v2n-05",
+    "scenarioFamily": "courier-release-before-return",
+    "documents": [
+      {
+        "filename": "alcove-card.txt",
+        "template": "prerequisite-suffix-record",
+        "sha256": "ef4293e45af0925a9fe2a6dc3216250de231bc37f26a525d7161632fc5b54823",
+        "base64": "QUxDT1ZFIERJU1BBVENIIMqYIEhPVVNFSE9MRApSZXR1cm4gdGhlIHRlbXBvcmFyeSBlbnRyeSBjZXJ0aWZpY2F0ZSB0byB0aGUgTm9ydGggQWxjb3ZlIHByb3ZpZGVkIHRoYXQgdGhlIGNvdXJpZXIgaGFzIGNoZWNrZWQgaW4uCkJyaW5nIHRoZSBiYWNrdXAgYWNjZXNzIGNhcmQu"
+      }
+    ]
+  },
+  {
+    "id": "v2n-06",
+    "scenarioFamily": "distinct-actions-in-one-bullet",
+    "documents": [
+      {
+        "filename": "reverse-logistics.pdf",
+        "template": "envelope-sticker-sequence",
+        "sha256": "3fa27e23a04b53563bb64435ff540d3ff0727cd5c46a21a6f2b2f32dee587c52",
+        "base64": "JVBERi0xLjQKMSAwIG9iago8PCAvVHlwZSAvQ2F0YWxvZyAvUGFnZXMgMiAwIFIgPj4KZW5kb2JqCjIgMCBvYmoKPDwgL1R5cGUgL1BhZ2VzIC9Db3VudCAxIC9LaWRzIFszIDAgUl0gPj4KZW5kb2JqCjMgMCBvYmoKPDwgL1R5cGUgL1BhZ2UgL1BhcmVudCAyIDAgUiAvTWVkaWFCb3ggWzAgMCA2MTIgNzkyXSAvUmVzb3VyY2VzIDw8IC9Gb250IDw8IC9GMSA0IDAgUiA+PiA+PiAvQ29udGVudHMgNSAwIFIgPj4KZW5kb2JqCjQgMCBvYmoKPDwgL1R5cGUgL0ZvbnQgL1N1YnR5cGUgL1R5cGUxIC9CYXNlRm9udCAvSGVsdmV0aWNhID4+CmVuZG9iago1IDAgb2JqCjw8IC9MZW5ndGggMjM1ID4+CnN0cmVhbQpCVCAvRjEgMTEgVGYgMTQgVEwgNTQgNzUwIFRkCihST1VURSBSRVFVRVNUIC8gQUNUSU9OUykgVGogVCoKKFwoYVwpIFByaW50IHRoZSBleGl0IG1hbmlmZXN0IGFuZCBzdWJtaXQgdGhlIHNpZ25hdHVyZSBzdHViIHRvIHRoZSBhbm5leC4pIFRqIFQqCihCcmluZyB0aGUgeWVsbG93IHNodXR0bGUgdm91Y2hlci4pIFRqIFQqCihUaGUgcmV0dXJuIGVudmVsb3BlIGlzIGFscmVhZHkgc2VhbGVkLikgVGogVCoKRVQKZW5kc3RyZWFtCmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1OCAwMDAwMCBuIAowMDAwMDAwMTE1IDAwMDAwIG4gCjAwMDAwMDAyNDEgMDAwMDAgbiAKMDAwMDAwMDMxMSAwMDAwMCBuIAp0cmFpbGVyCjw8IC9TaXplIDYgL1Jvb3QgMSAwIFIgPj4Kc3RhcnR4cmVmCjU5NgolJUVPRgo="
+      }
+    ]
+  },
+  {
+    "id": "v2n-07",
+    "scenarioFamily": "alternate-recipient-prohibition",
+    "documents": [
+      {
+        "filename": "handover-form.txt",
+        "template": "plain-courier-inventory",
+        "sha256": "d790a9014015e344a50edc8198c97c2814b7a43df6faff2a6bd7074e95ae6ab8",
+        "base64": "VE8gRE8gQkVGT1JFIExFQVZJTkcKSGFuZCBpbiB0aGUgYWNjZXNzIGxlZGdlciB0byBRdWFycnkgT2ZmaWNlLgpDYXJyeSB0aGUgaGFuZG92ZXIgZm9sZGVyLg=="
+      },
+      {
+        "filename": "final-routing-note.txt",
+        "template": "explicit-no-delivery-note",
+        "sha256": "f37080fe91a7167ad070be3e4959893762f21d5b21124c5b558e1f80c7d73e32",
+        "base64": "U0VDT05EIERFU0sgTUVNTwpEbyBub3QgaGFuZCBpbiB0aGUgYWNjZXNzIGxlZGdlciB0byBRdWFycnkgT2ZmaWNlLgpUaGUgY291cmllciBoYXMgYSBwaWNrdXAgc2xpcDsgdGhpcyBub3RlIGRvZXMgbm90IGFzc2lnbiBwaWNrdXAu"
+      }
+    ]
+  },
+  {
+    "id": "v2n-08",
+    "scenarioFamily": "clock-only-amendment",
+    "documents": [
+      {
+        "filename": "boarding-sheet.txt",
+        "template": "printed-group-booking-record",
+        "sha256": "99e0ce065d44f8f7327cf43d854cd26a2fec179d85e3d9f2a908f881e4e477a7",
+        "base64": "UklERSBGT0xERVIgwrcgT1VUQk9VTkQKVmlzaXQgUFItNjMuIEF0dGVuZCB0aGUgTmV0dGxlIEFubmV4IGZvbGxvdy11cCBvbiBBdWd1c3QgMjAsIDIwMjcuClNpdGU6IEJhcm4gRG9vcnMuClRpbWU6IDEyOjMwLg=="
+      },
+      {
+        "filename": "time-amendment.pdf",
+        "template": "single-field-clock-memo",
+        "sha256": "50251d72af15666e061b01c75651329cf9aa147f8253551ae18086fdb4bc8f72",
+        "base64": "JVBERi0xLjQKMSAwIG9iago8PCAvVHlwZSAvQ2F0YWxvZyAvUGFnZXMgMiAwIFIgPj4KZW5kb2JqCjIgMCBvYmoKPDwgL1R5cGUgL1BhZ2VzIC9Db3VudCAxIC9LaWRzIFszIDAgUl0gPj4KZW5kb2JqCjMgMCBvYmoKPDwgL1R5cGUgL1BhZ2UgL1BhcmVudCAyIDAgUiAvTWVkaWFCb3ggWzAgMCA2MTIgNzkyXSAvUmVzb3VyY2VzIDw8IC9Gb250IDw8IC9GMSA0IDAgUiA+PiA+PiAvQ29udGVudHMgNSAwIFIgPj4KZW5kb2JqCjQgMCBvYmoKPDwgL1R5cGUgL0ZvbnQgL1N1YnR5cGUgL1R5cGUxIC9CYXNlRm9udCAvSGVsdmV0aWNhID4+CmVuZG9iago1IDAgb2JqCjw8IC9MZW5ndGggMTc5ID4+CnN0cmVhbQpCVCAvRjEgMTEgVGYgMTQgVEwgNTQgNzUwIFRkCihFWFBMSUNJVCBBTUVORE1FTlQgLyBDTE9DSyBPTkxZKSBUaiBUKgooVmlzaXQgUFItNjMuIEFtZW5kbWVudDogVGltZTogMTM6NDAuKSBUaiBUKgooVXNlIHRoaXMgdGltZSB3aXRoIHRoZSBvcmlnaW5hbCBkZXN0aW5hdGlvbiBhbmQgZGF0ZS4pIFRqIFQqCkVUCmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDYKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDA5IDAwMDAwIG4gCjAwMDAwMDAwNTggMDAwMDAgbiAKMDAwMDAwMDExNSAwMDAwMCBuIAowMDAwMDAwMjQxIDAwMDAwIG4gCjAwMDAwMDAzMTEgMDAwMDAgbiAKdHJhaWxlcgo8PCAvU2l6ZSA2IC9Sb290IDEgMCBSID4+CnN0YXJ0eHJlZgo1NDAKJSVFT0YK"
+      }
+    ]
+  },
+  {
+    "id": "v2n-09",
+    "scenarioFamily": "arrival-window-with-no-authorized-time",
+    "documents": [
+      {
+        "filename": "slot-bulletin.txt",
+        "template": "equals-sign-time-window",
+        "sha256": "5e5d5b035e48dbef7c51e9ccbac6809fed2b5e342e32b5bc9a4d5611365835d7",
+        "base64": "SE9VUlMgQ0FSRC9ob3VzZWhvbGQgY29weQpWaXNpdCBSVi0wNC4gQXR0ZW5kIHRoZSBTYWZmcm9uIExpbmsgZm9sbG93LXVwIG9uIEF1Z3VzdCA0LCAyMDI3LgpBcnJpdmFsIHRpbWUgPSAxMDoyMOKAkzExOjEwLCBhcHBvaW50bWVudCBzbG90IHBlbmRpbmcuCkxvY2F0aW9uOiBLaXRlIERvb3IuClByaW50IHRoZSB0b2xsIHBhc3Mu"
+      }
+    ]
+  },
+  {
+    "id": "v2n-10",
+    "scenarioFamily": "two-distinct-claims-on-identical-equipment",
+    "documents": [
+      {
+        "filename": "equipment-tickets.pdf",
+        "template": "two-booking-counterfold",
+        "sha256": "a1c4efba6861468a7679e7199b8d968bf48f480dcb56c6d090f09a4a23b92a73",
+        "base64": "JVBERi0xLjQKMSAwIG9iago8PCAvVHlwZSAvQ2F0YWxvZyAvUGFnZXMgMiAwIFIgPj4KZW5kb2JqCjIgMCBvYmoKPDwgL1R5cGUgL1BhZ2VzIC9Db3VudCAxIC9LaWRzIFszIDAgUl0gPj4KZW5kb2JqCjMgMCBvYmoKPDwgL1R5cGUgL1BhZ2UgL1BhcmVudCAyIDAgUiAvTWVkaWFCb3ggWzAgMCA2MTIgNzkyXSAvUmVzb3VyY2VzIDw8IC9Gb250IDw8IC9GMSA0IDAgUiA+PiA+PiAvQ29udGVudHMgNSAwIFIgPj4KZW5kb2JqCjQgMCBvYmoKPDwgL1R5cGUgL0ZvbnQgL1N1YnR5cGUgL1R5cGUxIC9CYXNlRm9udCAvSGVsdmV0aWNhID4+CmVuZG9iago1IDAgb2JqCjw8IC9MZW5ndGggMjc0ID4+CnN0cmVhbQpCVCAvRjEgMTEgVGYgMTQgVEwgNTQgNzUwIFRkCihDT0xMRUNUSU9OIENPVVBPTlMgIC8gIENMQUlNUyBBUkUgU0VQQVJBVEUpIFRqIFQqCihCb29raW5nIFNULTQxLiBQaWNrIHVwIHRoZSBtb2JpbGl0eSByYW1wIGZyb20gUmVjZWl2aW5nIE5vcnRoLikgVGogVCoKKEJvb2tpbmcgU1QtNDIuIFBpY2sgdXAgdGhlIG1vYmlsaXR5IHJhbXAgZnJvbSBSZWNlaXZpbmcgU291dGguKSBUaiBUKgooU3VwcG9ydGluZyByZWNlaXB0cyBzdGF5IGF0IHRoZSBjb3VudGVyLikgVGogVCoKRVQKZW5kc3RyZWFtCmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1OCAwMDAwMCBuIAowMDAwMDAwMTE1IDAwMDAwIG4gCjAwMDAwMDAyNDEgMDAwMDAgbiAKMDAwMDAwMDMxMSAwMDAwMCBuIAp0cmFpbGVyCjw8IC9TaXplIDYgL1Jvb3QgMSAwIFIgPj4Kc3RhcnR4cmVmCjYzNQolJUVPRgo="
+      }
+    ]
+  },
+  {
+    "id": "v2n-11",
+    "scenarioFamily": "pending-site-with-usable-contact",
+    "documents": [
+      {
+        "filename": "borrower-help.txt",
+        "template": "pickup-point-assignment-board",
+        "sha256": "fc7164c4dfa62ac9581e6422282d6ce118173432a127a837d979f4e94d659464",
+        "base64": "Qk9SUk9XRVIgQk9BUkQgIzMyClJldHJpZXZlIHRoZSBmb2xkaW5nIHJhbXAuClBpY2t1cCBwb2ludDogYXdhaXRpbmcgYXNzaWdubWVudC4KUmluZyB0aGUgc21hbGwgcmFtcCBzdG9ja3Jvb20gb24gMjAyLTU1NS0wMTgyLgpEaXNwYXRjaCB0byB0aGUgZmFjaWxpdHkgaXMgbG9nZ2VkIHNlcGFyYXRlbHku"
+      }
+    ]
+  },
+  {
+    "id": "v2n-12",
+    "scenarioFamily": "named-cancellation-without-booking-id",
+    "documents": [
+      {
+        "filename": "original-ferry-brief.txt",
+        "template": "appointment-before-announcement",
+        "sha256": "b444e21d3f1369cf8b82e4c6a3653092ec2b84bc53c6c18ee485fced4793ce3c",
+        "base64": "UElFUiBPRkZJQ0UgV0lORE9XCkF0dGVuZCB0aGUgTW9vbmRpYWwgYXBwb2ludG1lbnQgb24gU2VwdGVtYmVyIDIsIDIwMjcgYXQgMTE6MjAuClNpdGU6IFRvd2VyIEYu"
+      },
+      {
+        "filename": "pier-urgent-word.pdf",
+        "template": "late-unkeyed-announcement",
+        "sha256": "074d417e0e6eae71c61c769835b81a3a15d02f7393750113e06f92bebd503aff",
+        "base64": "JVBERi0xLjQKMSAwIG9iago8PCAvVHlwZSAvQ2F0YWxvZyAvUGFnZXMgMiAwIFIgPj4KZW5kb2JqCjIgMCBvYmoKPDwgL1R5cGUgL1BhZ2VzIC9Db3VudCAxIC9LaWRzIFszIDAgUl0gPj4KZW5kb2JqCjMgMCBvYmoKPDwgL1R5cGUgL1BhZ2UgL1BhcmVudCAyIDAgUiAvTWVkaWFCb3ggWzAgMCA2MTIgNzkyXSAvUmVzb3VyY2VzIDw8IC9Gb250IDw8IC9GMSA0IDAgUiA+PiA+PiAvQ29udGVudHMgNSAwIFIgPj4KZW5kb2JqCjQgMCBvYmoKPDwgL1R5cGUgL0ZvbnQgL1N1YnR5cGUgL1R5cGUxIC9CYXNlRm9udCAvSGVsdmV0aWNhID4+CmVuZG9iago1IDAgb2JqCjw8IC9MZW5ndGggMTk3ID4+CnN0cmVhbQpCVCAvRjEgMTEgVGYgMTQgVEwgNTQgNzUwIFRkCihCUk9BRENBU1QgVE8gSE9VU0VIT0xEKSBUaiBUKgooVGhlIE1vb25kaWFsIGFwcG9pbnRtZW50IGlzIGNhbGxlZCBvZmYuIE5vIGNoZWNrLWluIHdpbGwgdGFrZSBwbGFjZS4pIFRqIFQqCihQcmludCB0aGUgY2FuY2VsbGF0aW9uIHZvdWNoZXIgZm9yIHlvdXIgcmVjb3Jkcy4pIFRqIFQqCkVUCmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDYKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDA5IDAwMDAwIG4gCjAwMDAwMDAwNTggMDAwMDAgbiAKMDAwMDAwMDExNSAwMDAwMCBuIAowMDAwMDAwMjQxIDAwMDAwIG4gCjAwMDAwMDAzMTEgMDAwMDAgbiAKdHJhaWxlcgo8PCAvU2l6ZSA2IC9Sb290IDEgMCBSID4+CnN0YXJ0eHJlZgo1NTgKJSVFT0YK"
+      }
+    ]
+  },
+  {
+    "id": "v2n-13",
+    "scenarioFamily": "same-form-conflicting-routing-endpoint",
+    "documents": [
+      {
+        "filename": "intake-checkout.txt",
+        "template": "issuer-route-worksheet",
+        "sha256": "a5fbe8d4e838a24cfc0f136d34d599418e6329980f089f0600c0200ff4fedf8c",
+        "base64": "VFJBTlNNSVRUQUwgQ09QWSA3NwpTdWJtaXQgdGhlIGhvdXNpbmcgdHJhbnNmZXIgY2VydGlmaWNhdGUgdG8gT3JjaGFyZCBJbnRha2UuClByaW50IHRoZSBydW5uZXIgcGFzcy4="
+      },
+      {
+        "filename": "counter-confirm.txt",
+        "template": "separate-route-reconciliation-tray",
+        "sha256": "639ca55b418ce533efbe928025122720e33e2bbdb7acaf4ed90e979e6a4f296e",
+        "base64": "Q1VSUkVOVCBDT1VOVEVSIENPUFkgNzcKU3VibWl0IHRoZSBob3VzaW5nIHRyYW5zZmVyIGNlcnRpZmljYXRlIHRvIEZsaW50IE9mZmljZS4KQm90aCBjb3BpZXMgYXBwbHkgdG8gdGhlIHNpbmdsZSBjZXJ0aWZpY2F0ZS4gTmVpdGhlciBzYXlzIGl0IHJlcGxhY2VzIHRoZSBvdGhlci4="
+      }
+    ]
+  },
+  {
+    "id": "v2n-14",
+    "scenarioFamily": "clock-present-with-date-reference-missing",
+    "documents": [
+      {
+        "filename": "adhesive-scheduling-note.pdf",
+        "template": "mixed-field-size-clock-notice",
+        "sha256": "63d069889d0e65d0a27893c29a47caf7894e68093fa3dd02fc57e2a99445ef0c",
+        "base64": "JVBERi0xLjQKMSAwIG9iago8PCAvVHlwZSAvQ2F0YWxvZyAvUGFnZXMgMiAwIFIgPj4KZW5kb2JqCjIgMCBvYmoKPDwgL1R5cGUgL1BhZ2VzIC9Db3VudCAxIC9LaWRzIFszIDAgUl0gPj4KZW5kb2JqCjMgMCBvYmoKPDwgL1R5cGUgL1BhZ2UgL1BhcmVudCAyIDAgUiAvTWVkaWFCb3ggWzAgMCA2MTIgNzkyXSAvUmVzb3VyY2VzIDw8IC9Gb250IDw8IC9GMSA0IDAgUiA+PiA+PiAvQ29udGVudHMgNSAwIFIgPj4KZW5kb2JqCjQgMCBvYmoKPDwgL1R5cGUgL0ZvbnQgL1N1YnR5cGUgL1R5cGUxIC9CYXNlRm9udCAvSGVsdmV0aWNhID4+CmVuZG9iago1IDAgb2JqCjw8IC9MZW5ndGggMjg3ID4+CnN0cmVhbQpCVCAvRjEgMTEgVGYgMTQgVEwgNTQgNzUwIFRkCihTVElDS0VSIEZST00gREVTSyAvIFRBS0UgVE8gVEhFIEZBTUlMWSkgVGogVCoKKFZpc2l0IEdMLTkuIEF0dGVuZCB0aGUgRmluZXJ5IExhbmUgYXBwb2ludG1lbnQuKSBUaiBUKgooU3RhcnQgdGltZTogMTQ6NTAuKSBUaiBUKgooRGF0ZTogc2VlIGF0dGFjaGVkIGludml0YXRpb24uKSBUaiBUKgooVmVudWU6IEp1bmlwZXIgSGFsbC4pIFRqIFQqCihEZWxpdmVyIHRoZSB2aXNpdG9yIHBhY2tldCB0byB0aGUgR3JlZW4gQ291bnRlci4pIFRqIFQqCkVUCmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDYKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDA5IDAwMDAwIG4gCjAwMDAwMDAwNTggMDAwMDAgbiAKMDAwMDAwMDExNSAwMDAwMCBuIAowMDAwMDAwMjQxIDAwMDAwIG4gCjAwMDAwMDAzMTEgMDAwMDAgbiAKdHJhaWxlcgo8PCAvU2l6ZSA2IC9Sb290IDEgMCBSID4+CnN0YXJ0eHJlZgo2NDgKJSVFT0YK"
+      }
+    ]
+  },
+  {
+    "id": "v2n-15",
+    "scenarioFamily": "cross-document-release-reference",
+    "documents": [
+      {
+        "filename": "ramp-card.txt",
+        "template": "work-order-with-explicit-suspension",
+        "sha256": "dee74a8d42f5850d9d95d6e0f85c825c7ad9733f5b17d42b9f6152f4e15f446a",
+        "base64": "V0lORE9XIFRJQ0tFVCAvIExPQU4gT0ZGSUNFClJlc2VydmF0aW9uIEYtNjEgYXBwbGllcyB0byB0aGUgZm9sbG93aW5nIGNvbGxlY3Rpb24uCkNvbGxlY3QgdGhlIGNhbm9weSByYW1wIGZyb20gdGhlIGNvdXJ0IHdpbmRvdy4KQnJpbmcgdGhlIGxvYW4gYWNrbm93bGVkZ21lbnQu"
+      },
+      {
+        "filename": "custody-register.txt",
+        "template": "reference-keyed-clearance-status",
+        "sha256": "f868635178b7fa60017436195db79c7a5a55403674b72efeade1fff4b358ec32",
+        "base64": "Q0xFQVJBTkNFIFJFQ09SRCAvIEYtNjEKUmVsZWFzZSBtdXN0IGFwcGVhciBpbiB0aGUgY3VzdG9keSByZWdpc3RlciBiZWZvcmUgdGhpcyByZXNlcnZhdGlvbiBjYW4gYmUgYWN0ZWQgb24uClRoZSByZWdpc3RlciBzaG93cyB0aGUgcmVsZWFzZSBhcyBwZW5kaW5nLg=="
+      }
+    ]
+  },
+  {
+    "id": "v2n-16",
+    "scenarioFamily": "status-log-with-simulated-export",
+    "documents": [
+      {
+        "filename": "job-output.pdf",
+        "template": "completed-actions-export-widget",
+        "sha256": "1a3043b03f812e504446fd40dde2dc2536053fd11a0fd98c3004813720ece546",
+        "base64": "JVBERi0xLjQKMSAwIG9iago8PCAvVHlwZSAvQ2F0YWxvZyAvUGFnZXMgMiAwIFIgPj4KZW5kb2JqCjIgMCBvYmoKPDwgL1R5cGUgL1BhZ2VzIC9Db3VudCAxIC9LaWRzIFszIDAgUl0gPj4KZW5kb2JqCjMgMCBvYmoKPDwgL1R5cGUgL1BhZ2UgL1BhcmVudCAyIDAgUiAvTWVkaWFCb3ggWzAgMCA2MTIgNzkyXSAvUmVzb3VyY2VzIDw8IC9Gb250IDw8IC9GMSA0IDAgUiA+PiA+PiAvQ29udGVudHMgNSAwIFIgPj4KZW5kb2JqCjQgMCBvYmoKPDwgL1R5cGUgL0ZvbnQgL1N1YnR5cGUgL1R5cGUxIC9CYXNlRm9udCAvSGVsdmV0aWNhID4+CmVuZG9iago1IDAgb2JqCjw8IC9MZW5ndGggMzM0ID4+CnN0cmVhbQpCVCAvRjEgMTEgVGYgMTQgVEwgNTQgNzUwIFRkCihBVVRPTUFURUQgQUNUSVZJVFkgRVhQT1JUIC8gRklMRSBDT1BZKSBUaiBUKgooMDY6MzAgfCBET05FIHwgUHJpbnRlZCB0aGUgc2FtcGxlIHJvdXRlIGRvY2tldC4pIFRqIFQqCigwNzoxMCB8IERPTkUgfCBSZXR1cm5lZCB0aGUgbW9iaWxpdHkgdm91Y2hlciB0byB0aGUga2lvc2suKSBUaiBUKgooU0lNVUxBVElPTiBSRVNVTFQgfCBBIGZyZXNoIHJ1biB3b3VsZCBwcmludCBhIGR1cGxpY2F0ZSByb3V0ZSBkb2NrZXQuKSBUaiBUKgooRmlsZSBmb3IgYXVkaXQuIE5vIGhvdXNlaG9sZCBhY3Rpb24gcmVxdWVzdGVkLikgVGogVCoKRVQKZW5kc3RyZWFtCmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1OCAwMDAwMCBuIAowMDAwMDAwMTE1IDAwMDAwIG4gCjAwMDAwMDAyNDEgMDAwMDAgbiAKMDAwMDAwMDMxMSAwMDAwMCBuIAp0cmFpbGVyCjw8IC9TaXplIDYgL1Jvb3QgMSAwIFIgPj4Kc3RhcnR4cmVmCjY5NQolJUVPRgo="
+      }
+    ]
+  }
+]

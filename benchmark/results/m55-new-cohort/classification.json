@@ -1,0 +1,5 @@
+{
+  "claim": "first evaluation on new, source-disjoint synthetic cohort",
+  "provenance": "Codex-authored and separately source-audited stages, no independent or clinical reviewer",
+  "engine": "Qwen3-4B-Instruct-2507-Q4_K_M"
+}

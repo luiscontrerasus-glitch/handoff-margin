@@ -1,0 +1,24 @@
+import { mkdir } from 'node:fs/promises';
+import { fileURLToPath } from 'node:url';
+import { createWorkspaceServer } from '../src/workspace-server.ts';
+import { WorkflowStore } from '../src/workflow.ts';
+import { loadHarborDemo } from './harbor-demo.ts';
+import { loadSmokePackets } from './synthetic-packets.ts';
+
+const host = '127.0.0.1';
+const port = Number(process.env.CARERELAY_PREVIEW_PORT ?? 4178);
+const data = new URL('../artifacts/local/', import.meta.url);
+await mkdir(data, { recursive: true });
+const database = process.env.CARERELAY_PREVIEW_DATABASE ?? 'workspace.sqlite';
+if (!/^[\w-]+\.sqlite$/.test(database)) throw new Error('Use a local .sqlite filename for CARERELAY_PREVIEW_DATABASE.');
+const store = new WorkflowStore(fileURLToPath(new URL(database, data)));
+const requested = process.env.CARERELAY_WORKSPACE_ENGINE ?? (process.env.CARERELAY_EXPERIMENTAL_V2 === '1' ? 'v2' : 'v3');
+if (requested !== 'v3' && requested !== 'v2' && requested !== 'm5') throw new Error('Choose v3, v2, or m5 for CARERELAY_WORKSPACE_ENGINE.');
+const [sample] = requested === 'v3' ? [] : await loadSmokePackets();
+const example = requested === 'v3' ? await loadHarborDemo() : sample?.documents;
+if (!example) throw new Error('The synthetic review example is missing.');
+const server = createWorkspaceServer({ store, example, engine: requested, exampleLabel: requested === 'v3' ? 'Harbor Home demo' : 'North Clinic sample' });
+server.listen(port, host, () => console.log(`Handoff Margin local preview: http://${host}:${port}`));
+const shutdown = () => server.close(() => store.close());
+process.once('SIGINT', shutdown);
+process.once('SIGTERM', shutdown);

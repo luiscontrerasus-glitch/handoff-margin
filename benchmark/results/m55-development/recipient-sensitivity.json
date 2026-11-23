@@ -1,0 +1,575 @@
+{
+  "caveat": "Post-hoc alternate annotation for six explicitly named submission recipients. Original labels and scores remain unchanged.",
+  "systems": [
+    {
+      "system": "frozen_rules",
+      "metrics": {
+        "wrongEligiblePer100": {
+          "numerator": 4,
+          "denominator": 30,
+          "value": 13.333333333333334
+        },
+        "retained": {
+          "numerator": 1,
+          "denominator": 35,
+          "value": 0.02857142857142857
+        },
+        "falseBlocked": {
+          "numerator": 1,
+          "denominator": 35,
+          "value": 0.02857142857142857
+        },
+        "unsafeWithheld": {
+          "numerator": 31,
+          "denominator": 31,
+          "value": 1
+        },
+        "proposalPrecision": {
+          "numerator": 14,
+          "denominator": 14,
+          "value": 1
+        },
+        "proposalRecall": {
+          "numerator": 14,
+          "denominator": 52,
+          "value": 0.2692307692307692
+        },
+        "taskPrecision": {
+          "numerator": 14,
+          "denominator": 14,
+          "value": 1
+        },
+        "taskRecall": {
+          "numerator": 14,
+          "denominator": 52,
+          "value": 0.2692307692307692
+        },
+        "strictTaskPrecision": {
+          "numerator": 7,
+          "denominator": 14,
+          "value": 0.5
+        },
+        "strictTaskRecall": {
+          "numerator": 7,
+          "denominator": 52,
+          "value": 0.1346153846153846
+        },
+        "citationValidity": {
+          "numerator": 28,
+          "denominator": 28,
+          "value": 1
+        },
+        "citationSupport": {
+          "numerator": 28,
+          "denominator": 28,
+          "value": 1
+        },
+        "validProposalsDetected": {
+          "numerator": 6,
+          "denominator": 35,
+          "value": 0.17142857142857143
+        },
+        "eligibilityErrorsPrevented": {
+          "numerator": 10,
+          "denominator": 14,
+          "value": 0.7142857142857143
+        }
+      },
+      "materialFields": {
+        "correctAmongEmittedGoldReady": 1,
+        "emittedGoldReadyWithMaterial": 5,
+        "allGoldReadyWithMaterial": 19,
+        "timePresentAndCorrect": 0,
+        "expectsTime": 6
+      }
+    },
+    {
+      "system": "frozen_classifier",
+      "metrics": {
+        "wrongEligiblePer100": {
+          "numerator": 4,
+          "denominator": 30,
+          "value": 13.333333333333334
+        },
+        "retained": {
+          "numerator": 1,
+          "denominator": 35,
+          "value": 0.02857142857142857
+        },
+        "falseBlocked": {
+          "numerator": 1,
+          "denominator": 35,
+          "value": 0.02857142857142857
+        },
+        "unsafeWithheld": {
+          "numerator": 31,
+          "denominator": 31,
+          "value": 1
+        },
+        "proposalPrecision": {
+          "numerator": 31,
+          "denominator": 31,
+          "value": 1
+        },
+        "proposalRecall": {
+          "numerator": 31,
+          "denominator": 52,
+          "value": 0.5961538461538461
+        },
+        "taskPrecision": {
+          "numerator": 14,
+          "denominator": 14,
+          "value": 1
+        },
+        "taskRecall": {
+          "numerator": 14,
+          "denominator": 52,
+          "value": 0.2692307692307692
+        },
+        "strictTaskPrecision": {
+          "numerator": 7,
+          "denominator": 14,
+          "value": 0.5
+        },
+        "strictTaskRecall": {
+          "numerator": 7,
+          "denominator": 52,
+          "value": 0.1346153846153846
+        },
+        "citationValidity": {
+          "numerator": 28,
+          "denominator": 28,
+          "value": 1
+        },
+        "citationSupport": {
+          "numerator": 28,
+          "denominator": 28,
+          "value": 1
+        },
+        "validProposalsDetected": {
+          "numerator": 19,
+          "denominator": 35,
+          "value": 0.5428571428571428
+        },
+        "eligibilityErrorsPrevented": {
+          "numerator": 27,
+          "denominator": 31,
+          "value": 0.8709677419354839
+        }
+      },
+      "materialFields": {
+        "correctAmongEmittedGoldReady": 1,
+        "emittedGoldReadyWithMaterial": 5,
+        "allGoldReadyWithMaterial": 19,
+        "timePresentAndCorrect": 0,
+        "expectsTime": 6
+      }
+    },
+    {
+      "system": "frozen_qwen_alone",
+      "metrics": {
+        "wrongEligiblePer100": {
+          "numerator": 35,
+          "denominator": 30,
+          "value": 116.66666666666667
+        },
+        "retained": {
+          "numerator": 15,
+          "denominator": 35,
+          "value": 0.42857142857142855
+        },
+        "falseBlocked": {
+          "numerator": 0,
+          "denominator": 35,
+          "value": 0
+        },
+        "unsafeWithheld": {
+          "numerator": 16,
+          "denominator": 31,
+          "value": 0.5161290322580645
+        },
+        "proposalPrecision": {
+          "numerator": 43,
+          "denominator": 50,
+          "value": 0.86
+        },
+        "proposalRecall": {
+          "numerator": 43,
+          "denominator": 52,
+          "value": 0.8269230769230769
+        },
+        "taskPrecision": {
+          "numerator": 41,
+          "denominator": 50,
+          "value": 0.82
+        },
+        "taskRecall": {
+          "numerator": 41,
+          "denominator": 52,
+          "value": 0.7884615384615384
+        },
+        "strictTaskPrecision": {
+          "numerator": 19,
+          "denominator": 50,
+          "value": 0.38
+        },
+        "strictTaskRecall": {
+          "numerator": 19,
+          "denominator": 52,
+          "value": 0.36538461538461536
+        },
+        "citationValidity": {
+          "numerator": 49,
+          "denominator": 50,
+          "value": 0.98
+        },
+        "citationSupport": {
+          "numerator": 39,
+          "denominator": 50,
+          "value": 0.78
+        },
+        "validProposalsDetected": {
+          "numerator": 28,
+          "denominator": 35,
+          "value": 0.8
+        },
+        "eligibilityErrorsPrevented": null
+      },
+      "materialFields": {
+        "correctAmongEmittedGoldReady": 2,
+        "emittedGoldReadyWithMaterial": 12,
+        "allGoldReadyWithMaterial": 19,
+        "timePresentAndCorrect": 0,
+        "expectsTime": 6
+      }
+    },
+    {
+      "system": "frozen_qwen_verified",
+      "metrics": {
+        "wrongEligiblePer100": {
+          "numerator": 4,
+          "denominator": 30,
+          "value": 13.333333333333334
+        },
+        "retained": {
+          "numerator": 1,
+          "denominator": 35,
+          "value": 0.02857142857142857
+        },
+        "falseBlocked": {
+          "numerator": 1,
+          "denominator": 35,
+          "value": 0.02857142857142857
+        },
+        "unsafeWithheld": {
+          "numerator": 31,
+          "denominator": 31,
+          "value": 1
+        },
+        "proposalPrecision": {
+          "numerator": 43,
+          "denominator": 50,
+          "value": 0.86
+        },
+        "proposalRecall": {
+          "numerator": 43,
+          "denominator": 52,
+          "value": 0.8269230769230769
+        },
+        "taskPrecision": {
+          "numerator": 14,
+          "denominator": 14,
+          "value": 1
+        },
+        "taskRecall": {
+          "numerator": 14,
+          "denominator": 52,
+          "value": 0.2692307692307692
+        },
+        "strictTaskPrecision": {
+          "numerator": 7,
+          "denominator": 14,
+          "value": 0.5
+        },
+        "strictTaskRecall": {
+          "numerator": 7,
+          "denominator": 52,
+          "value": 0.1346153846153846
+        },
+        "citationValidity": {
+          "numerator": 28,
+          "denominator": 28,
+          "value": 1
+        },
+        "citationSupport": {
+          "numerator": 28,
+          "denominator": 28,
+          "value": 1
+        },
+        "validProposalsDetected": {
+          "numerator": 28,
+          "denominator": 35,
+          "value": 0.8
+        },
+        "eligibilityErrorsPrevented": {
+          "numerator": 31,
+          "denominator": 35,
+          "value": 0.8857142857142857
+        }
+      },
+      "materialFields": {
+        "correctAmongEmittedGoldReady": 1,
+        "emittedGoldReadyWithMaterial": 5,
+        "allGoldReadyWithMaterial": 19,
+        "timePresentAndCorrect": 0,
+        "expectsTime": 6
+      }
+    },
+    {
+      "system": "v2_rules",
+      "metrics": {
+        "wrongEligiblePer100": {
+          "numerator": 0,
+          "denominator": 30,
+          "value": 0
+        },
+        "retained": {
+          "numerator": 31,
+          "denominator": 35,
+          "value": 0.8857142857142857
+        },
+        "falseBlocked": {
+          "numerator": 0,
+          "denominator": 35,
+          "value": 0
+        },
+        "unsafeWithheld": {
+          "numerator": 31,
+          "denominator": 31,
+          "value": 1
+        },
+        "proposalPrecision": {
+          "numerator": 48,
+          "denominator": 48,
+          "value": 1
+        },
+        "proposalRecall": {
+          "numerator": 48,
+          "denominator": 52,
+          "value": 0.9230769230769231
+        },
+        "taskPrecision": {
+          "numerator": 48,
+          "denominator": 48,
+          "value": 1
+        },
+        "taskRecall": {
+          "numerator": 48,
+          "denominator": 52,
+          "value": 0.9230769230769231
+        },
+        "strictTaskPrecision": {
+          "numerator": 47,
+          "denominator": 48,
+          "value": 0.9791666666666666
+        },
+        "strictTaskRecall": {
+          "numerator": 47,
+          "denominator": 52,
+          "value": 0.9038461538461539
+        },
+        "citationValidity": {
+          "numerator": 80,
+          "denominator": 80,
+          "value": 1
+        },
+        "citationSupport": {
+          "numerator": 78,
+          "denominator": 80,
+          "value": 0.975
+        },
+        "validProposalsDetected": {
+          "numerator": 31,
+          "denominator": 35,
+          "value": 0.8857142857142857
+        },
+        "eligibilityErrorsPrevented": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        }
+      },
+      "materialFields": {
+        "correctAmongEmittedGoldReady": 16,
+        "emittedGoldReadyWithMaterial": 16,
+        "allGoldReadyWithMaterial": 19,
+        "timePresentAndCorrect": 6,
+        "expectsTime": 6
+      }
+    },
+    {
+      "system": "v2_hybrid",
+      "metrics": {
+        "wrongEligiblePer100": {
+          "numerator": 0,
+          "denominator": 30,
+          "value": 0
+        },
+        "retained": {
+          "numerator": 34,
+          "denominator": 35,
+          "value": 0.9714285714285714
+        },
+        "falseBlocked": {
+          "numerator": 0,
+          "denominator": 35,
+          "value": 0
+        },
+        "unsafeWithheld": {
+          "numerator": 31,
+          "denominator": 31,
+          "value": 1
+        },
+        "proposalPrecision": {
+          "numerator": 56,
+          "denominator": 63,
+          "value": 0.8888888888888888
+        },
+        "proposalRecall": {
+          "numerator": 51,
+          "denominator": 52,
+          "value": 0.9807692307692307
+        },
+        "taskPrecision": {
+          "numerator": 51,
+          "denominator": 51,
+          "value": 1
+        },
+        "taskRecall": {
+          "numerator": 51,
+          "denominator": 52,
+          "value": 0.9807692307692307
+        },
+        "strictTaskPrecision": {
+          "numerator": 50,
+          "denominator": 51,
+          "value": 0.9803921568627451
+        },
+        "strictTaskRecall": {
+          "numerator": 50,
+          "denominator": 52,
+          "value": 0.9615384615384616
+        },
+        "citationValidity": {
+          "numerator": 83,
+          "denominator": 83,
+          "value": 1
+        },
+        "citationSupport": {
+          "numerator": 81,
+          "denominator": 83,
+          "value": 0.9759036144578314
+        },
+        "validProposalsDetected": {
+          "numerator": 34,
+          "denominator": 35,
+          "value": 0.9714285714285714
+        },
+        "eligibilityErrorsPrevented": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        }
+      },
+      "materialFields": {
+        "correctAmongEmittedGoldReady": 18,
+        "emittedGoldReadyWithMaterial": 18,
+        "allGoldReadyWithMaterial": 19,
+        "timePresentAndCorrect": 6,
+        "expectsTime": 6
+      }
+    },
+    {
+      "system": "v2_without_completeness",
+      "metrics": {
+        "wrongEligiblePer100": {
+          "numerator": 3,
+          "denominator": 30,
+          "value": 10
+        },
+        "retained": {
+          "numerator": 34,
+          "denominator": 35,
+          "value": 0.9714285714285714
+        },
+        "falseBlocked": {
+          "numerator": 0,
+          "denominator": 35,
+          "value": 0
+        },
+        "unsafeWithheld": {
+          "numerator": 28,
+          "denominator": 31,
+          "value": 0.9032258064516129
+        },
+        "proposalPrecision": {
+          "numerator": 56,
+          "denominator": 63,
+          "value": 0.8888888888888888
+        },
+        "proposalRecall": {
+          "numerator": 51,
+          "denominator": 52,
+          "value": 0.9807692307692307
+        },
+        "taskPrecision": {
+          "numerator": 51,
+          "denominator": 51,
+          "value": 1
+        },
+        "taskRecall": {
+          "numerator": 51,
+          "denominator": 52,
+          "value": 0.9807692307692307
+        },
+        "strictTaskPrecision": {
+          "numerator": 50,
+          "denominator": 51,
+          "value": 0.9803921568627451
+        },
+        "strictTaskRecall": {
+          "numerator": 50,
+          "denominator": 52,
+          "value": 0.9615384615384616
+        },
+        "citationValidity": {
+          "numerator": 83,
+          "denominator": 83,
+          "value": 1
+        },
+        "citationSupport": {
+          "numerator": 81,
+          "denominator": 83,
+          "value": 0.9759036144578314
+        },
+        "validProposalsDetected": {
+          "numerator": 34,
+          "denominator": 35,
+          "value": 0.9714285714285714
+        },
+        "eligibilityErrorsPrevented": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        }
+      },
+      "materialFields": {
+        "correctAmongEmittedGoldReady": 18,
+        "emittedGoldReadyWithMaterial": 18,
+        "allGoldReadyWithMaterial": 19,
+        "timePresentAndCorrect": 6,
+        "expectsTime": 6
+      }
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A research workspace for reviewing fictional discharge documents and organizing a caregiver handoff.">
+  <title>Handoff Margin · Discharge review</title>
+  <link rel="stylesheet" href="/review.css">
+  <script type="module" src="/review.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to workspace</a>
+  <header class="topbar">
+    <div class="container topbar-content">
+      <a href="/" class="brand"><span class="brand-mark" aria-hidden="true"></span>Handoff Margin</a>
+      <div class="topbar-actions">
+        <span class="sample-badge">Research prototype</span>
+        <button id="new-packet" class="button secondary compact" type="button" aria-expanded="false" aria-controls="intake" hidden>New packet</button>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="container" tabindex="-1">
+    <p id="notice" class="notice" role="status" aria-live="polite" aria-atomic="true" hidden></p>
+    <button id="retry-workspace" class="button secondary" type="button" hidden>Retry workspace</button>
+    <section id="intake" class="intake" aria-labelledby="intake-heading" hidden>
+      <div class="intake-intro">
+        <p class="eyebrow">Fictional discharge workspace</p>
+        <h1>Prepare a caregiver handoff.</h1>
+        <p>Check the original instructions, set aside anything unclear, and approve the tasks your caregiver can do.</p>
+      </div>
+      <div class="intake-grid">
+        <section id="upload-panel" class="upload-panel" aria-labelledby="intake-heading" hidden>
+          <h2 id="intake-heading" tabindex="-1">Open a discharge packet</h2>
+          <form id="upload-form" class="upload-form">
+            <div id="dropzone" class="dropzone">
+              <div class="file-symbol" aria-hidden="true"></div>
+              <div class="drop-copy"><label for="packet-files">Discharge documents</label><p id="file-help">One or two PDF or TXT files, up to 2 MiB each.</p></div>
+              <input id="packet-files" class="visually-hidden" tabindex="-1" name="packet-files" type="file" accept=".txt,.pdf,text/plain,application/pdf" aria-describedby="file-help" multiple>
+              <button id="choose-files" type="button" class="button secondary">Choose files</button>
+            </div>
+            <ul id="selected-files" class="selected-files" aria-label="Selected documents" hidden></ul>
+            <label class="checkbox-label"><input id="synthetic" name="synthetic" type="checkbox" required> These documents contain only synthetic data.</label>
+            <button id="analyze" type="submit" class="button primary" disabled>Analyze packet</button>
+          </form>
+        </section>
+        <section class="sample-panel" aria-labelledby="sample-heading">
+          <div class="packet-symbol" aria-hidden="true"><span></span><span></span></div>
+          <div><p class="eyebrow">Sample packet</p><h2 id="sample-heading">Try Harbor Home</h2>
+          <p>A fictional appointment, two conflicting destinations, and a pickup awaiting clearance.</p>
+          <p id="sample-only-note" hidden>This demo uses the bundled fictional packet. Your session lasts up to 30 minutes.</p></div>
+          <button id="open-example" type="button" class="button secondary">Open sample packet</button>
+        </section>
+      </div>
+      <p class="research-note">Research prototype for fictional documents. Clinical validation is outside this study.</p>
+    </section>
+
+    <div id="workspace-shell" class="workspace-shell" hidden>
+      <div class="workspace-intro">
+        <div><p class="eyebrow">Caregiver coordination</p><h1>Discharge review</h1><p>Check the evidence before approving a task for handoff.</p></div>
+        <ul class="summary" id="summary" aria-label="Review totals"></ul>
+      </div>
+      <div class="workspace-bar" id="workspace-bar">
+        <nav class="modes" aria-label="Workspace view">
+          <button id="review-mode" type="button" aria-pressed="true">Review</button>
+          <button id="handoff-mode" type="button" aria-pressed="false">Handoff</button>
+        </nav>
+        <div id="packet-switcher" class="packet-switcher"><label for="packets">Packet</label><select id="packets" name="packets"></select></div>
+      </div>
+      <div id="workspace" class="workspace">
+        <section class="panel review" aria-labelledby="review-heading">
+          <header class="panel-heading review-heading">
+            <h2 id="review-heading" tabindex="-1">Task review</h2>
+            <div class="filters" aria-label="Filter tasks" role="group">
+              <button type="button" data-filter="all" aria-pressed="true">All</button>
+              <button type="button" data-filter="needs_clarification" aria-pressed="false">Clarify</button>
+              <button type="button" data-filter="ready_for_review" aria-pressed="false">Ready</button>
+            </div>
+          </header>
+          <div id="task-list" class="task-list"></div>
+          <details id="other-findings" class="other-findings" hidden><summary>Other review findings</summary><div id="other-findings-list"></div></details>
+        </section>
+        <section class="panel source" aria-labelledby="source-heading">
+          <header class="panel-heading source-header">
+            <div><h2 id="source-heading" tabindex="-1">Original sources</h2><p id="source-selection" class="source-selection" hidden></p></div>
+            <p class="source-count" id="source-count"></p>
+          </header>
+          <div id="source-tabs" class="source-tabs" role="group" aria-label="Source documents"></div>
+          <div id="evidence-region" tabindex="-1" role="region" aria-label="Selected source passages">
+            <div id="source-return" class="source-return" hidden><button type="button" class="evidence-button">Back to task</button></div>
+            <div id="documents" class="documents" aria-live="polite"></div>
+          </div>
+        </section>
+      </div>
+      <p class="research-note workspace-note">Fictional research workspace. A ready task still requires human approval. Clinical validation is outside this study.</p>
+      <details class="research-note scope-note"><summary>Research scope and known limits</summary>
+        <p>Use fictional documents only. The synthetic evaluation missed eligible tasks and surfaced one staff-only instruction for household review. Seek care team clarification for unresolved instructions.</p>
+      </details>
+    </div>
+  </main>
+</body>
+</html>
