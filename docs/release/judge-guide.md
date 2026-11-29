@@ -6,7 +6,7 @@
 4. From Home, select **Try the playground**. In **Move an appointment**, change the date or add a conflicting date. The verifier runs on both fictional document versions and shows the resulting evidence and status.
 5. From Home, select **View benchmark results**. Compare the original held-out result to the separate paired v2/v3 evaluation and inspect the archived staff-only error.
 
-The hosted demo uses six bundled fictional packets. Each visitor's workspace is isolated and expires after 30 minutes. The hosted server disables uploads and free-text notes. Assignments are simulated. The demo video follows this bundled-packet workflow.
+The hosted demo uses six bundled fictional packets. Each visitor's workspace is isolated and expires after 30 minutes. The hosted server disables uploads and free-text notes. Assignments are simulated. The [3:02 silent walkthrough](https://github.com/luiscontrerasus-glitch/handoff-margin/releases/download/serlen-demo/Serlen-Demo-Silent.mp4) shows this bundled-packet workflow. If the hosted demo is waking after a period of inactivity, give the page a moment to load and then open a fresh sample packet.
 
 To process your own fictional files locally, install the locked dependencies and run `npm run preview:review`. Open `http://127.0.0.1:4178` and upload one or two fictional text-layer PDF or TXT files. The public README lists the original Harbor Home sample files and the offline benchmark commands.
 
