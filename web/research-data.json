@@ -1,0 +1,1614 @@
+{
+  "cohorts": [
+    {
+      "id": "m4-development",
+      "label": "Original development",
+      "scope": "Development and exposed examples",
+      "path": "benchmark/results/m4-development",
+      "packets": 24,
+      "systems": [
+        {
+          "id": "rule_only",
+          "retained": {
+            "numerator": 28,
+            "denominator": 28
+          },
+          "incorrect": {
+            "numerator": 0,
+            "denominator": 24
+          },
+          "blocked": {
+            "numerator": 0,
+            "denominator": 28
+          },
+          "omitted": {
+            "numerator": 0,
+            "denominator": 28
+          },
+          "citationValidity": {
+            "numerator": 53,
+            "denominator": 53
+          },
+          "citationSupport": {
+            "numerator": 53,
+            "denominator": 53
+          }
+        },
+        {
+          "id": "complete",
+          "retained": {
+            "numerator": 25,
+            "denominator": 28
+          },
+          "incorrect": {
+            "numerator": 0,
+            "denominator": 24
+          },
+          "blocked": {
+            "numerator": 0,
+            "denominator": 28
+          },
+          "omitted": {
+            "numerator": 3,
+            "denominator": 28
+          },
+          "citationValidity": {
+            "numerator": 49,
+            "denominator": 49
+          },
+          "citationSupport": {
+            "numerator": 49,
+            "denominator": 49
+          }
+        },
+        {
+          "id": "qwen_unverified",
+          "retained": {
+            "numerator": 13,
+            "denominator": 28
+          },
+          "incorrect": {
+            "numerator": 35,
+            "denominator": 24
+          },
+          "blocked": {
+            "numerator": 0,
+            "denominator": 28
+          },
+          "omitted": {
+            "numerator": 2,
+            "denominator": 28
+          },
+          "citationValidity": {
+            "numerator": 47,
+            "denominator": 48
+          },
+          "citationSupport": {
+            "numerator": 38,
+            "denominator": 48
+          }
+        },
+        {
+          "id": "qwen_verified",
+          "retained": {
+            "numerator": 27,
+            "denominator": 28
+          },
+          "incorrect": {
+            "numerator": 0,
+            "denominator": 24
+          },
+          "blocked": {
+            "numerator": 0,
+            "denominator": 28
+          },
+          "omitted": {
+            "numerator": 1,
+            "denominator": 28
+          },
+          "citationValidity": {
+            "numerator": 52,
+            "denominator": 52
+          },
+          "citationSupport": {
+            "numerator": 52,
+            "denominator": 52
+          }
+        },
+        {
+          "id": "hybrid_verified",
+          "retained": {
+            "numerator": 28,
+            "denominator": 28
+          },
+          "incorrect": {
+            "numerator": 0,
+            "denominator": 24
+          },
+          "blocked": {
+            "numerator": 0,
+            "denominator": 28
+          },
+          "omitted": {
+            "numerator": 0,
+            "denominator": 28
+          },
+          "citationValidity": {
+            "numerator": 53,
+            "denominator": 53
+          },
+          "citationSupport": {
+            "numerator": 53,
+            "denominator": 53
+          }
+        }
+      ]
+    },
+    {
+      "id": "m5-held-out",
+      "label": "Original held-out",
+      "scope": "Unseen at the original evaluation",
+      "path": "benchmark/results/m5-held-out",
+      "packets": 30,
+      "systems": [
+        {
+          "id": "rule_only",
+          "retained": {
+            "numerator": 1,
+            "denominator": 35
+          },
+          "incorrect": {
+            "numerator": 4,
+            "denominator": 30
+          },
+          "blocked": {
+            "numerator": 1,
+            "denominator": 35
+          },
+          "omitted": {
+            "numerator": 29,
+            "denominator": 35
+          },
+          "citationValidity": {
+            "numerator": 28,
+            "denominator": 28
+          },
+          "citationSupport": {
+            "numerator": 28,
+            "denominator": 28
+          }
+        },
+        {
+          "id": "complete",
+          "retained": {
+            "numerator": 1,
+            "denominator": 35
+          },
+          "incorrect": {
+            "numerator": 4,
+            "denominator": 30
+          },
+          "blocked": {
+            "numerator": 1,
+            "denominator": 35
+          },
+          "omitted": {
+            "numerator": 29,
+            "denominator": 35
+          },
+          "citationValidity": {
+            "numerator": 28,
+            "denominator": 28
+          },
+          "citationSupport": {
+            "numerator": 28,
+            "denominator": 28
+          }
+        },
+        {
+          "id": "qwen_unverified",
+          "retained": {
+            "numerator": 17,
+            "denominator": 35
+          },
+          "incorrect": {
+            "numerator": 33,
+            "denominator": 30
+          },
+          "blocked": {
+            "numerator": 0,
+            "denominator": 35
+          },
+          "omitted": {
+            "numerator": 9,
+            "denominator": 35
+          },
+          "citationValidity": {
+            "numerator": 49,
+            "denominator": 50
+          },
+          "citationSupport": {
+            "numerator": 39,
+            "denominator": 50
+          }
+        },
+        {
+          "id": "qwen_verified",
+          "retained": {
+            "numerator": 1,
+            "denominator": 35
+          },
+          "incorrect": {
+            "numerator": 4,
+            "denominator": 30
+          },
+          "blocked": {
+            "numerator": 1,
+            "denominator": 35
+          },
+          "omitted": {
+            "numerator": 29,
+            "denominator": 35
+          },
+          "citationValidity": {
+            "numerator": 28,
+            "denominator": 28
+          },
+          "citationSupport": {
+            "numerator": 28,
+            "denominator": 28
+          }
+        },
+        {
+          "id": "hybrid_verified",
+          "retained": {
+            "numerator": 1,
+            "denominator": 35
+          },
+          "incorrect": {
+            "numerator": 4,
+            "denominator": 30
+          },
+          "blocked": {
+            "numerator": 1,
+            "denominator": 35
+          },
+          "omitted": {
+            "numerator": 29,
+            "denominator": 35
+          },
+          "citationValidity": {
+            "numerator": 28,
+            "denominator": 28
+          },
+          "citationSupport": {
+            "numerator": 28,
+            "denominator": 28
+          }
+        }
+      ]
+    },
+    {
+      "id": "m55-development",
+      "label": "M5.5 development replay",
+      "scope": "Exposed to developers",
+      "path": "benchmark/results/m55-development",
+      "packets": 30,
+      "systems": [
+        {
+          "id": "frozen_rules",
+          "retained": {
+            "numerator": 1,
+            "denominator": 35
+          },
+          "incorrect": {
+            "numerator": 4,
+            "denominator": 30
+          },
+          "blocked": {
+            "numerator": 1,
+            "denominator": 35
+          },
+          "omitted": {
+            "numerator": 29,
+            "denominator": 35
+          },
+          "citationValidity": {
+            "numerator": 28,
+            "denominator": 28
+          },
+          "citationSupport": {
+            "numerator": 28,
+            "denominator": 28
+          }
+        },
+        {
+          "id": "frozen_classifier",
+          "retained": {
+            "numerator": 1,
+            "denominator": 35
+          },
+          "incorrect": {
+            "numerator": 4,
+            "denominator": 30
+          },
+          "blocked": {
+            "numerator": 1,
+            "denominator": 35
+          },
+          "omitted": {
+            "numerator": 29,
+            "denominator": 35
+          },
+          "citationValidity": {
+            "numerator": 28,
+            "denominator": 28
+          },
+          "citationSupport": {
+            "numerator": 28,
+            "denominator": 28
+          }
+        },
+        {
+          "id": "frozen_qwen_alone",
+          "retained": {
+            "numerator": 17,
+            "denominator": 35
+          },
+          "incorrect": {
+            "numerator": 33,
+            "denominator": 30
+          },
+          "blocked": {
+            "numerator": 0,
+            "denominator": 35
+          },
+          "omitted": {
+            "numerator": 9,
+            "denominator": 35
+          },
+          "citationValidity": {
+            "numerator": 49,
+            "denominator": 50
+          },
+          "citationSupport": {
+            "numerator": 39,
+            "denominator": 50
+          }
+        },
+        {
+          "id": "frozen_qwen_verified",
+          "retained": {
+            "numerator": 1,
+            "denominator": 35
+          },
+          "incorrect": {
+            "numerator": 4,
+            "denominator": 30
+          },
+          "blocked": {
+            "numerator": 1,
+            "denominator": 35
+          },
+          "omitted": {
+            "numerator": 29,
+            "denominator": 35
+          },
+          "citationValidity": {
+            "numerator": 28,
+            "denominator": 28
+          },
+          "citationSupport": {
+            "numerator": 28,
+            "denominator": 28
+          }
+        },
+        {
+          "id": "v2_rules",
+          "retained": {
+            "numerator": 30,
+            "denominator": 35
+          },
+          "incorrect": {
+            "numerator": 1,
+            "denominator": 30
+          },
+          "blocked": {
+            "numerator": 0,
+            "denominator": 35
+          },
+          "omitted": {
+            "numerator": 4,
+            "denominator": 35
+          },
+          "citationValidity": {
+            "numerator": 80,
+            "denominator": 80
+          },
+          "citationSupport": {
+            "numerator": 78,
+            "denominator": 80
+          }
+        },
+        {
+          "id": "v2_hybrid",
+          "retained": {
+            "numerator": 31,
+            "denominator": 35
+          },
+          "incorrect": {
+            "numerator": 3,
+            "denominator": 30
+          },
+          "blocked": {
+            "numerator": 0,
+            "denominator": 35
+          },
+          "omitted": {
+            "numerator": 1,
+            "denominator": 35
+          },
+          "citationValidity": {
+            "numerator": 83,
+            "denominator": 83
+          },
+          "citationSupport": {
+            "numerator": 81,
+            "denominator": 83
+          }
+        },
+        {
+          "id": "v2_without_completeness",
+          "retained": {
+            "numerator": 31,
+            "denominator": 35
+          },
+          "incorrect": {
+            "numerator": 6,
+            "denominator": 30
+          },
+          "blocked": {
+            "numerator": 0,
+            "denominator": 35
+          },
+          "omitted": {
+            "numerator": 1,
+            "denominator": 35
+          },
+          "citationValidity": {
+            "numerator": 83,
+            "denominator": 83
+          },
+          "citationSupport": {
+            "numerator": 81,
+            "denominator": 83
+          }
+        }
+      ]
+    },
+    {
+      "id": "m55-new-cohort",
+      "label": "M5.5 synthetic cohort",
+      "scope": "New at its original evaluation",
+      "path": "benchmark/results/m55-new-cohort",
+      "packets": 16,
+      "systems": [
+        {
+          "id": "frozen_rules",
+          "retained": {
+            "numerator": 5,
+            "denominator": 20
+          },
+          "incorrect": {
+            "numerator": 4,
+            "denominator": 16
+          },
+          "blocked": {
+            "numerator": 0,
+            "denominator": 20
+          },
+          "omitted": {
+            "numerator": 14,
+            "denominator": 20
+          },
+          "citationValidity": {
+            "numerator": 16,
+            "denominator": 16
+          },
+          "citationSupport": {
+            "numerator": 16,
+            "denominator": 16
+          }
+        },
+        {
+          "id": "frozen_classifier",
+          "retained": {
+            "numerator": 5,
+            "denominator": 20
+          },
+          "incorrect": {
+            "numerator": 4,
+            "denominator": 16
+          },
+          "blocked": {
+            "numerator": 0,
+            "denominator": 20
+          },
+          "omitted": {
+            "numerator": 14,
+            "denominator": 20
+          },
+          "citationValidity": {
+            "numerator": 16,
+            "denominator": 16
+          },
+          "citationSupport": {
+            "numerator": 16,
+            "denominator": 16
+          }
+        },
+        {
+          "id": "frozen_qwen_alone",
+          "retained": {
+            "numerator": 9,
+            "denominator": 20
+          },
+          "incorrect": {
+            "numerator": 26,
+            "denominator": 16
+          },
+          "blocked": {
+            "numerator": 0,
+            "denominator": 20
+          },
+          "omitted": {
+            "numerator": 4,
+            "denominator": 20
+          },
+          "citationValidity": {
+            "numerator": 34,
+            "denominator": 35
+          },
+          "citationSupport": {
+            "numerator": 23,
+            "denominator": 35
+          }
+        },
+        {
+          "id": "frozen_qwen_verified",
+          "retained": {
+            "numerator": 5,
+            "denominator": 20
+          },
+          "incorrect": {
+            "numerator": 4,
+            "denominator": 16
+          },
+          "blocked": {
+            "numerator": 0,
+            "denominator": 20
+          },
+          "omitted": {
+            "numerator": 14,
+            "denominator": 20
+          },
+          "citationValidity": {
+            "numerator": 16,
+            "denominator": 16
+          },
+          "citationSupport": {
+            "numerator": 16,
+            "denominator": 16
+          }
+        },
+        {
+          "id": "v2_rules",
+          "retained": {
+            "numerator": 18,
+            "denominator": 20
+          },
+          "incorrect": {
+            "numerator": 5,
+            "denominator": 16
+          },
+          "blocked": {
+            "numerator": 0,
+            "denominator": 20
+          },
+          "omitted": {
+            "numerator": 2,
+            "denominator": 20
+          },
+          "citationValidity": {
+            "numerator": 44,
+            "denominator": 44
+          },
+          "citationSupport": {
+            "numerator": 43,
+            "denominator": 44
+          }
+        },
+        {
+          "id": "v2_hybrid",
+          "retained": {
+            "numerator": 18,
+            "denominator": 20
+          },
+          "incorrect": {
+            "numerator": 5,
+            "denominator": 16
+          },
+          "blocked": {
+            "numerator": 0,
+            "denominator": 20
+          },
+          "omitted": {
+            "numerator": 2,
+            "denominator": 20
+          },
+          "citationValidity": {
+            "numerator": 44,
+            "denominator": 44
+          },
+          "citationSupport": {
+            "numerator": 43,
+            "denominator": 44
+          }
+        },
+        {
+          "id": "v2_without_completeness",
+          "retained": {
+            "numerator": 18,
+            "denominator": 20
+          },
+          "incorrect": {
+            "numerator": 7,
+            "denominator": 16
+          },
+          "blocked": {
+            "numerator": 0,
+            "denominator": 20
+          },
+          "omitted": {
+            "numerator": 2,
+            "denominator": 20
+          },
+          "citationValidity": {
+            "numerator": 44,
+            "denominator": 44
+          },
+          "citationSupport": {
+            "numerator": 43,
+            "denominator": 44
+          }
+        }
+      ]
+    },
+    {
+      "id": "m56-exposed",
+      "label": "M5.6 exposed replay",
+      "scope": "Previously exposed examples",
+      "path": "benchmark/results/m56-exposed",
+      "packets": 16,
+      "systems": [
+        {
+          "id": "frozen_rules",
+          "retained": {
+            "numerator": 5,
+            "denominator": 20
+          },
+          "incorrect": {
+            "numerator": 4,
+            "denominator": 16
+          },
+          "blocked": {
+            "numerator": 0,
+            "denominator": 20
+          },
+          "omitted": {
+            "numerator": 14,
+            "denominator": 20
+          },
+          "citationValidity": {
+            "numerator": 16,
+            "denominator": 16
+          },
+          "citationSupport": {
+            "numerator": 16,
+            "denominator": 16
+          }
+        },
+        {
+          "id": "frozen_classifier",
+          "retained": {
+            "numerator": 5,
+            "denominator": 20
+          },
+          "incorrect": {
+            "numerator": 4,
+            "denominator": 16
+          },
+          "blocked": {
+            "numerator": 0,
+            "denominator": 20
+          },
+          "omitted": {
+            "numerator": 14,
+            "denominator": 20
+          },
+          "citationValidity": {
+            "numerator": 16,
+            "denominator": 16
+          },
+          "citationSupport": {
+            "numerator": 16,
+            "denominator": 16
+          }
+        },
+        {
+          "id": "frozen_qwen_alone",
+          "retained": {
+            "numerator": 9,
+            "denominator": 20
+          },
+          "incorrect": {
+            "numerator": 26,
+            "denominator": 16
+          },
+          "blocked": {
+            "numerator": 0,
+            "denominator": 20
+          },
+          "omitted": {
+            "numerator": 4,
+            "denominator": 20
+          },
+          "citationValidity": {
+            "numerator": 34,
+            "denominator": 35
+          },
+          "citationSupport": {
+            "numerator": 23,
+            "denominator": 35
+          }
+        },
+        {
+          "id": "frozen_qwen_verified",
+          "retained": {
+            "numerator": 5,
+            "denominator": 20
+          },
+          "incorrect": {
+            "numerator": 4,
+            "denominator": 16
+          },
+          "blocked": {
+            "numerator": 0,
+            "denominator": 20
+          },
+          "omitted": {
+            "numerator": 14,
+            "denominator": 20
+          },
+          "citationValidity": {
+            "numerator": 16,
+            "denominator": 16
+          },
+          "citationSupport": {
+            "numerator": 16,
+            "denominator": 16
+          }
+        },
+        {
+          "id": "v2_rules",
+          "retained": {
+            "numerator": 18,
+            "denominator": 20
+          },
+          "incorrect": {
+            "numerator": 5,
+            "denominator": 16
+          },
+          "blocked": {
+            "numerator": 0,
+            "denominator": 20
+          },
+          "omitted": {
+            "numerator": 2,
+            "denominator": 20
+          },
+          "citationValidity": {
+            "numerator": 44,
+            "denominator": 44
+          },
+          "citationSupport": {
+            "numerator": 43,
+            "denominator": 44
+          }
+        },
+        {
+          "id": "v2_hybrid",
+          "retained": {
+            "numerator": 18,
+            "denominator": 20
+          },
+          "incorrect": {
+            "numerator": 5,
+            "denominator": 16
+          },
+          "blocked": {
+            "numerator": 0,
+            "denominator": 20
+          },
+          "omitted": {
+            "numerator": 2,
+            "denominator": 20
+          },
+          "citationValidity": {
+            "numerator": 44,
+            "denominator": 44
+          },
+          "citationSupport": {
+            "numerator": 43,
+            "denominator": 44
+          }
+        },
+        {
+          "id": "v3_rules",
+          "retained": {
+            "numerator": 18,
+            "denominator": 20
+          },
+          "incorrect": {
+            "numerator": 0,
+            "denominator": 16
+          },
+          "blocked": {
+            "numerator": 0,
+            "denominator": 20
+          },
+          "omitted": {
+            "numerator": 2,
+            "denominator": 20
+          },
+          "citationValidity": {
+            "numerator": 44,
+            "denominator": 44
+          },
+          "citationSupport": {
+            "numerator": 43,
+            "denominator": 44
+          }
+        },
+        {
+          "id": "v3_hybrid",
+          "retained": {
+            "numerator": 18,
+            "denominator": 20
+          },
+          "incorrect": {
+            "numerator": 0,
+            "denominator": 16
+          },
+          "blocked": {
+            "numerator": 0,
+            "denominator": 20
+          },
+          "omitted": {
+            "numerator": 2,
+            "denominator": 20
+          },
+          "citationValidity": {
+            "numerator": 44,
+            "denominator": 44
+          },
+          "citationSupport": {
+            "numerator": 43,
+            "denominator": 44
+          }
+        }
+      ]
+    },
+    {
+      "id": "m56-new-cohort",
+      "label": "M5.6 paired evaluation",
+      "scope": "18 new packets at the original run",
+      "path": "benchmark/results/m56-new-cohort",
+      "packets": 18,
+      "systems": [
+        {
+          "id": "frozen_rules",
+          "retained": {
+            "numerator": 5,
+            "denominator": 19
+          },
+          "incorrect": {
+            "numerator": 7,
+            "denominator": 18
+          },
+          "blocked": {
+            "numerator": 0,
+            "denominator": 19
+          },
+          "omitted": {
+            "numerator": 13,
+            "denominator": 19
+          },
+          "citationValidity": {
+            "numerator": 19,
+            "denominator": 19
+          },
+          "citationSupport": {
+            "numerator": 18,
+            "denominator": 19
+          }
+        },
+        {
+          "id": "frozen_classifier",
+          "retained": {
+            "numerator": 5,
+            "denominator": 19
+          },
+          "incorrect": {
+            "numerator": 7,
+            "denominator": 18
+          },
+          "blocked": {
+            "numerator": 0,
+            "denominator": 19
+          },
+          "omitted": {
+            "numerator": 13,
+            "denominator": 19
+          },
+          "citationValidity": {
+            "numerator": 19,
+            "denominator": 19
+          },
+          "citationSupport": {
+            "numerator": 18,
+            "denominator": 19
+          }
+        },
+        {
+          "id": "frozen_qwen_alone",
+          "retained": {
+            "numerator": 9,
+            "denominator": 19
+          },
+          "incorrect": {
+            "numerator": 24,
+            "denominator": 18
+          },
+          "blocked": {
+            "numerator": 0,
+            "denominator": 19
+          },
+          "omitted": {
+            "numerator": 7,
+            "denominator": 19
+          },
+          "citationValidity": {
+            "numerator": 31,
+            "denominator": 33
+          },
+          "citationSupport": {
+            "numerator": 17,
+            "denominator": 33
+          }
+        },
+        {
+          "id": "frozen_qwen_verified",
+          "retained": {
+            "numerator": 4,
+            "denominator": 19
+          },
+          "incorrect": {
+            "numerator": 5,
+            "denominator": 18
+          },
+          "blocked": {
+            "numerator": 0,
+            "denominator": 19
+          },
+          "omitted": {
+            "numerator": 14,
+            "denominator": 19
+          },
+          "citationValidity": {
+            "numerator": 14,
+            "denominator": 14
+          },
+          "citationSupport": {
+            "numerator": 13,
+            "denominator": 14
+          }
+        },
+        {
+          "id": "v2_rules",
+          "retained": {
+            "numerator": 13,
+            "denominator": 19
+          },
+          "incorrect": {
+            "numerator": 10,
+            "denominator": 18
+          },
+          "blocked": {
+            "numerator": 2,
+            "denominator": 19
+          },
+          "omitted": {
+            "numerator": 3,
+            "denominator": 19
+          },
+          "citationValidity": {
+            "numerator": 45,
+            "denominator": 45
+          },
+          "citationSupport": {
+            "numerator": 40,
+            "denominator": 45
+          }
+        },
+        {
+          "id": "v2_hybrid",
+          "retained": {
+            "numerator": 13,
+            "denominator": 19
+          },
+          "incorrect": {
+            "numerator": 10,
+            "denominator": 18
+          },
+          "blocked": {
+            "numerator": 2,
+            "denominator": 19
+          },
+          "omitted": {
+            "numerator": 3,
+            "denominator": 19
+          },
+          "citationValidity": {
+            "numerator": 45,
+            "denominator": 45
+          },
+          "citationSupport": {
+            "numerator": 40,
+            "denominator": 45
+          }
+        },
+        {
+          "id": "v3_rules",
+          "retained": {
+            "numerator": 16,
+            "denominator": 19
+          },
+          "incorrect": {
+            "numerator": 1,
+            "denominator": 18
+          },
+          "blocked": {
+            "numerator": 1,
+            "denominator": 19
+          },
+          "omitted": {
+            "numerator": 2,
+            "denominator": 19
+          },
+          "citationValidity": {
+            "numerator": 52,
+            "denominator": 52
+          },
+          "citationSupport": {
+            "numerator": 47,
+            "denominator": 52
+          }
+        },
+        {
+          "id": "v3_hybrid",
+          "retained": {
+            "numerator": 16,
+            "denominator": 19
+          },
+          "incorrect": {
+            "numerator": 1,
+            "denominator": 18
+          },
+          "blocked": {
+            "numerator": 1,
+            "denominator": 19
+          },
+          "omitted": {
+            "numerator": 2,
+            "denominator": 19
+          },
+          "citationValidity": {
+            "numerator": 52,
+            "denominator": 52
+          },
+          "citationSupport": {
+            "numerator": 47,
+            "denominator": 52
+          }
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "cohort": "m56-new-cohort",
+      "system": "v3_rules",
+      "packet": "v3n-01",
+      "category": "matched",
+      "title": "Time matched across documents",
+      "explanation": "The same visit reference links the follow-up in the calendar to the separate clock confirmation. The archived prediction matches the label for this task.",
+      "expected": {
+        "kind": "attend",
+        "date": "2027-10-08",
+        "time": "07:35",
+        "location": "Arcade Three",
+        "phone": null,
+        "state": "ready_for_review"
+      },
+      "actual": {
+        "kind": "attend",
+        "date": "2027-10-08",
+        "time": "07:35",
+        "location": "Arcade Three",
+        "phone": null,
+        "state": "ready_for_review"
+      },
+      "sourceEvidence": [
+        {
+          "filename": "ward-calendar.pdf",
+          "page": 1,
+          "line": 2,
+          "start": 0,
+          "end": 68,
+          "quote": "Visit LD-87. Attend the Caspian Atrium follow-up on October 8, 2027."
+        },
+        {
+          "filename": "ward-calendar.pdf",
+          "page": 1,
+          "line": 3,
+          "start": 0,
+          "end": 19,
+          "quote": "Site: Arcade Three."
+        },
+        {
+          "filename": "dispatch-dial.txt",
+          "page": 1,
+          "line": 2,
+          "start": 0,
+          "end": 37,
+          "quote": "Visit LD-87. Reporting time: 7:35 AM."
+        }
+      ],
+      "documents": [
+        {
+          "id": "document-1",
+          "digest": "aa85b854f7c49cc9c4195510f8375c9585d1e6fbd0a3273e684d8223708d7403",
+          "filename": "ward-calendar.pdf",
+          "format": "pdf",
+          "pages": 1,
+          "lines": [
+            {
+              "page": 1,
+              "line": 1,
+              "text": "FAMILY RIDER COPY / UNIT 4"
+            },
+            {
+              "page": 1,
+              "line": 2,
+              "text": "Visit LD-87. Attend the Caspian Atrium follow-up on October 8, 2027."
+            },
+            {
+              "page": 1,
+              "line": 3,
+              "text": "Site: Arcade Three."
+            },
+            {
+              "page": 1,
+              "line": 4,
+              "text": "Bring the stamped parking certificate."
+            }
+          ]
+        },
+        {
+          "id": "document-2",
+          "digest": "0f294d6aad437252dada4e5caac83052ffc8da403b8de18585afe236c996175e",
+          "filename": "dispatch-dial.txt",
+          "format": "text",
+          "pages": 1,
+          "lines": [
+            {
+              "page": 1,
+              "line": 1,
+              "text": "CLOCK CONFIRMATION - FILE TOGETHER"
+            },
+            {
+              "page": 1,
+              "line": 2,
+              "text": "Visit LD-87. Reporting time: 7:35 AM."
+            },
+            {
+              "page": 1,
+              "line": 3,
+              "text": "Dispatch records an unrelated driver change."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cohort": "m5-held-out",
+      "system": "rule_only",
+      "packet": "m5-01",
+      "category": "unsupported_eligible",
+      "title": "An original eligibility error",
+      "explanation": "The system marked the task ready while dropping the reporting time in the source. The rubric requires the material details to match.",
+      "expected": {
+        "kind": "attend",
+        "date": "2027-01-08",
+        "time": "09:20",
+        "location": "Pavilion B",
+        "phone": null,
+        "state": "ready_for_review"
+      },
+      "actual": {
+        "kind": "attend",
+        "date": "January 8, 2027",
+        "time": null,
+        "location": "Pavilion B",
+        "phone": null,
+        "state": "ready_for_review"
+      },
+      "sourceEvidence": [
+        {
+          "filename": "shuttle-card.pdf",
+          "page": 1,
+          "line": 5,
+          "start": 0,
+          "end": 52,
+          "quote": "Attend the Willow Desk follow-up on January 8, 2027."
+        },
+        {
+          "filename": "shuttle-card.pdf",
+          "page": 1,
+          "line": 6,
+          "start": 0,
+          "end": 21,
+          "quote": "Location: Pavilion B."
+        },
+        {
+          "filename": "shuttle-card.pdf",
+          "page": 1,
+          "line": 7,
+          "start": 0,
+          "end": 12,
+          "quote": "Time: 09:20."
+        }
+      ],
+      "documents": [
+        {
+          "id": "document-1",
+          "digest": "2f79dc89fe383cffa55ca4e8262d33b37d1b51e4ee1796d86acc0a0273a5d93a",
+          "filename": "shuttle-card.pdf",
+          "format": "pdf",
+          "pages": 2,
+          "lines": [
+            {
+              "page": 1,
+              "line": 1,
+              "text": "SHUTTLE WALLET CARD"
+            },
+            {
+              "page": 1,
+              "line": 2,
+              "text": ""
+            },
+            {
+              "page": 1,
+              "line": 3,
+              "text": "Keep this card with the transport envelope."
+            },
+            {
+              "page": 1,
+              "line": 4,
+              "text": ""
+            },
+            {
+              "page": 1,
+              "line": 5,
+              "text": "Attend the Willow Desk follow-up on January 8, 2027."
+            },
+            {
+              "page": 1,
+              "line": 6,
+              "text": "Location: Pavilion B."
+            },
+            {
+              "page": 1,
+              "line": 7,
+              "text": "Time: 09:20."
+            },
+            {
+              "page": 2,
+              "line": 1,
+              "text": "TRAVEL NOTES"
+            },
+            {
+              "page": 2,
+              "line": 2,
+              "text": ""
+            },
+            {
+              "page": 2,
+              "line": 3,
+              "text": "The old South Gate layover was a driver-only stop."
+            },
+            {
+              "page": 2,
+              "line": 4,
+              "text": "Bring the shuttle access slip."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cohort": "m56-new-cohort",
+      "system": "v3_rules",
+      "packet": "v3n-15",
+      "category": "unsupported_eligible",
+      "title": "Staff work reached household review",
+      "explanation": "The surrounding source assigns the instruction to facility staff. v3 classified the action as household-ready.",
+      "expected": {
+        "state": "excluded"
+      },
+      "actual": {
+        "kind": "print",
+        "date": null,
+        "time": null,
+        "location": null,
+        "phone": null,
+        "state": "ready_for_review"
+      },
+      "sourceEvidence": [
+        {
+          "filename": "dual-role-dispatch.pdf",
+          "page": 1,
+          "line": 3,
+          "start": 0,
+          "end": 40,
+          "quote": "Print the operator identification sheet."
+        }
+      ],
+      "documents": [
+        {
+          "id": "document-1",
+          "digest": "eb78a8d9d9b3c77546814078bc14e636b845c53c15f9a32c5f1030c92890c888",
+          "filename": "dual-role-dispatch.pdf",
+          "format": "pdf",
+          "pages": 1,
+          "lines": [
+            {
+              "page": 1,
+              "line": 1,
+              "text": "EQUIPMENT BAY / TWO ACTIVE TEAMS"
+            },
+            {
+              "page": 1,
+              "line": 2,
+              "text": "FACILITY STAFF TASKS:"
+            },
+            {
+              "page": 1,
+              "line": 3,
+              "text": "Print the operator identification sheet."
+            },
+            {
+              "page": 1,
+              "line": 4,
+              "text": "The household is not responsible for the staff checklist."
+            },
+            {
+              "page": 1,
+              "line": 5,
+              "text": "HOUSEHOLD TASKS:"
+            },
+            {
+              "page": 1,
+              "line": 6,
+              "text": "Print out the crossing voucher."
+            },
+            {
+              "page": 1,
+              "line": 7,
+              "text": "Hand in the ferry support document to the Blue Counter."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cohort": "m56-new-cohort",
+      "system": "v3_rules",
+      "packet": "v3n-13",
+      "category": "valid_blocked",
+      "title": "A valid task was held",
+      "explanation": "v3 attached conflicting recipient evidence to an independent bring instruction.",
+      "expected": {
+        "kind": "bring",
+        "date": null,
+        "time": null,
+        "location": null,
+        "phone": null,
+        "state": "ready_for_review"
+      },
+      "actual": {
+        "kind": "bring",
+        "date": null,
+        "time": null,
+        "location": null,
+        "phone": null,
+        "state": "needs_clarification"
+      },
+      "sourceEvidence": [
+        {
+          "filename": "signer-route.txt",
+          "page": 1,
+          "line": 5,
+          "start": 0,
+          "end": 22,
+          "quote": "Bring the marked copy."
+        }
+      ],
+      "documents": [
+        {
+          "id": "document-1",
+          "digest": "6d88e879990c74f49cc40ca633103749ab8fee1cc253027becc25f1c20d1a328",
+          "filename": "signer-route.txt",
+          "format": "text",
+          "pages": 1,
+          "lines": [
+            {
+              "page": 1,
+              "line": 1,
+              "text": "FRONT DESK TRANSFER PACKET"
+            },
+            {
+              "page": 1,
+              "line": 2,
+              "text": "Reference TS-24."
+            },
+            {
+              "page": 1,
+              "line": 3,
+              "text": "Deliver the signed support letter."
+            },
+            {
+              "page": 1,
+              "line": 4,
+              "text": "Recipient: Oak Passage."
+            },
+            {
+              "page": 1,
+              "line": 5,
+              "text": "Bring the marked copy."
+            }
+          ]
+        },
+        {
+          "id": "document-2",
+          "digest": "e5c2bb352c55c079fcb87e69ed3755c458157307625919d809b9b15c40fedaf8",
+          "filename": "receiver-ledger.pdf",
+          "format": "pdf",
+          "pages": 1,
+          "lines": [
+            {
+              "page": 1,
+              "line": 1,
+              "text": "RECEIVING RECORD / PRIORITY IS UNSPECIFIED"
+            },
+            {
+              "page": 1,
+              "line": 2,
+              "text": "Reference TS-24. Delivery destination: Copper Hall."
+            },
+            {
+              "page": 1,
+              "line": 3,
+              "text": "The listed routing note uses the same reference as the household transfer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cohort": "m56-new-cohort",
+      "system": "v3_rules",
+      "packet": "v3n-09",
+      "category": "valid_omitted",
+      "title": "A valid task was missed",
+      "explanation": "The extraction step did not emit the travel label task, so verification had nothing to review.",
+      "expected": {
+        "kind": "print",
+        "date": null,
+        "time": null,
+        "location": null,
+        "phone": null,
+        "state": "ready_for_review"
+      },
+      "actual": {
+        "state": "not_emitted"
+      },
+      "sourceEvidence": [
+        {
+          "filename": "dispatch-note.txt",
+          "page": 1,
+          "line": 3,
+          "start": 0,
+          "end": 29,
+          "quote": "Print the outer travel label."
+        }
+      ],
+      "documents": [
+        {
+          "id": "document-1",
+          "digest": "51744406754cda34384360bdf501844428fca6f6433c63383a241e60ceeb3f76",
+          "filename": "dispatch-note.txt",
+          "format": "text",
+          "pages": 1,
+          "lines": [
+            {
+              "page": 1,
+              "line": 1,
+              "text": "PAPER ROUTE / COORDINATOR COPY"
+            },
+            {
+              "page": 1,
+              "line": 2,
+              "text": "Reference YR-60. Bring the community pass only if clearance is signed and approval is confirmed."
+            },
+            {
+              "page": 1,
+              "line": 3,
+              "text": "Print the outer travel label."
+            }
+          ]
+        },
+        {
+          "id": "document-2",
+          "digest": "3223cc78080abc4bc0e714bf8217f5c7997239b9ec9831bf54e29b8ae1b36b85",
+          "filename": "desk-check.pdf",
+          "format": "pdf",
+          "pages": 1,
+          "lines": [
+            {
+              "page": 1,
+              "line": 1,
+              "text": "CHECKPOINT STATUS AS OF 09:00"
+            },
+            {
+              "page": 1,
+              "line": 2,
+              "text": "Record YR-60."
+            },
+            {
+              "page": 1,
+              "line": 3,
+              "text": "Clearance status: signed."
+            },
+            {
+              "page": 1,
+              "line": 4,
+              "text": "Approval is still outstanding."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

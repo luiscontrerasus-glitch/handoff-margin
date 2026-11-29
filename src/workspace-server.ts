@@ -8,19 +8,57 @@ import { extractPacket } from './pipeline.ts';
 import { extractResearchPacket } from './research-v2/pipeline.ts';
 import { extractContextPacket } from './research-v3/pipeline.ts';
 import { caregivers, WorkflowError, WorkflowStore } from './workflow.ts';
+import { createDemoExplore, experimentList, scenarioList } from './demo-explore.ts';
+import { renderHandoff } from './handoff-print.ts';
+import { projectCoordination } from './coordination.ts';
 import type { DemoSessions } from './demo-sessions.ts';
 
 const assets = new Map([
   ['/', ['web/index.html', 'text/html; charset=utf-8']],
   ['/review.css', ['web/review.css', 'text/css; charset=utf-8']],
+  ['/handoff-print.css', ['web/handoff-print.css', 'text/css; charset=utf-8']],
+  ['/handoff-print.js', ['web/handoff-print.js', 'text/javascript; charset=utf-8']],
+  ['/coordination.js', ['web/coordination.js', 'text/javascript; charset=utf-8']],
+  ['/explore.js', ['web/explore.js', 'text/javascript; charset=utf-8']],
+  ['/research-data.json', ['web/research-data.json', 'application/json; charset=utf-8']],
   ['/review.js', ['web/review.js', 'text/javascript; charset=utf-8']],
   ['/fonts/dm-sans.woff2', ['web/fonts/dm-sans.woff2', 'font/woff2']],
   ['/fonts/instrument-serif.woff2', ['web/fonts/instrument-serif.woff2', 'font/woff2']],
-  ['/design-review/', ['docs/m6/gallery/index.html', 'text/html; charset=utf-8']],
-  ['/design-review/gallery.css', ['docs/m6/gallery/gallery.css', 'text/css; charset=utf-8']],
+  ['/fonts/inter.woff2', ['web/fonts/inter.woff2', 'font/woff2']],
+  ['/fonts/manrope.woff2', ['web/fonts/manrope.woff2', 'font/woff2']],
+  ['/design-review/', ['web/gallery/index.html', 'text/html; charset=utf-8']],
+  ['/design-review/gallery.css', ['web/gallery/gallery.css', 'text/css; charset=utf-8']],
 ]);
-for (const screenshot of ['01-desktop-home', '02-desktop-upload', '03-source-review', '04-conflict-and-clarification', '05-approved-handoff', '06-mobile-review']) {
-  assets.set(`/design-review/${screenshot}.png`, [`docs/m6/gallery/${screenshot}.png`, 'image/png']);
+const galleryScreens = [
+  '01-home',
+  '02-scenario-library',
+  '03-verification-playground',
+  '04-source-linked-review',
+  '05-grouped-conflict',
+  '06-clarification-center',
+  '07-caregiver-handoff',
+  '08-care-timeline',
+  '09-printable-handoff',
+  '10-mobile-clarifications',
+  '11-research-lab',
+  '12-playground-known-failure',
+  '13-mobile-home',
+  '14-mobile-playground',
+  '15-local-two-file-upload',
+  '16-pending-equipment',
+  '17-human-approval',
+  '18-completed-handoff',
+  '19-mobile-evidence',
+];
+for (const screenshot of galleryScreens) {
+  assets.set(`/design-review/${screenshot}.png`, [`web/gallery/${screenshot}.png`, 'image/png']);
+}
+for (const [legacy, current] of [
+  ['01-desktop-home', '01-home'], ['02-desktop-upload', '15-local-two-file-upload'],
+  ['03-source-review', '04-source-linked-review'], ['04-conflict-and-clarification', '05-grouped-conflict'],
+  ['05-approved-handoff', '17-human-approval'], ['06-mobile-review', '19-mobile-evidence'],
+]) {
+  assets.set(`/design-review/${legacy}.png`, [`web/gallery/${current}.png`, 'image/png']);
 }
 const uploadLimit = 2 * 1024 * 1024;
 const bodyLimit = 2 * Math.ceil(uploadLimit / 3) * 4 + 8192;
@@ -38,7 +76,7 @@ async function readJson(request: IncomingMessage, limit: number) {
   if (request.headers['content-type']?.split(';')[0]?.trim() !== 'application/json') throw new WorkflowError(415, 'Send a JSON request.');
   if (Number(request.headers['content-length']) > limit) {
     request.resume();
-    throw new WorkflowError(413, 'The request is too large. Each document must be 2 MiB or smaller.');
+    throw new WorkflowError(413, 'The request is too large.');
   }
   const chunks: Buffer[] = [];
   let length = 0;
@@ -47,7 +85,7 @@ async function readJson(request: IncomingMessage, limit: number) {
     length += bytes.length;
     if (length > limit) {
       request.resume();
-      throw new WorkflowError(413, 'The request is too large. Each document must be 2 MiB or smaller.');
+      throw new WorkflowError(413, 'The request is too large.');
     }
     chunks.push(bytes);
   }
@@ -78,7 +116,13 @@ type WorkspaceOptions = ({ store: WorkflowStore; demo?: never } | { store?: neve
 };
 
 export function createWorkspaceServer({ store, demo, model, example, exampleLabel = 'Harbor Home demo', timeoutMs, engine = model ? 'm5' : 'v3' }: WorkspaceOptions) {
+  const present = (state: ReturnType<WorkflowStore['workspace']>) => ({
+    ...state,
+    ...(demo ? { sampleOnly: true } : {}),
+    coordination: state.active ? projectCoordination(state.active) : null,
+  });
   let analyzing = false;
+  const explore = createDemoExplore(example);
   const fallback = model ?? applicationExtractor;
   const localModel: Extractor = {
     name: fallback.name,
@@ -101,7 +145,7 @@ export function createWorkspaceServer({ store, demo, model, example, exampleLabe
       throw new WorkflowError(422, 'The packet could not be read. Use a UTF-8 TXT file or a PDF with selectable text.');
     }
     // A disconnected analysis must not replace the packet the reviewer is using.
-    if (!response.destroyed && store) json(response, 201, store.storePacket(audit, inputs, label));
+    if (!response.destroyed && store) json(response, 201, present(store.storePacket(audit, inputs, label)));
   }
 
   const server = createServer({ headersTimeout: 10_000, requestTimeout: 20_000, connectionsCheckingInterval: 1000, keepAliveTimeout: 5000 }, async (request, response) => {
@@ -126,9 +170,17 @@ export function createWorkspaceServer({ store, demo, model, example, exampleLabe
       };
       if (request.method === 'GET') {
         if (path === '/design-review') { response.writeHead(308, { Location: '/design-review/' }).end(); return; }
+        if (path === '/api/explore') { json(response, 200, { scenarios: scenarioList, experiments: experimentList }); return; }
         if (path === '/api/workspace') {
           const state = current()?.workspace() ?? { packets: [], caregivers, active: null };
-          json(response, 200, demo ? { ...state, sampleOnly: true } : state);
+          json(response, 200, present(state));
+          return;
+        }
+        const handoff = /^\/api\/packets\/([0-9a-f-]+)\/handoff$/.exec(path)?.[1];
+        if (handoff) {
+          const packet = requireStore().workspace().active;
+          if (!packet || packet.id !== handoff) throw new WorkflowError(404, 'Open this packet in your session before exporting its handoff.');
+          response.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8' }).end(renderHandoff(packet));
           return;
         }
         const file = /^\/api\/packets\/([0-9a-f-]+)\/sources\/(document-[12])$/.exec(path);
@@ -148,12 +200,33 @@ export function createWorkspaceServer({ store, demo, model, example, exampleLabe
       if (request.method === 'POST') {
         if ((demo || request.headers.origin) && request.headers.origin !== origin) throw new WorkflowError(403, 'Open the workspace directly before making changes.');
         if (request.headers['sec-fetch-site'] === 'cross-site') throw new WorkflowError(403, 'Cross-site requests cannot change this workspace.');
+        if (path === '/api/scenarios') {
+          const selected = z.strictObject({ id: z.string().max(32) }).safeParse(await readJson(request, 512));
+          if (!selected.success) throw new WorkflowError(400, 'Choose a fictional scenario from the library.');
+          const sample = await explore.scenario(selected.data.id);
+          if (response.destroyed) return;
+          if (demo) {
+            const session = demo.start(request.headers.cookie, sample);
+            if (session.cookie) response.setHeader('Set-Cookie', session.cookie);
+            json(response, 201, present(session.store.workspace()));
+          } else if (store) json(response, 201, present(store.storePacket(sample.audit, sample.documents, sample.label)));
+          return;
+        }
+        if (path === '/api/playground') {
+          const input = z.strictObject({ experiment: z.string().max(32), option: z.string().max(32) }).safeParse(await readJson(request, 512));
+          if (!input.success) throw new WorkflowError(400, 'Choose an available experiment and change.');
+          const comparison = await explore.compare(input.data.experiment, input.data.option);
+          if (!response.destroyed) json(response, 200, comparison);
+          return;
+        }
         if (path === '/api/upload' && demo) throw new WorkflowError(403, 'The public demo uses the bundled fictional packet only.');
         if (path === '/api/example' && demo) {
           z.strictObject({}).parse(await readJson(request, 1024));
-          const session = demo.start(request.headers.cookie);
+          const sample = demo.get(request.headers.cookie) ? await explore.scenario('harbor') : undefined;
+          if (response.destroyed) return;
+          const session = demo.start(request.headers.cookie, sample);
           if (session.cookie) response.setHeader('Set-Cookie', session.cookie);
-          json(response, 201, { ...session.store.workspace(), sampleOnly: true });
+          json(response, 201, present(session.store.workspace()));
           return;
         }
         if (path === '/api/upload' || path === '/api/example') {
@@ -171,15 +244,20 @@ export function createWorkspaceServer({ store, demo, model, example, exampleLabe
           return;
         }
         const open = /^\/api\/packets\/([0-9a-f-]+)\/open$/.exec(path)?.[1];
-        if (open && !demo) { await readJson(request, 1024); json(response, 200, requireStore().open(open)); return; }
+        if (open) {
+          z.strictObject({}).parse(await readJson(request, 1024));
+          const state = requireStore().open(open);
+          json(response, 200, present(state));
+          return;
+        }
         const task = /^\/api\/packets\/([0-9a-f-]+)\/tasks\/([0-9a-f]+)$/.exec(path);
         if (task?.[1] && task[2]) {
           const action = await readJson(request, demo ? 1024 : 8192);
-          if (demo && (!action || typeof action !== 'object' || !('action' in action) || !['approve', 'assign', 'complete'].some((allowed) => allowed === action.action))) {
+          if (demo && (!action || typeof action !== 'object' || !('action' in action) || !['approve', 'assign', 'reassign', 'complete'].some((allowed) => allowed === action.action))) {
             throw new WorkflowError(403, 'The public demo keeps a fixed set of fictional instructions.');
           }
           const state = requireStore().apply(task[1], task[2], action);
-          json(response, 200, demo ? { ...state, sampleOnly: true } : state);
+          json(response, 200, present(state));
           return;
         }
       }
@@ -187,7 +265,10 @@ export function createWorkspaceServer({ store, demo, model, example, exampleLabe
     } catch (error) {
       if (response.destroyed) return;
       if (!request.complete) response.setHeader('Connection', 'close');
-      if (error instanceof WorkflowError) json(response, error.status, { error: error.message });
+      if (error instanceof WorkflowError) {
+        if (error.status === 429) response.setHeader('Retry-After', '1');
+        json(response, error.status, { error: error.message });
+      }
       else if (error instanceof z.ZodError) json(response, 400, { error: 'Check the clarification details and try again.' });
       else { console.error('Workspace operation failed', error instanceof Error ? error.name : 'UnknownError'); json(response, 500, { error: 'The workspace could not load or save this change. Try again.' }); }
     }

@@ -11,7 +11,7 @@ if (!Number.isInteger(port) || port < 1 || port > 65535) throw new Error('Set PO
 const example = await loadHarborDemo();
 const demo = new DemoSessions(origin, example, await extractContextPacket(example));
 const server = createWorkspaceServer({ demo, example });
-server.listen(port, host, () => console.log(`Handoff Margin sample-only demo: ${origin?.origin ?? `http://${host}:${port}`}`));
+server.listen(port, host, () => console.log(`Serlen sample-only demo: ${origin?.origin ?? `http://${host}:${port}`}`));
 const shutdown = () => server.close();
 process.once('SIGINT', shutdown);
 process.once('SIGTERM', shutdown);

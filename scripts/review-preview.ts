@@ -18,7 +18,7 @@ const [sample] = requested === 'v3' ? [] : await loadSmokePackets();
 const example = requested === 'v3' ? await loadHarborDemo() : sample?.documents;
 if (!example) throw new Error('The synthetic review example is missing.');
 const server = createWorkspaceServer({ store, example, engine: requested, exampleLabel: requested === 'v3' ? 'Harbor Home demo' : 'North Clinic sample' });
-server.listen(port, host, () => console.log(`Handoff Margin local preview: http://${host}:${port}`));
+server.listen(port, host, () => console.log(`Serlen local preview: http://${host}:${port}`));
 const shutdown = () => server.close(() => store.close());
 process.once('SIGINT', shutdown);
 process.once('SIGTERM', shutdown);

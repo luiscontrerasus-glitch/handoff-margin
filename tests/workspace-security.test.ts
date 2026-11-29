@@ -85,6 +85,15 @@ test('sample-only delivery isolates visitors and refuses inputs that could creat
   });
   assert.equal((await fetch(`${url}/api/workspace`)).status, 403);
   assert.equal((await access('/api/example', undefined, {}, 'https://outside.example')).status, 403);
+  assert.equal((await access('/api/scenarios', undefined, { id: 'willow' }, 'https://outside.example')).status, 403);
+  assert.equal((await access('/api/playground', undefined, { experiment: 'date', option: 'later' }, 'https://outside.example')).status, 403);
+  assert.equal((await access('/api/scenarios', undefined, { id: 'willow', text: 'extra data' })).status, 400);
+  assert.equal((await access('/api/playground', undefined, { experiment: 'date', option: 'later', text: 'extra data' })).status, 400);
+  assert.equal((await access('/api/playground', undefined, { experiment: 'date', option: 'named' })).status, 400);
+  assert.equal((await access('/api/playground', undefined, { experiment: 'date', option: 'x'.repeat(560) })).status, 413);
+  const playground = await access('/api/playground', undefined, { experiment: 'cancel', option: 'named' });
+  assert.equal(playground.headers.get('set-cookie'), null);
+  assert.equal((await playground.json()).modified.tasks[0].status, 'cancelled');
   assert.equal((await access('/api/upload', undefined, packetUpload('other.txt'))).status, 403);
   assert.deepEqual((await (await access('/api/workspace')).json()).packets, []);
   assert.equal((await access('/api/example', undefined, { name: 'other packet' })).status, 400);
@@ -110,13 +119,39 @@ test('sample-only delivery isolates visitors and refuses inputs that could creat
   assert.equal((await access('/api/example', undefined, {})).status, 503);
   assert.equal((await access(firstSource)).status, 404);
   assert.equal((await access(firstSource, secondCookie)).status, 404);
+  const print = `/api/packets/${packet.id}/handoff`;
+  assert.equal((await access(print)).status, 404);
+  assert.equal((await access(print, secondCookie)).status, 404);
+  const beforeApproval = await access(print, firstCookie);
+  assert.match(await beforeApproval.text(), /No tasks have been approved/);
   assert.equal((await access(firstRoute, secondCookie, { action: 'approve' })).status, 409);
   assert.equal((await access(`/api/packets/${packet.id}/tasks/${held.id}`, firstCookie, { action: 'record_clarification', statement: 'Private note' })).status, 403);
-  assert.equal((await access(`/api/packets/${packet.id}/tasks/${held.id}`, firstCookie, { action: 'approve' })).status, 409);
+  const heldRoute = `/api/packets/${packet.id}/tasks/${held.id}`;
+  for (const action of [
+    { action: 'approve' }, { action: 'assign', caregiver: 'Avery Chen' },
+    { action: 'reassign', caregiver: 'Morgan Brooks' }, { action: 'complete' },
+  ]) assert.equal((await access(heldRoute, firstCookie, action)).status, 409);
   assert.equal((await access(firstRoute, firstCookie, { action: 'assign', caregiver: 'Avery Chen' })).status, 409);
   for (const action of [{ action: 'approve' }, { action: 'assign', caregiver: 'Avery Chen' }, { action: 'complete' }, { action: 'complete' }]) {
     assert.equal((await access(firstRoute, firstCookie, action)).status, 200);
   }
+  const switched = await access('/api/scenarios', firstCookie, { id: 'willow' });
+  assert.equal(switched.headers.get('set-cookie'), null);
+  const willow = (await switched.json()).active;
+  assert.equal(willow.label, 'Willow Entrance');
+  assert.equal((await access(print, firstCookie)).status, 404);
+  assert.equal((await access(`/api/packets/${willow.id}/open`, secondCookie, {})).status, 404);
+  assert.equal((await access(`/api/packets/${willow.id}/sources/document-1`, secondCookie)).status, 404);
+  assert.equal((await access(firstRoute, firstCookie, { action: 'reassign', caregiver: 'Morgan Brooks' })).status, 409);
+  const previous = await (await access(`/api/packets/${packet.id}/open`, firstCookie, {})).json();
+  assert.equal(previous.coordination.tasks[0].status, 'completed');
+  const exported = await access(print, firstCookie);
+  const printable = await exported.text();
+  assert.match(exported.headers.get('content-type') ?? '', /^text\/html/);
+  assert.equal(exported.headers.get('cache-control'), 'no-store');
+  assert.match(printable, /Approved tasks.*Completed.*Avery Chen.*Unresolved questions/s);
+  assert.doesNotMatch(printable.split('Unresolved questions')[0]!, /Lobby Office|East Lobby|transfer board/);
+  await access('/api/scenarios', firstCookie, { id: 'willow' });
   const reopened = await (await access('/api/example', firstCookie, {})).json() as ReturnType<WorkflowStore['workspace']>;
   assert.deepEqual(reopened.active!.tasks.find(({ id }) => id === ready.id)?.history.map(({ type }) => type), ['approved', 'assigned', 'completed']);
   const other = await (await access('/api/workspace', secondCookie)).json() as ReturnType<WorkflowStore['workspace']>;
@@ -126,13 +161,16 @@ test('sample-only delivery isolates visitors and refuses inputs that could creat
 
 test('expired demo sessions drop their work and release capacity', async (t) => {
   const example = await loadHarborDemo();
-  const demo = new DemoSessions(null, example, await extractContextPacket(example), 1, 50);
-  t.after(() => demo.close());
+  const demo = new DemoSessions(null, example, await extractContextPacket(example), 1, 300);
+  const url = await localServer(t, createWorkspaceServer({ demo, example }));
   const first = demo.start();
   const cookie = first.cookie!.split(';')[0]!;
   const id = first.store.workspace().active?.id;
-  await new Promise((resolve) => setTimeout(resolve, 85));
+  const getHandoff = () => fetch(`${url}/api/packets/${id}/handoff`, { headers: { Cookie: cookie } });
+  assert.equal((await getHandoff()).status, 200);
+  await new Promise((resolve) => setTimeout(resolve, 310));
   assert.equal(demo.get(cookie), undefined);
+  assert.equal((await getHandoff()).status, 404);
   const next = demo.start(cookie);
   assert.notEqual(next.store.workspace().active?.id, id);
   assert.notEqual(next.cookie, first.cookie);

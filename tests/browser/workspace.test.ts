@@ -25,7 +25,7 @@ const evidencePacket = [
     'Print a copy of the visit summary for your records.',
   ].join('\n')) },
 ];
-const shots = new URL('../../artifacts/local/', import.meta.url);
+const shots = new URL('../../artifacts/local/serlen-qa/', import.meta.url);
 let browser: Browser;
 const [sample] = await loadSmokePackets();
 const harbor = await loadHarborDemo();
@@ -144,7 +144,7 @@ test('default v3 reviews a real PDF and TXT across sources and enforces approval
   assert((await page.locator('mark').allTextContents()).some((quote) => quote.includes('Reporting time: 09:40.')));
   await ready.getByRole('button', { name: 'Approve task' }).click();
   await page.locator('#notice').filter({ hasText: /Task approved/ }).waitFor();
-  await page.getByRole('button', { name: /Handoff/ }).click();
+  await page.getByRole('link', { name: 'Handoff', exact: true }).click();
   await ready.getByLabel('Fictional caregiver').selectOption('Avery Chen');
   await ready.getByRole('button', { name: 'Assign task' }).click();
   await ready.locator('.reviewer-check').filter({ hasText: 'Assigned to Avery Chen' }).waitFor();
@@ -224,7 +224,7 @@ test('experimental v2 highlights the source time and preserves clarification and
   await page.locator('#notice').filter({ hasText: /Clarification saved/ }).waitFor();
   await ready.getByRole('button', { name: 'Approve task' }).click();
   await page.locator('#notice').filter({ hasText: /Task approved/ }).waitFor();
-  await page.getByRole('button', { name: /Handoff/ }).click();
+  await page.getByRole('link', { name: 'Handoff', exact: true }).click();
   await ready.getByLabel('Fictional caregiver').selectOption('Avery Chen');
   await ready.getByRole('button', { name: 'Assign task' }).click();
   await ready.getByRole('button', { name: 'Mark completed' }).click();
@@ -278,8 +278,8 @@ test('desktop uploads real PDFs and text, blocks conflicts, and persists approve
 
   await ready.getByRole('button', { name: 'Approve task' }).click();
   await page.locator('#notice').filter({ hasText: /Task approved/ }).waitFor();
-  assert.equal(await page.evaluate(() => document.activeElement?.id), 'handoff-mode');
-  await page.getByRole('button', { name: /Handoff/ }).press('Enter');
+  assert.equal(await page.evaluate(() => document.activeElement?.id), 'notice-handoff');
+  await page.getByRole('link', { name: 'Open Handoff', exact: true }).press('Enter');
   await page.getByRole('heading', { name: 'Caregiver handoff' }).waitFor();
   await ready.getByLabel('Fictional caregiver').selectOption('Avery Chen');
   await ready.getByRole('button', { name: 'Assign task' }).click();
@@ -295,16 +295,16 @@ test('desktop uploads real PDFs and text, blocks conflicts, and persists approve
   await ready.getByRole('button', { name: /View evidence/ }).click();
   assert((await page.locator('mark').allTextContents()).some((text) => text.includes('visit summary')));
   await page.screenshot({ path: fileURLToPath(new URL('workspace-handoff.png', shots)), fullPage: true });
-  await page.getByRole('button', { name: 'Review', exact: true }).click();
+  await page.getByRole('link', { name: 'Review', exact: true }).click();
   await first.getByText('Record clarification', { exact: true }).click();
   await first.getByText('Provenance checked', { exact: true }).waitFor();
 
   await page.getByRole('button', { name: 'New packet' }).click();
   await upload(page, [{ name: 'other.txt', mimeType: 'text/plain', buffer: Buffer.from('Print the transport permit.') }]);
   await task(page, /Print transport permit/).waitFor();
-  await page.getByLabel('Packet', { exact: true }).selectOption(state.active.id);
+  await page.getByLabel('Open packet', { exact: true }).selectOption(state.active.id);
   await first.waitFor();
-  await page.getByRole('button', { name: /Handoff/ }).click();
+  await page.getByRole('link', { name: 'Handoff', exact: true }).click();
   await ready.getByText('Completed', { exact: true }).waitFor();
 });
 
@@ -327,7 +327,7 @@ test('mobile stacks review and original evidence, supports keyboard selection, a
   const ready = task(page, /Print visit summary/);
   await ready.getByRole('button', { name: 'Approve task' }).click();
   await page.locator('#notice').filter({ hasText: /Task approved/ }).waitFor();
-  await page.getByRole('button', { name: /Handoff/ }).click();
+  await page.getByRole('link', { name: 'Handoff', exact: true }).click();
   await ready.getByLabel('Fictional caregiver').selectOption('Jamie Rivera');
   await ready.getByRole('button', { name: 'Assign task' }).click();
   await ready.locator('.reviewer-check').filter({ hasText: 'Assigned to Jamie Rivera' }).waitFor();
@@ -448,7 +448,7 @@ test('sample-only browser demo completes real handoff without sharing work betwe
   await task(first, /Submit green travel form/).getByRole('button', { name: /Compare evidence/ }).click();
   await capture(first, '02-source-linked-conflict', auditGallery);
   await ready.getByRole('button', { name: 'Approve task' }).dblclick();
-  await first.getByRole('button', { name: 'Handoff', exact: true }).click();
+  await first.getByRole('link', { name: 'Handoff', exact: true }).click();
   await ready.getByLabel('Fictional caregiver').selectOption('Avery Chen');
   await ready.getByRole('button', { name: 'Assign task' }).click();
   await ready.getByRole('button', { name: 'Mark completed' }).click();

@@ -3,8 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="A research workspace for reviewing fictional discharge documents and organizing a caregiver handoff.">
-  <title>Handoff Margin · Discharge review</title>
+  <meta name="description" content="Serlen is a research workspace for reviewing fictional discharge instructions and organizing caregiver handoffs.">
+  <meta name="theme-color" content="#faf6ef">
+  <title>Serlen · Discharge review</title>
   <link rel="stylesheet" href="/review.css">
   <script type="module" src="/review.js"></script>
 </head>
@@ -12,59 +13,157 @@
   <a class="skip-link" href="#main">Skip to workspace</a>
   <header class="topbar">
     <div class="container topbar-content">
-      <a href="/" class="brand"><span class="brand-mark" aria-hidden="true"></span>Handoff Margin</a>
+      <a href="#home" class="brand" aria-label="Serlen home"><span class="brand-mark" aria-hidden="true"></span>serlen</a>
+      <nav class="product-nav" aria-label="Main navigation">
+        <a href="#home" data-page="home">Home</a>
+        <a href="#explore" data-page="explore">Explore</a>
+        <a href="#review" data-page="review">Review</a>
+        <a href="#handoff" data-page="handoff">Handoff</a>
+        <a href="#research" data-page="research">Research Lab</a>
+      </nav>
       <div class="topbar-actions">
-        <span class="sample-badge">Research prototype</span>
+        <span class="sample-badge">Fictional workspace</span>
         <button id="new-packet" class="button secondary compact" type="button" aria-expanded="false" aria-controls="intake" hidden>New packet</button>
       </div>
     </div>
   </header>
   <main id="main" class="container" tabindex="-1">
-    <p id="notice" class="notice" role="status" aria-live="polite" aria-atomic="true" hidden></p>
+    <div id="notice" class="notice" hidden>
+      <p id="notice-text" role="status" aria-live="polite"></p>
+      <a id="notice-handoff" class="text-link" href="#handoff" hidden>Open Handoff <span aria-hidden="true">→</span></a>
+    </div>
     <button id="retry-workspace" class="button secondary" type="button" hidden>Retry workspace</button>
-    <section id="intake" class="intake" aria-labelledby="intake-heading" hidden>
-      <div class="intake-intro">
-        <p class="eyebrow">Fictional discharge workspace</p>
-        <h1>Prepare a caregiver handoff.</h1>
-        <p>Check the original instructions, set aside anything unclear, and approve the tasks your caregiver can do.</p>
+    <section id="intake" class="intake" aria-labelledby="intake-title" hidden>
+      <div class="intake-hero">
+        <div class="intake-copy">
+          <h1 id="intake-title">A clearer <span>way home.</span></h1>
+          <p>See where each discharge task comes from, then approve what’s ready for a caregiver.</p>
+          <button id="open-example" type="button" class="button primary sample-action" data-open-example>Open sample packet <span aria-hidden="true">→</span></button>
+          <div class="home-quick-links" aria-label="Explore the demo">
+            <a href="#playground" class="text-link">Try the playground <span aria-hidden="true">→</span></a>
+            <a href="#research" class="text-link">View benchmark results <span aria-hidden="true">→</span></a>
+          </div>
+          <p id="sample-only-note" hidden>This demo uses the bundled fictional packet. Sessions last 30 minutes.</p>
+        </div>
+        <figure class="sample-preview" aria-labelledby="sample-heading">
+          <div class="preview-landscape" aria-hidden="true"></div>
+          <figcaption id="sample-heading">Harbor Home <span>Sample packet</span></figcaption>
+          <div class="preview-source">
+            <p class="preview-label"><span class="file-symbol" aria-hidden="true"></span> Original instructions</p>
+            <p>Visit HH-71. Attend the Beacon Annex follow-up on November 16, 2027.</p>
+            <p class="preview-excerpt"><span aria-hidden="true">04</span> <span class="preview-highlight">Reporting time: 09:40.</span></p>
+          </div>
+          <div class="preview-task">
+            <p class="preview-status">Ready for review</p>
+            <p class="preview-task-title">Beacon Annex follow-up</p>
+            <p>Nov 16, 2027 · 9:40 AM</p>
+            <p class="preview-approval">Approval before handoff</p>
+          </div>
+        </figure>
       </div>
-      <div class="intake-grid">
-        <section id="upload-panel" class="upload-panel" aria-labelledby="intake-heading" hidden>
-          <h2 id="intake-heading" tabindex="-1">Open a discharge packet</h2>
-          <form id="upload-form" class="upload-form">
-            <div id="dropzone" class="dropzone">
-              <div class="file-symbol" aria-hidden="true"></div>
-              <div class="drop-copy"><label for="packet-files">Discharge documents</label><p id="file-help">One or two PDF or TXT files, up to 2 MiB each.</p></div>
-              <input id="packet-files" class="visually-hidden" tabindex="-1" name="packet-files" type="file" accept=".txt,.pdf,text/plain,application/pdf" aria-describedby="file-help" multiple>
-              <button id="choose-files" type="button" class="button secondary">Choose files</button>
-            </div>
-            <ul id="selected-files" class="selected-files" aria-label="Selected documents" hidden></ul>
-            <label class="checkbox-label"><input id="synthetic" name="synthetic" type="checkbox" required> These documents contain only synthetic data.</label>
-            <button id="analyze" type="submit" class="button primary" disabled>Analyze packet</button>
-          </form>
+      <section id="upload-panel" class="upload-panel" aria-labelledby="intake-heading" hidden>
+        <h2 id="intake-heading" tabindex="-1">Open a discharge packet</h2>
+        <form id="upload-form" class="upload-form">
+          <div id="dropzone" class="dropzone">
+            <div class="file-symbol" aria-hidden="true"></div>
+            <div class="drop-copy"><label for="packet-files">Discharge documents</label><p id="file-help">One or two PDF or TXT files, up to 2 MiB each.</p></div>
+            <input id="packet-files" class="visually-hidden" tabindex="-1" name="packet-files" type="file" accept=".txt,.pdf,text/plain,application/pdf" aria-describedby="file-help" multiple>
+            <button id="choose-files" type="button" class="button secondary">Choose files</button>
+          </div>
+          <ul id="selected-files" class="selected-files" aria-label="Selected documents" hidden></ul>
+          <label class="checkbox-label"><input id="synthetic" name="synthetic" type="checkbox" required> These documents contain only synthetic data.</label>
+          <button id="analyze" type="submit" class="button primary" disabled>Analyze packet</button>
+        </form>
+      </section>
+      <p class="research-note">Research prototype. No clinical validation.</p>
+    </section>
+
+    <section id="explore-page" class="product-page" aria-labelledby="explore-title" hidden>
+      <header class="product-intro explore-intro">
+        <h1 id="explore-title" tabindex="-1">Scenario library</h1>
+        <p id="explore-description">Choose a fictional packet to review.</p>
+      </header>
+      <nav class="section-views explore-views" aria-label="Explore views">
+        <a href="#explore" id="scenarios-view">Scenario library</a>
+        <a href="#playground" id="playground-view">Playground</a>
+      </nav>
+      <p id="explore-status" class="subtle" role="status"></p>
+      <button id="retry-explore" type="button" class="button secondary" hidden>Retry loading Explore</button>
+      <section id="scenario-section" class="product-section explore-section" aria-label="Fictional scenarios">
+        <div id="scenario-list" class="scenario-list"></div>
+      </section>
+      <section id="playground" class="playground product-section explore-section" aria-label="Compare original and changed instructions" hidden>
+        <div class="lab-controls" id="explore-controls" hidden>
+          <div class="lab-field"><label for="experiment">Experiment</label><select id="experiment"></select></div>
+          <div class="lab-field"><label for="experiment-option">Change</label><select id="experiment-option"></select></div>
+          <button id="rerun-experiment" type="button" class="button secondary" hidden>Retry comparison</button>
+        </div>
+        <p id="playground-notice" class="result-line" role="status"></p>
+        <div id="playground-result" class="experiment-grid" hidden></div>
+      </section>
+    </section>
+
+    <section id="research-page" class="product-page research-page" aria-labelledby="research-title" hidden>
+      <header class="product-intro">
+        <h1 id="research-title" tabindex="-1">Research Lab.</h1>
+        <p>Follow the verifier from its first held-out failure to the paired v2 and v3 evaluation.</p>
+      </header>
+      <p id="research-notice" role="status">Loading the archived results…</p>
+      <div id="research-content" hidden>
+        <div id="research-progression" class="research-progression"></div>
+        <section class="product-section" aria-labelledby="cohort-heading">
+          <h2 id="cohort-heading">Compare systems</h2>
+          <div class="lab-controls">
+            <div class="lab-field"><label for="research-cohort">Evaluation cohort</label><select id="research-cohort"></select></div>
+            <p id="research-scope" class="subtle"></p>
+          </div>
+          <div class="table-wrap" tabindex="0" role="region" aria-label="Archived benchmark results"><table id="research-table"></table></div>
+          <p class="subtle metric-note">Incorrect counts are per packet. Retained, blocked and omitted counts are per eligible task. Grounding counts are per cited span.</p>
+          <a id="research-archive" class="text-link">Open this cohort archive</a>
         </section>
-        <section class="sample-panel" aria-labelledby="sample-heading">
-          <div class="packet-symbol" aria-hidden="true"><span></span><span></span></div>
-          <div><p class="eyebrow">Sample packet</p><h2 id="sample-heading">Try Harbor Home</h2>
-          <p>A fictional appointment, two conflicting destinations, and a pickup awaiting clearance.</p>
-          <p id="sample-only-note" hidden>This demo uses the bundled fictional packet. Your session lasts up to 30 minutes.</p></div>
-          <button id="open-example" type="button" class="button secondary">Open sample packet</button>
+        <section class="product-section" aria-labelledby="cases-heading">
+          <h2 id="cases-heading">Inspect an archived example</h2>
+          <div class="lab-controls"><div class="lab-field"><label for="research-case">Example</label><select id="research-case"></select></div></div>
+          <div id="research-example"></div>
+        </section>
+        <section class="product-section research-foot" aria-labelledby="reproduce-heading">
+          <h2 id="reproduce-heading">Reproduce the results</h2>
+          <p>Synthetic packets only. Labels were provisional and Codex-assisted, with no independent human or clinical validation. Small cohorts limit what these figures can tell us. v3 still missed valid tasks, held one valid task, and treated one staff-only task as household-ready. Adding Qwen did not improve the final v3 eligibility decisions.</p>
+          <div class="lab-links">
+            <a class="text-link" href="https://github.com/luiscontrerasus-glitch/handoff-margin/blob/main/docs/m56-research.md">Methodology and limitations</a>
+            <a class="text-link" href="https://github.com/luiscontrerasus-glitch/handoff-margin/tree/main/benchmark/results">All benchmark archives</a>
+            <a class="text-link" href="https://github.com/luiscontrerasus-glitch/handoff-margin/tree/main/src/research-v3">Verifier source</a>
+          </div>
+          <details class="lab-citations"><summary>Offline reproduction commands</summary><pre>npm ci
+npm run benchmark:check
+npm run benchmark:verify-development
+npm run benchmark:verify-held-out
+npm run benchmark:research-v2 -- verify benchmark/results/m55-development
+npm run benchmark:research-v2 -- verify benchmark/results/m55-new-cohort
+npm run benchmark:research-v3 -- verify benchmark/results/m56-exposed
+npm run benchmark:research-v3 -- verify benchmark/results/m56-new-cohort</pre>
+          <p class="subtle">Use the pinned Node version in the repository. These commands replay archived predictions without inference.</p></details>
         </section>
       </div>
-      <p class="research-note">Research prototype for fictional documents. Clinical validation is outside this study.</p>
+    </section>
+
+    <section id="workspace-empty" class="workspace-empty" aria-labelledby="workspace-empty-title" hidden>
+      <h1 id="workspace-empty-title" tabindex="-1"></h1>
+      <p id="workspace-empty-hint"></p>
+      <div class="workspace-empty-actions">
+        <button type="button" class="button primary" data-open-example>Open sample packet</button>
+        <a class="text-link" href="#explore">Browse scenarios</a>
+        <a id="workspace-empty-upload" class="text-link" href="#upload" hidden>Upload fictional documents</a>
+      </div>
     </section>
 
     <div id="workspace-shell" class="workspace-shell" hidden>
       <div class="workspace-intro">
-        <div><p class="eyebrow">Caregiver coordination</p><h1>Discharge review</h1><p>Check the evidence before approving a task for handoff.</p></div>
-        <ul class="summary" id="summary" aria-label="Review totals"></ul>
-      </div>
-      <div class="workspace-bar" id="workspace-bar">
-        <nav class="modes" aria-label="Workspace view">
-          <button id="review-mode" type="button" aria-pressed="true">Review</button>
-          <button id="handoff-mode" type="button" aria-pressed="false">Handoff</button>
-        </nav>
-        <div id="packet-switcher" class="packet-switcher"><label for="packets">Packet</label><select id="packets" name="packets"></select></div>
+        <h1 id="workspace-title"></h1>
+        <div class="workspace-summary">
+          <ul class="summary" id="summary" aria-label="Review totals"></ul>
+          <div id="packet-switcher" class="packet-switcher"><label for="packets">Open packet</label><select id="packets" name="packets"></select></div>
+        </div>
       </div>
       <div id="workspace" class="workspace">
         <section class="panel review" aria-labelledby="review-heading">
@@ -76,13 +175,41 @@
               <button type="button" data-filter="ready_for_review" aria-pressed="false">Ready</button>
             </div>
           </header>
+          <div id="review-views" class="section-views" role="group" aria-label="Review detail">
+            <button type="button" data-coordination-view="tasks" aria-pressed="true">Tasks</button>
+            <button type="button" data-coordination-view="questions" aria-pressed="false">Clarification center</button>
+          </div>
+          <div id="handoff-views" class="section-views" role="group" aria-label="Handoff detail" hidden>
+            <button type="button" data-coordination-view="tasks" aria-pressed="true">Tasks</button>
+            <button type="button" data-coordination-view="timeline" aria-pressed="false">Timeline</button>
+          </div>
+          <div id="coordination-filters" class="coordination-controls" hidden>
+            <label>Filter by caregiver<select id="caregiver-filter"><option value="all">Everyone</option></select></label>
+            <label id="timeline-order-label" hidden>Group by<select id="timeline-order"><option value="date">Chronological</option><option value="caregiver">Caregiver</option></select></label>
+            <p id="caregiver-totals" class="subtle" aria-live="polite"></p>
+            <a id="print-link" class="text-link" target="_blank" rel="noopener">Print full handoff <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
+          </div>
           <div id="task-list" class="task-list"></div>
+          <section id="timeline-panel" class="coordination-panel" aria-labelledby="timeline-heading" hidden>
+            <h2 id="timeline-heading">Care timeline</h2>
+            <p class="subtle">Approved tasks in this session. Caregivers are fictional.</p>
+            <div id="timeline-list"></div>
+          </section>
+          <section id="questions-panel" class="coordination-panel" aria-labelledby="questions-heading" hidden>
+            <header class="questions-header">
+              <h2 id="questions-heading">Questions for the care team</h2>
+              <button id="copy-questions" class="button secondary compact" type="button" hidden>Copy questions</button>
+            </header>
+            <p id="copy-questions-status" class="subtle" role="status"></p>
+            <textarea id="questions-copy-text" aria-label="Clarification questions to copy" readonly hidden></textarea>
+            <div id="questions-list"></div>
+          </section>
           <details id="other-findings" class="other-findings" hidden><summary>Other review findings</summary><div id="other-findings-list"></div></details>
         </section>
         <section class="panel source" aria-labelledby="source-heading">
           <header class="panel-heading source-header">
-            <div><h2 id="source-heading" tabindex="-1">Original sources</h2><p id="source-selection" class="source-selection" hidden></p></div>
-            <p class="source-count" id="source-count"></p>
+            <h2 id="source-heading" tabindex="-1">Original sources</h2>
+            <p id="source-selection" class="source-selection" hidden></p>
           </header>
           <div id="source-tabs" class="source-tabs" role="group" aria-label="Source documents"></div>
           <div id="evidence-region" tabindex="-1" role="region" aria-label="Selected source passages">
@@ -91,10 +218,15 @@
           </div>
         </section>
       </div>
-      <p class="research-note workspace-note">Fictional research workspace. A ready task still requires human approval. Clinical validation is outside this study.</p>
-      <details class="research-note scope-note"><summary>Research scope and known limits</summary>
-        <p>Use fictional documents only. The synthetic evaluation missed eligible tasks and surfaced one staff-only instruction for household review. Seek care team clarification for unresolved instructions.</p>
-      </details>
+      <footer class="workspace-footer research-note">
+        <div>
+          <p class="workspace-note">Each handoff requires human approval.</p>
+          <details class="scope-note"><summary>Research scope and known limits</summary>
+            <p>Use fictional documents only. There was no clinical validation. The synthetic evaluation missed eligible tasks and surfaced one staff-only instruction for household review. Seek care team clarification for unresolved instructions.</p>
+          </details>
+        </div>
+        <p class="source-count" id="source-count"></p>
+      </footer>
     </div>
   </main>
 </body>

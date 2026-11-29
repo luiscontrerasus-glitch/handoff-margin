@@ -1,30 +1,13 @@
-# Handoff Margin judge guide
+# Serlen · Judge guide
 
-The video records the **local research workspace** uploading two fictional Harbor Home documents. The **hosted demonstration** uses that same bundled packet. The hosted server disables uploads and free-text notes to protect visitor privacy and limit resource use.
+1. Open the [hosted demo](https://handoff-margin-demo.onrender.com/) and select **Open sample packet**. In Harbor Home, check the Beacon Annex appointment's reporting time against the original source.
+2. Select **Compare evidence** on the green travel form. Open **Clarification center** to read the question about the pending equipment clearance.
+3. Approve the appointment in **Review**. Select **Open Handoff**, assign a fictional caregiver, and open **Timeline**. Use **Print full handoff** to see how approved tasks and unresolved questions appear separately.
+4. From Home, select **Try the playground**. In **Move an appointment**, change the date or add a conflicting date. The verifier runs on both fictional document versions and shows the resulting evidence and status.
+5. From Home, select **View benchmark results**. Compare the original held-out result to the separate paired v2/v3 evaluation and inspect the archived staff-only error.
 
-## Try the hosted demonstration
+The hosted demo uses six bundled fictional packets. Each visitor's workspace is isolated and expires after 30 minutes. The hosted server disables uploads and free-text notes. Assignments are simulated. The demo video follows this bundled-packet workflow.
 
-1. Open the hosted link in the Devpost entry and select **Open sample packet**. Your browser gets a separate session that expires after 30 minutes.
-2. In **Review**, select **Compare evidence** on the green travel form to see two conflicting destinations. The transfer board is also held while clearance is pending.
-3. Compare the appointment with its cited passages and approve it for the fictional handoff. In **Handoff**, choose a fictional caregiver, assign the task, and mark it complete.
+To process your own fictional files locally, install the locked dependencies and run `npm run preview:review`. Open `http://127.0.0.1:4178` and upload one or two fictional text-layer PDF or TXT files. The public README lists the original Harbor Home sample files and the offline benchmark commands.
 
-## Reproduce the upload shown in the video
-
-From the repository root with Node.js 24 installed, run:
-
-```sh
-npm ci --ignore-scripts
-npm run preview:review
-```
-
-Open `http://127.0.0.1:4178`. Upload the bundled [Harbor Home PDF](../../benchmark/demo-v3/harbor-instructions.pdf) and [desk update TXT](../../benchmark/demo-v3/harbor-updates.txt), confirm they are fictional, and select **Analyze packet**. Use fictional inputs only. [Local setup and troubleshooting](../../README.md)
-
-## Reproduce the final comparison
-
-Use the frozen research runtime, Node.js 24.14.1, with the lockfile dependencies installed:
-
-```sh
-npm run benchmark:research-v3 -- verify benchmark/results/m56-new-cohort
-```
-
-The archive verifies checksums and recomputes scores without model inference. The final synthetic cohort used provisional developer-audited labels and had no independent annotation or clinical validation. The frozen verifier surfaced one staff-only directive as household-ready. [Full research report](../m56-research.md) · [Final archive and commands](../../benchmark/results/m56-new-cohort/README.md)
+The evaluation uses small synthetic cohorts, provisional Codex-assisted labels, and no independent human or clinical validation. [Research report](https://github.com/luiscontrerasus-glitch/handoff-margin/blob/main/docs/m56-research.md)

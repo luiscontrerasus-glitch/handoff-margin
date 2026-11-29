@@ -1,0 +1,9 @@
+.gallery-header { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding-block: 1.1rem; }
+.gallery-intro { padding: 1.4rem 0 2rem; }
+.gallery-intro h1 { font-size: clamp(2rem, 6vw, 4rem); letter-spacing: -.055em; line-height: 1.1; }
+.gallery-intro p { color: var(--muted); margin-top: .75rem; }
+.gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 21rem), 1fr)); gap: 1.4rem; padding-bottom: 2.5rem; }
+.gallery-grid figure { margin: 0; min-width: 0; }
+.gallery-grid a { display: block; border: 1px solid var(--line); border-radius: .65rem; overflow: hidden; }
+.gallery-grid img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; object-position: top; background: var(--paper); }
+.gallery-grid figcaption { font-weight: 700; padding-top: .55rem; }

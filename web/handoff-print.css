@@ -1,0 +1,37 @@
+@font-face { font-family: Manrope; src: url("/fonts/manrope.woff2") format("woff2"); font-weight: 400 800; font-display: swap; }
+@font-face { font-family: Inter; src: url("/fonts/inter.woff2") format("woff2"); font-weight: 400 800; font-display: swap; }
+:root { color-scheme: light; color: #292427; background: #faf6ef; font: 1rem/1.52 Inter, sans-serif; --rose: #78394d; --sage: #375a45; --rule: #e8ded7; }
+* { box-sizing: border-box; }
+main { width: min(calc(100% - 1.5rem), 54rem); background: #fffdf9; padding: clamp(1rem, 5vw, 3rem); margin: 1.2rem auto; border-radius: .85rem; overflow-wrap: anywhere; }
+main > header { display: flex; align-items: flex-start; flex-wrap: wrap; justify-content: space-between; gap: .6rem; border-bottom: 1px solid var(--rule); padding-bottom: 1.05rem; }
+h1, h2, h3, p, blockquote { margin: 0; }
+h1, h2, h3, .wordmark { font-family: Manrope, Inter, sans-serif; }
+h1 { font-weight: 800; font-size: clamp(1.9rem, 6vw, 3.45rem); letter-spacing: -.07em; }
+h2 { font-size: 1.35rem; letter-spacing: -.035em; margin-bottom: .42rem; }
+h3 { font-size: 1rem; }
+.wordmark { font-weight: 800; letter-spacing: -.075em; font-size: 1.45rem; }
+.wordmark span, a { color: var(--rose); }
+.packet-name, .muted, footer { color: #605456; }
+button { color: white; background: var(--rose); border: 0; min-height: 2.75rem; padding: .55rem .85rem; border-radius: .45rem; font: 700 .9rem Inter, sans-serif; cursor: pointer; }
+:focus-visible { outline: 2px solid var(--rose); outline-offset: 3px; }
+section { margin-top: 1.2rem; }
+.approved h2, .task-meta strong { color: var(--sage); }
+.unresolved { border-top: 1px solid var(--rule); padding-top: .96rem; }
+.unresolved h2, .hold-status { color: var(--rose); }
+article { padding: .55rem 0 .74rem; border-bottom: 1px solid var(--rule); }
+article:last-child { border-bottom: 0; }
+.task-meta { margin-top: .26rem; }
+.references { margin: .58rem 0 0; border-left: 2px solid #dba9b8; padding-left: .62rem; list-style: none; font-size: .85rem; color: #605456; }
+.references li + li { margin-top: .38rem; }
+.references blockquote { color: #292427; }
+footer { margin-top: 1.5rem; border-top: 1px solid var(--rule); padding-top: .6rem; font-size: .8rem; }
+
+@page { margin: 14mm; }
+@media print {
+  :root, main { background: #fff; }
+  main { margin: 0; width: 100%; padding: 0; font-size: 10pt; }
+  button { display: none; }
+  article { break-inside: avoid; }
+  h2, h3 { break-after: avoid; }
+  a { color: inherit; }
+}

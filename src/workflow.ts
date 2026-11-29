@@ -11,12 +11,13 @@ export const caregivers = ['Avery Chen', 'Morgan Brooks', 'Jamie Rivera'] as con
 const coordinator = 'Demo coordinator';
 const workflowVersion = 'm3-m2-verifier-v1';
 type Audit = Awaited<ReturnType<typeof extractPacket>>;
-type EventName = 'approved' | 'assigned' | 'completed' | 'clarification_recorded' | 'clarification_reviewed';
+type EventName = 'approved' | 'assigned' | 'reassigned' | 'completed' | 'clarification_recorded' | 'clarification_reviewed';
 type WorkflowStatus = VerifiedTask['status'] | 'approved' | 'assigned' | 'completed';
 
 const actionSchema = z.discriminatedUnion('action', [
   z.strictObject({ action: z.literal('approve') }),
   z.strictObject({ action: z.literal('assign'), caregiver: z.enum(caregivers) }),
+  z.strictObject({ action: z.literal('reassign'), caregiver: z.enum(caregivers) }),
   z.strictObject({ action: z.literal('complete') }),
   z.strictObject({ action: z.literal('record_clarification'), attributedTo: z.string(), receivedAt: z.string(), channel: z.enum(['phone', 'written_note', 'in_person', 'other']), statement: z.string() }),
   z.strictObject({ action: z.literal('review_clarification'), recordId: z.string(), note: z.string() }),
@@ -158,7 +159,7 @@ export class WorkflowStore {
         if (event.taskId !== task.id) continue;
         history.push(event);
         if (event.type === 'approved' || event.type === 'assigned' || event.type === 'completed') status = event.type;
-        if (event.type === 'assigned' && event.caregiver) assignee = event.caregiver;
+        if ((event.type === 'assigned' || event.type === 'reassigned') && event.caregiver) assignee = event.caregiver;
         if (event.clarification) clarifications.set(event.clarification.id, event.clarification);
       }
       return { ...task, workflowStatus: status, assignee, history, clarifications: [...clarifications.values()] };
@@ -204,6 +205,9 @@ export class WorkflowStore {
         } else if (change.action === 'assign') {
           if (task.workflowStatus === 'approved') event('assigned', { caregiver: change.caregiver });
           else if (task.workflowStatus !== 'assigned' || task.assignee !== change.caregiver) throw new WorkflowError(409, 'Approve this task before assigning it.');
+        } else if (change.action === 'reassign') {
+          if (task.workflowStatus !== 'assigned' || !task.assignee) throw new WorkflowError(409, 'Only an assigned, unfinished task can be reassigned.');
+          if (task.assignee !== change.caregiver) event('reassigned', { caregiver: change.caregiver });
         } else if (task.workflowStatus === 'assigned' && task.assignee) event('completed');
         else if (task.workflowStatus !== 'completed') throw new WorkflowError(409, 'Assign this task before marking it completed.');
       }

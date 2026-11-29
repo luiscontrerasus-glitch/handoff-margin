@@ -1,3 +1,6 @@
+import { mountCoordination } from './coordination.js';
+import { mountExplore } from './explore.js';
+
 const states = {
   ready_for_review: 'Ready for review',
   needs_clarification: 'Needs clarification',
@@ -55,14 +58,22 @@ const filters = [...document.querySelectorAll('[data-filter]')];
 const dateTime = new Intl.DateTimeFormat(undefined, { dateStyle: 'medium', timeStyle: 'short' });
 const taskDate = new Intl.DateTimeFormat('en-US', { dateStyle: 'medium', timeZone: 'UTC' });
 const taskTime = new Intl.DateTimeFormat('en-US', { timeStyle: 'short', timeZone: 'UTC' });
-const eventLabels = { approved: 'Approved by demo coordinator', assigned: 'Assigned', completed: 'Marked completed', clarification_recorded: 'Clarification recorded', clarification_reviewed: 'Provenance reviewed' };
+const eventLabels = { approved: 'Approved by demo coordinator', assigned: 'Assigned', reassigned: 'Reassigned', completed: 'Marked completed', clarification_recorded: 'Clarification recorded', clarification_reviewed: 'Provenance reviewed' };
 let model = null;
-let mode = location.hash === '#handoff' ? 'handoff' : 'review';
+const pages = ['home', 'explore', 'playground', 'review', 'handoff', 'research'];
+function readPage() {
+  const hash = location.hash.slice(1);
+  if (hash === 'upload') return 'home';
+  return pages.includes(hash) ? hash : null;
+}
+let page = readPage();
+let mode = page === 'handoff' ? 'handoff' : 'review';
 let filter = 'all';
 let selectedId = null;
 let activeDocument = null;
 let busy = false;
 let pendingFiles = [];
+let sourceBack = null;
 
 function makeButton(label, className, handler) {
   const button = element('button', label, className);
@@ -76,9 +87,10 @@ function headingName(packet, source) {
   return packet.label === 'North Clinic sample' && Object.hasOwn(documentNames, source.filename) ? documentNames[source.filename] : source.filename;
 }
 
-function message(text, error = false, loading = false) {
+function message(text, error = false, loading = false, offerHandoff = false) {
   const notice = get('notice');
-  notice.textContent = text;
+  get('notice-text').textContent = text;
+  get('notice-handoff').hidden = !offerHandoff;
   notice.classList.toggle('error', error);
   notice.classList.toggle('loading', loading);
   notice.hidden = !text;
@@ -91,7 +103,7 @@ async function api(path, body) {
   return data;
 }
 
-async function work(trigger, operation, { loading, success, after } = {}) {
+async function work(trigger, operation, { loading, success, after, activate, offerHandoff } = {}) {
   if (busy) return;
   busy = true;
   if (trigger) trigger.disabled = true;
@@ -102,13 +114,14 @@ async function work(trigger, operation, { loading, success, after } = {}) {
     const next = await operation();
     if (next.active?.id !== model?.active?.id) {
       selectedId = activeDocument = null;
+      coordination.reset();
       filter = 'all';
-      if (model) setMode('review', false);
     }
     model = next;
+    if (activate) setMode('review', false);
     get('retry-workspace').hidden = true;
     render();
-    message(success ?? '');
+    message(success ?? '', false, false, offerHandoff && (page ?? 'review') === 'review');
     after?.();
   } catch (error) {
     if (model?.sampleOnly && error.status === 404) {
@@ -116,7 +129,9 @@ async function work(trigger, operation, { loading, success, after } = {}) {
       if (state && !state.active) {
         model = state;
         render();
-        get('open-example').focus();
+        const empty = get('workspace-empty');
+        if (!empty.hidden) empty.querySelector('[data-open-example]').focus();
+        else if (!get('intake').hidden) get('open-example').focus();
       }
     }
     message(error instanceof TypeError ? 'Could not reach the workspace. Check that it is running and try again.' : error.message, true);
@@ -132,16 +147,19 @@ async function work(trigger, operation, { loading, success, after } = {}) {
 
 function taskAction(trigger, task, data, success) {
   const id = model.active.id;
-  return work(trigger, () => api(`/api/packets/${id}/tasks/${task.id}`, data), { success, after: () => {
+  return work(trigger, () => api(`/api/packets/${id}/tasks/${task.id}`, data), { success, offerHandoff: data.action === 'approve', after: () => {
+    const next = get('notice-handoff');
+    if (!next.hidden) { next.focus(); return; }
     const row = get('task-list').querySelector(`[data-task="${task.id}"]`);
-    const target = row?.closest('.task-card')?.querySelector('h3') ?? get('handoff-mode');
+    const target = row?.closest('.task-card')?.querySelector('h3') ?? get('review-heading');
     target.focus({ preventScroll: true });
   } });
 }
 
 function setMode(value, repaint = true) {
   mode = value;
-  history.replaceState(null, '', mode === 'handoff' ? '#handoff' : location.pathname);
+  if (page !== value) history.pushState(null, '', `#${value}`);
+  page = value;
   filter = 'all';
   activeDocument = null;
   if (repaint) render();
@@ -209,7 +227,8 @@ function renderSources(packet, task, additionalEvidence = []) {
   const selection = get('source-selection');
   selection.textContent = task ? titleFor(task) : '';
   selection.hidden = !task;
-  get('source-return').hidden = !task;
+  get('source-return').hidden = !task && !sourceBack;
+  get('source-return').classList.toggle('coordination-return', Boolean(sourceBack));
   tabs.replaceChildren();
   documents.replaceChildren();
   const extractor = packet.model === 'indexed-logistics-rules-v2' ? 'Rules + verification'
@@ -311,6 +330,8 @@ function evidenceButton(packet, task, card, label, additionalEvidence = []) {
   const source = makeButton(label, 'evidence-button', () => {
     selectedId = task.id;
     activeDocument = null;
+    sourceBack = null;
+    get('source-return').querySelector('button').textContent = 'Back to task';
     for (const other of get('task-list').children) other.classList.toggle('selected', other === card);
     renderSources(packet, task, additionalEvidence);
     if (get('source-return').getClientRects().length) {
@@ -355,9 +376,8 @@ function taskCard(packet, task) {
   const heading = element('h3', titleFor(task));
   heading.tabIndex = -1;
   card.append(heading);
-  if (state === 'approved') card.append(element('p', 'Approved for handoff. Choose a caregiver to assign it.', 'reviewer-check'));
-  else if (task.assignee) card.append(element('p', `Assigned to ${task.assignee}`, 'reviewer-check'));
-  else if (state !== 'ready_for_review' && details?.reviewerChecks[0]) card.append(element('p', details.reviewerChecks[0], 'reviewer-check'));
+  if (task.assignee) card.append(element('p', `Assigned to ${task.assignee}`, 'reviewer-check'));
+  else if (state !== 'ready_for_review' && state !== 'approved' && details?.reviewerChecks[0]) card.append(element('p', details.reviewerChecks[0], 'reviewer-check'));
   const facts = renderFacts(task);
   if (facts) card.append(facts);
 
@@ -367,19 +387,21 @@ function taskCard(packet, task) {
     const approve = makeButton('Approve task', 'button primary', () => taskAction(approve, task, { action: 'approve' }, 'Task approved. It is now in the handoff.'));
     actions.append(approve);
   } else if (state === 'assigned') {
-    const complete = makeButton('Mark completed', 'button secondary', () => taskAction(complete, task, { action: 'complete' }, 'Task marked completed.'));
+    const complete = makeButton('Mark completed', 'button primary', () => taskAction(complete, task, { action: 'complete' }, 'Task marked completed.'));
     actions.append(complete);
   }
   card.append(actions);
-  if (state === 'approved') {
+  if (state === 'approved' || state === 'assigned') {
     const form = element('form', null, 'assignment-form');
-    const caregiver = addField(form, 'Fictional caregiver', 'caregiver', null, [['', 'Select caregiver'], ...model.caregivers.map((name) => [name, name])]);
-    const assign = element('button', 'Assign task', 'button primary');
+    const reassign = state === 'assigned';
+    const names = model.caregivers.filter((name) => !reassign || name !== task.assignee);
+    const caregiver = addField(form, reassign ? 'Change caregiver' : 'Fictional caregiver', 'caregiver', null, [['', 'Select caregiver'], ...names.map((name) => [name, name])]);
+    const assign = element('button', reassign ? 'Reassign task' : 'Assign task', `button ${reassign ? 'secondary' : 'primary'}`);
     assign.type = 'submit';
     form.append(assign);
     form.addEventListener('submit', (event) => {
       event.preventDefault();
-      taskAction(assign, task, { action: 'assign', caregiver: caregiver.value }, `Task assigned to ${caregiver.value}.`);
+      taskAction(assign, task, { action: reassign ? 'reassign' : 'assign', caregiver: caregiver.value }, `Task ${reassign ? 'reassigned' : 'assigned'} to ${caregiver.value}.`);
     });
     card.append(form);
   }
@@ -411,19 +433,51 @@ function taskCard(packet, task) {
 function render() {
   const packet = model?.active;
   const sampleOnly = Boolean(model?.sampleOnly);
-  get('new-packet').hidden = !packet || sampleOnly;
-  get('upload-panel').hidden = sampleOnly;
+  const view = page ?? (packet ? 'review' : 'home');
+  const inWorkspace = view === 'review' || view === 'handoff';
+  const playground = view === 'playground';
+  const inExplore = view === 'explore' || playground;
+  document.title = `Serlen · ${{ home: 'Discharge review', explore: 'Scenario library', playground: 'Verification playground', review: 'Task review', handoff: 'Caregiver handoff', research: 'Research Lab' }[view]}`;
+  for (const link of document.querySelectorAll('.product-nav a')) {
+    if (link.dataset.page === (playground ? 'explore' : view)) link.setAttribute('aria-current', 'page');
+    else link.removeAttribute('aria-current');
+  }
+  get('explore-page').hidden = !inExplore;
+  get('explore-title').textContent = playground ? 'Verification playground' : 'Scenario library';
+  get('explore-description').textContent = playground
+    ? 'Change a fictional instruction and compare the decisions. Playground results are separate from your handoff.'
+    : 'Choose a fictional packet to review.';
+  get('scenario-section').hidden = playground;
+  get('playground').hidden = !playground;
+  get(playground ? 'scenarios-view' : 'playground-view').removeAttribute('aria-current');
+  get(playground ? 'playground-view' : 'scenarios-view').setAttribute('aria-current', 'page');
+  get('research-page').hidden = view !== 'research';
+  if (inExplore) void exploration.loadExplore();
+  if (view === 'research') void exploration.loadResearch();
+  get('new-packet').hidden = !packet || sampleOnly || !inWorkspace;
+  get('upload-panel').hidden = !model || sampleOnly;
   get('sample-only-note').hidden = !sampleOnly;
   get('intake').classList.toggle('sample-only', sampleOnly);
-  get('packet-switcher').hidden = sampleOnly;
+  get('packet-switcher').hidden = sampleOnly && model.packets.length < 2;
   get('new-packet').setAttribute('aria-expanded', 'false');
-  get('workspace-shell').hidden = !packet;
-  get('intake').hidden = Boolean(packet);
-  if (!packet) return;
+  get('workspace-shell').hidden = !packet || !inWorkspace;
+  get('intake').hidden = view !== 'home';
+  get('workspace-empty').hidden = Boolean(packet) || !inWorkspace;
+  get('workspace-empty-title').textContent = view === 'handoff' ? 'Caregiver handoff' : 'Review discharge tasks';
+  get('workspace-empty-hint').textContent = view === 'handoff'
+    ? 'Open a fictional packet and approve a task to start a handoff.'
+    : 'Open a fictional packet to review tasks alongside their source documents.';
+  get('workspace-empty-upload').hidden = !model || sampleOnly;
+  if (!packet || !inWorkspace) return;
+  mode = view;
+  sourceBack = null;
+  get('source-return').querySelector('button').textContent = 'Back to task';
+  const { current, visible } = coordination.draw(model, mode);
   const handoff = packet.tasks.filter((task) => handoffStates.has(task.workflowStatus));
   const remaining = reviewRows(packet, packet.tasks.filter((task) => !handoffStates.has(task.workflowStatus)));
-  const display = (mode === 'handoff' ? handoff.map((task) => ({ task })) : remaining).filter(({ task }) => filter === 'all' || filter === task.workflowStatus)
-    .toSorted((a, b) => Number(b.task.workflowStatus === 'needs_clarification') - Number(a.task.workflowStatus === 'needs_clarification'));
+  const display = (mode === 'handoff' ? handoff.filter(({ id }) => visible.has(id)).map((task) => ({ task })) : remaining).filter(({ task }) => filter === 'all' || filter === task.workflowStatus)
+    .toSorted((a, b) => Number(b.task.workflowStatus === 'ready_for_review') - Number(a.task.workflowStatus === 'ready_for_review')
+      || Number(b.task.workflowStatus === 'needs_clarification') - Number(a.task.workflowStatus === 'needs_clarification'));
   const selected = display.find(({ task }) => task.id === selectedId) ?? display[0];
   selectedId = selected?.task.id ?? null;
   get('summary').replaceChildren();
@@ -436,36 +490,36 @@ function render() {
     item.append(element('strong', String(count)), ` ${label}`);
     get('summary').append(item);
   }
-  get('review-mode').setAttribute('aria-pressed', String(mode === 'review'));
-  get('handoff-mode').setAttribute('aria-pressed', String(mode === 'handoff'));
   get('review-heading').textContent = mode === 'handoff' ? 'Caregiver handoff' : 'Task review';
   get('review-heading').tabIndex = -1;
-  filters[0].parentElement.hidden = mode !== 'review';
+  filters[0].parentElement.hidden = mode !== 'review' || current !== 'tasks';
   for (const item of filters) item.setAttribute('aria-pressed', String(item.dataset.filter === filter));
   const picker = get('packets');
+  get('workspace-title').textContent = packet.label;
   picker.replaceChildren(...model.packets.map(({ id, label }) => Object.assign(element('option', label), { value: id, selected: id === packet.id })));
 
   const list = get('task-list');
+  list.hidden = current !== 'tasks';
   list.replaceChildren();
-  if (!display.length) {
+  if (current === 'tasks' && !display.length) {
     const empty = element('div', null, 'empty');
-    const title = mode === 'handoff' ? 'Nothing in the handoff yet' : !packet.tasks.length ? 'No supported tasks found' : filter === 'needs_clarification' ? 'No tasks need clarification' : filter === 'ready_for_review' ? 'No tasks are ready for review' : 'No tasks left to review';
-    const hint = mode === 'handoff' ? 'Approve a task in Review to assign it here.' : !packet.tasks.length ? 'The original documents are available to review.' : filter === 'all' && handoff.length ? 'Open Handoff to see approved work.' : '';
+    const title = mode === 'handoff' ? (handoff.length ? 'No tasks for this caregiver' : 'Nothing in the handoff yet') : !packet.tasks.length ? 'No supported tasks found' : filter === 'needs_clarification' ? 'No tasks need clarification' : filter === 'ready_for_review' ? 'No tasks are ready for review' : 'No tasks left to review';
+    const hint = mode === 'handoff' ? (handoff.length ? 'Choose Everyone to see all approved tasks.' : 'Approve a task in Review to assign it here.') : !packet.tasks.length ? 'The original documents are available to review.' : filter === 'all' && handoff.length ? 'Open Handoff to see approved work.' : '';
     empty.append(element('h3', title));
     if (hint) empty.append(element('p', hint));
-    if (mode === 'handoff') empty.append(makeButton('Go to Review', 'button secondary', () => { setMode('review'); get('review-heading').focus(); }));
+    if (mode === 'handoff' && !handoff.length) empty.append(makeButton('Go to Review', 'button secondary', () => { setMode('review'); get('review-heading').focus(); }));
     list.append(empty);
   }
-  for (const row of display) list.append(row.finding ? conflictCard(packet, row) : taskCard(packet, row.task));
+  if (current === 'tasks') for (const row of display) list.append(row.finding ? conflictCard(packet, row) : taskCard(packet, row.task));
   const other = packet.findings.filter(({ taskIds }) => !taskIds.length);
-  get('other-findings').hidden = mode !== 'review' || !other.length;
+  get('other-findings').hidden = mode !== 'review' || current !== 'tasks' || !other.length;
   get('other-findings-list').replaceChildren(...other.map(({ message: reason, evidence }) => {
     const group = element('div', null, 'other-finding');
     group.append(element('p', reason));
     for (const reference of evidence) group.append(element('blockquote', reference.quote));
     return group;
   }));
-  renderSources(packet, selected?.task, selected?.finding?.evidence);
+  renderSources(packet, current === 'tasks' ? selected?.task : undefined, current === 'tasks' ? selected?.finding?.evidence : undefined);
 }
 
 function encodeFile(file) {
@@ -548,15 +602,15 @@ get('new-packet').addEventListener('click', (event) => {
   event.currentTarget.setAttribute('aria-expanded', String(!get('intake').hidden));
   if (!get('intake').hidden) get('intake-heading').focus();
 });
-get('open-example').addEventListener('click', (event) => work(event.currentTarget, () => api('/api/example', {}), {
-  loading: model?.sampleOnly ? 'Opening Harbor Home…' : 'Analyzing the sample packet…', after: () => get('review-heading').focus(),
+for (const button of document.querySelectorAll('[data-open-example]')) button.addEventListener('click', (event) => work(event.currentTarget, () => api('/api/example', {}), {
+  activate: true, loading: model?.sampleOnly ? 'Opening Harbor Home…' : 'Analyzing the sample packet…', after: () => get('review-heading').focus(),
 }));
 get('upload-form').addEventListener('submit', (event) => {
   event.preventDefault();
   if (!pendingFiles.length || !get('synthetic').checked) return;
   const files = [...pendingFiles];
   work(get('analyze'), async () => api('/api/upload', { synthetic: get('synthetic').checked, files: await Promise.all(files.map(encodeFile)) }), {
-    loading: 'Reading and checking your packet…', after: () => {
+    activate: true, loading: 'Reading and checking your packet…', after: () => {
       get('upload-form').reset();
       pendingFiles = [];
       renderPendingFiles();
@@ -565,15 +619,77 @@ get('upload-form').addEventListener('submit', (event) => {
   });
 });
 get('packets').addEventListener('change', (event) => work(event.currentTarget, () => api(`/api/packets/${event.currentTarget.value}/open`, {})));
-get('review-mode').addEventListener('click', () => setMode('review'));
-get('handoff-mode').addEventListener('click', () => setMode('handoff'));
 get('source-return').querySelector('button').addEventListener('click', () => {
-  const task = get('task-list').querySelector('.task-card.selected h3');
+  const task = sourceBack ?? get('task-list').querySelector('.task-card.selected h3');
   task?.focus({ preventScroll: true });
   task?.scrollIntoView({ block: 'start' });
 });
 for (const button of filters) button.addEventListener('click', () => { filter = button.dataset.filter; activeDocument = null; render(); });
 
+const coordination = mountCoordination({
+  get, element, makeButton, repaint: render,
+  showEvidence(id, evidence, trigger, returnText) {
+    const packet = model.active;
+    const task = packet.tasks.find((entry) => entry.id === id);
+    sourceBack = trigger;
+    activeDocument = null;
+    get('source-return').querySelector('button').textContent = returnText;
+    renderSources(packet, task, evidence);
+    get('evidence-region').focus({ preventScroll: true });
+    get('evidence-region').scrollIntoView({ block: 'start' });
+  },
+  manageTask(id) {
+    selectedId = id;
+    coordination.selectView('tasks');
+    const heading = get('task-list').querySelector(`[data-task="${id}"] h3`);
+    heading?.focus({ preventScroll: true });
+    heading?.scrollIntoView({ block: 'nearest' });
+  },
+});
+get('copy-questions').addEventListener('click', async () => {
+  const full = model.coordination.questions.map((issue) => [
+    issue.question, issue.status, ...issue.reasons,
+    ...issue.evidence.map((ref) => `“${ref.quote}” — ${ref.filename}, page ${ref.page}, line ${ref.line}`),
+  ].join('\n')).join('\n\n');
+  try {
+    await navigator.clipboard.writeText(full);
+    get('copy-questions-status').textContent = 'Questions copied.';
+  } catch {
+    const text = get('questions-copy-text');
+    text.value = full;
+    text.hidden = false;
+    text.focus();
+    text.select();
+    get('copy-questions-status').textContent = 'Select and copy the questions below.';
+  }
+});
+const exploration = mountExplore({ get, element, api, open: (trigger, id) => work(trigger, () => api('/api/scenarios', { id }), {
+  activate: true, loading: 'Checking the fictional packet…', after: () => get('review-heading').focus(),
+}) });
+function route() {
+  if (location.hash === '#main') return;
+  if (!busy) message('');
+  page = readPage();
+  filter = 'all';
+  activeDocument = null;
+  render();
+  const workspaceHeading = model?.active ? 'review-heading' : 'workspace-empty-title';
+  const target = {
+    home: 'intake-title', explore: 'explore-title', playground: 'explore-title', research: 'research-title',
+    review: workspaceHeading, handoff: workspaceHeading,
+  }[page];
+  if (location.hash === '#upload' && !get('upload-panel').hidden) {
+    get('intake-heading').focus();
+    return;
+  }
+  if (target) {
+    get(target).focus({ preventScroll: true });
+    window.scrollTo(0, 0);
+  }
+}
+get('intake-title').tabIndex = -1;
+window.addEventListener('hashchange', route);
+render();
 const openWorkspace = (trigger) => work(trigger, () => api('/api/workspace'), { loading: 'Opening the workspace…' });
 get('retry-workspace').addEventListener('click', (event) => openWorkspace(event.currentTarget));
 openWorkspace(null);

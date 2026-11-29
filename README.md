@@ -1,12 +1,16 @@
-# Handoff Margin
+# Serlen
 
 **AI for Medicine Hackathon · Deterministic v3 · fictional discharge documents**
 
-Handoff Margin, developed as CareRelay, is a discharge handoff research prototype. Its local workspace reads fictional discharge documents, verifies source-linked logistical tasks, and lets a coordinator approve, assign, and complete work for fictional caregivers. Unresolved tasks stay in review. The original uploads, analysis, and review events are kept in a local SQLite database. Eligibility opens human review in the simulation. Clinical use is outside the evaluated scope.
+Serlen is a research prototype for turning fictional discharge instructions into source-linked logistical tasks. Review the original evidence, hold conflicting or incomplete work, and approve eligible tasks before assigning them to a fictional caregiver. The timeline and printable handoff keep approved work and unresolved questions visible.
 
 The first build covers adult hospital-to-home appointment logistics, paperwork, and equipment coordination. One packet contains one or two English documents. Clinical instructions stay in the source for consultation with the care team. See [the safety boundaries](docs/architecture.md#clinical-safety-and-privacy).
 
 The project owner conceived and directed the work. OpenAI Codex substantially assisted implementation, testing, synthetic benchmark preparation, evaluation tooling and documentation. [Full attribution](ATTRIBUTION.md)
+
+## Try the demo
+
+Open the [fictional demo](https://handoff-margin-demo.onrender.com/) and select **Open sample packet**. Explore six scenarios, then try a change in the **Playground**. **Research Lab** shows the original held-out failure, a separate paired comparison, and archived examples. [Judge guide](docs/release/judge-guide.md) · [Product screenshots](https://handoff-margin-demo.onrender.com/design-review/)
 
 ## Quick start
 
@@ -20,9 +24,9 @@ Open [the local workspace](http://127.0.0.1:4178) and select **Open sample packe
 
 ## Local and hosted demonstrations
 
-The video shows the **local research workspace** processing the two fictional Harbor Home files through its upload form. Use `npm run preview:review` to reproduce that upload and record fictional clarification notes. The local workspace uses a single-user SQLite database and is intended for loopback access.
+The hosted demo and video use **bundled fictional packets**. Uploads and arbitrary notes are disabled server-side. Browser sessions use a separate in-memory workspace and expire 30 minutes after creation. The playground accepts predefined choices, reruns both versions with deterministic v3, and keeps experiments outside the handoff.
 
-The **hosted demonstration** opens the bundled Harbor Home packet. You can inspect its sources and carry an eligible task from review through approval, assignment, and completion. Uploads and free-text notes are disabled on the server to protect visitor privacy and limit resource use. Each browser session uses its own in-memory database and expires 30 minutes after creation. To rehearse the hosted mode locally, run `npm run preview:demo` and open [the sample-only demo](http://127.0.0.1:4179). [Judge instructions](docs/release/judge-guide.md) · [Deployment configuration](docs/m7/deployment.md)
+Use `npm run preview:demo` for the [local sample-only demo](http://127.0.0.1:4179). Use `npm run preview:review` for local fictional PDF/TXT upload and fictional provenance notes. The local workspace stores its single-user state in SQLite and binds to loopback. [Judge instructions](docs/release/judge-guide.md) · [Deployment configuration](render.yaml)
 
 ## Review materials
 
@@ -33,7 +37,7 @@ The **hosted demonstration** opens the bundled Harbor Home packet. You can inspe
 | [Benchmark protocol](benchmark/PROTOCOL.md) | Sampling, annotations, matching, metrics, and baselines |
 | [Interface design](docs/interface.md) | Screen layout, interactions, accessibility, and demo sequence |
 | [Milestones and risks](docs/plan.md) | Dates, deliverables, exit checks, and contingency decisions |
-| [Naming shortlist](docs/naming.md) | Three candidate names and preliminary collision findings |
+| [Historical naming notes](docs/naming.md) | Three candidate names and preliminary collision findings |
 | [M1 verification](docs/milestone-m1.md) | Observed smoke results, local runtime, and current limits |
 | [M2 verification and development stress report](docs/milestone-m2.md) | Decision rules, observed baseline comparisons, and error analysis |
 | [M3 local workflow and model experiment](docs/milestone-m3.md) | Browser checks, comparative results, and limitations |
@@ -43,8 +47,9 @@ The **hosted demonstration** opens the bundled Harbor Home packet. You can inspe
 | [M5.6 context-aware verification](docs/m56-research.md) | Frozen v3 comparison, previous research, remaining errors and reproducibility |
 | [M6 design and submission checkpoint](docs/m6/checkpoint.md) | Local gallery, QA and approval steps |
 | [M6 research narrative](docs/m6/research-story.md) | Frozen evidence, limitations, and offline reproduction |
-| [M6 demo script](docs/m6/demo-script.md) | Harbor Home walkthrough and owner narration |
-| [M6 Devpost draft](docs/m6/devpost-draft.md) | Complete draft and pending submission fields |
+| [Historical M6 demo script](docs/m6/demo-script.md) | Harbor Home walkthrough and owner narration |
+| [Serlen Devpost draft](docs/release/devpost-draft.md) | Expanded project story, archived results, and pending narration |
+| [Historical M6 Devpost draft](docs/m6/devpost-draft.md) | Earlier submission draft |
 | [M7 release readiness](docs/m7/release-readiness.md) | Security and usability audit, verification, and final screenshots |
 | [Final release checklist](docs/release/release-report.md) | Hosting, costs, tests, and publication gates |
 | [Proposed M5 freeze](docs/m5-freeze-proposal.md) | Candidate configuration, blinded annotation, and approval gate |
@@ -57,7 +62,7 @@ npm ci --ignore-scripts
 npm run preview:review
 ```
 
-Open `http://127.0.0.1:4178` in your browser. Open the Harbor Home sample packet, or upload one or two fictional PDF or TXT files. Select a task's evidence to compare the original sources. Approve eligible tasks in Review, then use Handoff to assign or complete them. The packet picker reopens prior work, including saved decisions and original document downloads. The six-state gallery is available at `http://127.0.0.1:4178/design-review/`.
+Open `http://127.0.0.1:4178` in your browser. Open the Harbor Home sample packet, or upload one or two fictional PDF or TXT files. Select a task's evidence to compare the original sources. Approve eligible tasks in Review, then use Handoff to assign or complete them. The packet picker reopens prior work, including saved decisions and original document downloads. The current screenshot gallery is available at `http://127.0.0.1:4178/design-review/`.
 
 Evidence highlights exact parsed text, identified by original file and page. The original file is available through **Download original**. Upload accepts text-layer PDFs and UTF-8 text. The loopback-only workspace stores fictional data in `artifacts/local/workspace.sqlite`. New packets use the unchanged deterministic v3 research pipeline by default. The sources panel shows the engine used for each packet, including earlier saved outputs. Clarification records preserve provenance and leave the original task decision in place. The frozen evaluation still includes a staff-only directive surfaced as household-ready.
 
