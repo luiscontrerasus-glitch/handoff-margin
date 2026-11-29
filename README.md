@@ -12,6 +12,8 @@ The project owner conceived and directed the work. OpenAI Codex substantially as
 
 Open the [fictional demo](https://handoff-margin-demo.onrender.com/) and select **Open sample packet**. Explore six scenarios, then try a change in the **Playground**. **Research Lab** shows the original held-out failure, a separate paired comparison, and archived examples. [Judge guide](docs/release/judge-guide.md) · [Product screenshots](https://handoff-margin-demo.onrender.com/design-review/)
 
+Download the [3:02 silent demo](https://github.com/luiscontrerasus-glitch/handoff-margin/releases/download/serlen-demo/Serlen-Demo-Silent.mp4) and [timed narration script](https://github.com/luiscontrerasus-glitch/handoff-margin/releases/download/serlen-demo/Serlen-Narration-3m02s.txt).
+
 ## Quick start
 
 Install a current Node.js 24 release and run this from the repository root. Use Node.js 24.14.1 specifically for the frozen archive checks described below. Chrome is required only for browser tests.
